@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "2.9.9",
-  "size": 1033824,
-  "sha256": "1cf0a495dd2bf392fd990de593880dfa631fc354b68d5806bc742ea86437b543",
+  "version": "2.9.10",
+  "size": 1033840,
+  "sha256": "326c8978addfad60086ac888f4757f4ed5a84eb47a384761b8e3064d5b135641",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-bluetooth",
-    "commit": "13f189c78322b7f27366e03122c5fb9f08567d18"
+    "commit": "b27470058efa57714756d84446e6fc567daa3ae1"
   },
   "notes": {
-    "uk": "Коротке натискання та відпускання кнопки 4 на AXORA Pro або 2 на AXORA завершує паузу й повертає попередній CAD чи режим миші. Незавершені тести, калібрування та підготовка відновлення зупиняються; чернетки в браузері зберігаються. Старі запити не можуть знову ввімкнути паузу чи записати скасовані дані. Збережені налаштування та пара не змінені. Для перевірки самої кнопки виходу утримуйте її понад секунду. Після оновлення перезавантажте всі вкладки калібратора. AIR 2.7.1 без змін.",
-    "en": "Short-press and release physical button 4 on AXORA Pro or 2 on AXORA to leave pause and restore the preceding CAD or Mouse mode. Unfinished checks, calibration and staged restoration are cancelled; browser drafts are kept. Stale requests cannot re-pause or commit cancelled work. Saved settings and pairing are unchanged. Hold the exit key for over a second to test the key itself. Reload all calibrator tabs after updating. AIR 2.7.1 is unchanged."
+    "uk": "Вихід із паузи — довге натискання та відпускання кнопки 4 на AXORA Pro або 2 на AXORA, як перемикання CAD/миша. Утримуйте близько секунди. Коротке натискання більше не завершує перевірку кнопок. Повертається попередній режим; незавершені процеси зупиняються, збережені налаштування та чернетки залишаються. Оновіть лише AXORA й перезавантажте всі вкладки калібратора. AIR 2.7.1 без змін.",
+    "en": "Leave pause by holding and releasing button 4 on AXORA Pro or 2 on AXORA, like the CAD/Mouse switch. Hold for about a second. A short click no longer exits button testing. The previous mode is restored; unfinished processes stop, while saved settings and browser drafts remain. Update AXORA only, then reload all calibrator tabs. AIR 2.7.1 is unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1"

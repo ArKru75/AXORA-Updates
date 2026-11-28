@@ -1,0 +1,85 @@
+{
+  "version": "2.9.9",
+  "airVersion": "2.7.1",
+  "sourceCommit": "13f189c78322b7f27366e03122c5fb9f08567d18",
+  "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
+  "channel": "experimental",
+  "ci": {
+    "status": "success",
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46177352534",
+    "sourceCommit": "13f189c78322b7f27366e03122c5fb9f08567d18"
+  },
+  "hardwareTested": false,
+  "records": [
+    {
+      "device": "AXORA / AXORA Pro",
+      "role": "tx",
+      "version": "2.9.9",
+      "file": "axora-max-tx-2.9.9.bin",
+      "bytes": 1033824,
+      "capacity": 1048576,
+      "free": 14752,
+      "sha256": "1cf0a495dd2bf392fd990de593880dfa631fc354b68d5806bc742ea86437b543",
+      "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
+      "signatureVerified": true,
+      "factory": {
+        "file": "factory/axora-max-tx-2.9.9-factory.bin",
+        "sha256": "b77ecfceeef3a5aeb000d1956c753d92d84e3616db420a5c952eabaf51723ed6"
+      }
+    },
+    {
+      "device": "AXORA AIR",
+      "role": "rx",
+      "version": "2.7.1",
+      "file": "axora-esp32-wireless-rx-2.7.1.bin",
+      "bytes": 642768,
+      "capacity": 1310720,
+      "free": 667952,
+      "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299",
+      "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
+      "signatureVerified": true,
+      "factory": {
+        "file": "factory/axora-esp32-wireless-rx-2.7.1-factory.bin",
+        "sha256": "60c784126c5bcc9696b5b442eb31635a2933a9593eb4e84f014bae2318c19bd7"
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": 0,
+      "name": "AXORA",
+      "buttons": 4,
+      "leds": 7,
+      "pins": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "actions": [
+        "Escape",
+        "Fit",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AXORA Pro",
+      "buttons": 15,
+      "leds": 7,
+      "input": "PCF8575, existing former Max wiring"
+    }
+  ],
+  "checks": [
+    "Native UBSan, firmware/publisher, Bluetooth crypto/OTA and eight browser suites passed",
+    "Native physical pause shortcut: both models and both preceding modes; button test, cube, calibration and import/profile cancellation without NVM writes",
+    "Short release is consumed; long hold, chords, held-on-entry key, expander loss, missing calibration and faults cannot resume; normal CAD/mouse regressions retained",
+    "Generation guard rejects stale requests and untagged pause owners after physical exit, including after a new browser action; maximum guarded matrix row fits the original 80-byte AIR/HTTP and 96-byte protocol limits",
+    "Production browser: actual restored mode, home navigation without forcing CAD, cancelled test/countdown/preview and dialogs, interrupted transaction retains drafts without saving",
+    "Existing sensor explanations, Help layout, two languages, mobile/desktop, CSP and embedded logo passed",
+    "Original OTA partitions, signed BIN/factory equality, capacity and SHA-256 verified",
+    "Original signed AIR 2.7.1 application and factory retained byte-for-byte; no receiver reflash required"
+  ],
+  "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
+}
