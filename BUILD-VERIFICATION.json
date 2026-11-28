@@ -1,33 +1,33 @@
 {
-  "version": "2.9.11",
+  "version": "2.9.12",
   "airVersion": "2.7.1",
-  "sourceCommit": "6189786461610c8cda71b1ee22868594543d62ac",
+  "sourceCommit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae",
   "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
   "channel": "experimental",
   "ci": {
     "status": "success",
-    "url": "https://github.com/ArKru75/AXORA/actions/runs/46199216321",
-    "sourceCommit": "6189786461610c8cda71b1ee22868594543d62ac"
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46201438269",
+    "sourceCommit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae"
   },
   "hardwareTested": false,
   "records": [
     {
       "device": "AXORA / AXORA Pro",
       "role": "tx",
-      "version": "2.9.11",
-      "file": "axora-max-tx-2.9.11.bin",
-      "bytes": 1034688,
+      "version": "2.9.12",
+      "file": "axora-max-tx-2.9.12.bin",
+      "bytes": 1034640,
       "capacity": 1048576,
-      "free": 13888,
-      "sha256": "b3f5749fc1f71b4308085c113723b0c4b257ec57e4ee21b3a9dcf3aef9a88771",
+      "free": 13936,
+      "sha256": "b6157219d45bec6e5d0f1de10a6325a0941a80b54a6d82b19d564471f19144f1",
       "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
       "signatureVerified": true,
       "factory": {
         "repository": "ArKru75/AXORA",
         "branch": "main",
-        "file": "factory/bluetooth/axora-max-tx-2.9.11-factory.bin",
-        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.11-factory.bin",
-        "sha256": "ffdc0829441c93ee2e79c7eab063e9fa0a88897343e03998df8064f981f02b1d"
+        "file": "factory/bluetooth/axora-max-tx-2.9.12-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.12-factory.bin",
+        "sha256": "770b91285b9c2f6b58b83b82e3dc27298c37eaf432fad18b9d516f6e0e68fc5e"
       }
     },
     {
@@ -78,14 +78,12 @@
     }
   ],
   "checks": [
-    "Native UBSan, firmware/publisher, Bluetooth crypto/OTA and eight browser suites passed",
-    "Native physical pause shortcut: both models and both preceding modes; button test, cube, calibration and import/profile cancellation without NVM writes",
-    "Short clicks remain testable without resuming; long hold and release uses the 900 ms CAD/Mouse threshold; chords, held-on-entry key, expander loss, missing calibration and faults cannot resume; running shortcuts retained",
-    "Generation guard rejects stale requests and untagged pause owners after physical exit, including after a new browser action; maximum guarded matrix row fits the original 80-byte AIR/HTTP and 96-byte protocol limits",
-    "Production browser: Mouse preserved on CAD settings entry; mouse/pen scene hover and explicit touch start; hardware resume retains settings and drafts; no re-pause until pointer re-entry; accepted stale-generation writes rejected",
-    "Existing sensor explanations, Help layout, two languages, mobile/desktop, CSP and embedded logo passed",
-    "Original OTA partitions, signed BIN/factory equality, capacity and SHA-256 verified",
-    "Original signed AIR 2.7.1 application and factory retained byte-for-byte; no receiver reflash required"
+    "Native UBSan, publisher, Bluetooth crypto/OTA, all eight browser suites and both firmware builds passed",
+    "Desktop and mobile ordinary section navigation preserves CAD, Mouse and explicit Pause without MODE/RUN/HOLD writes",
+    "Mouse settings still opt in to Mouse; button test completion restores Mouse; AIR navigation preserves Mouse",
+    "Cube preview expiration restores its underlying mode; manual and physical mode controls, stale-poll and generation protections passed",
+    "Unchanged OTA partitions and original signed AIR 2.7.1; signed app/factory equality, embedded generated JS and capacity verified",
+    "Both updated six-page PDF guides rendered and visually checked"
   ],
   "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
 }

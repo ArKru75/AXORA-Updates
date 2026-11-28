@@ -4,17 +4,17 @@
   "firmware": [
     {
       "role": "tx",
+      "version": "2.9.12",
+      "file": "axora-max-tx-2.9.12.bin",
+      "bytes": 1034640,
+      "sha256": "b6157219d45bec6e5d0f1de10a6325a0941a80b54a6d82b19d564471f19144f1"
+    },
+    {
+      "role": "tx",
       "version": "2.9.11",
       "file": "axora-max-tx-2.9.11.bin",
       "bytes": 1034688,
       "sha256": "b3f5749fc1f71b4308085c113723b0c4b257ec57e4ee21b3a9dcf3aef9a88771"
-    },
-    {
-      "role": "tx",
-      "version": "2.9.10",
-      "file": "axora-max-tx-2.9.10.bin",
-      "bytes": 1033840,
-      "sha256": "326c8978addfad60086ac888f4757f4ed5a84eb47a384761b8e3064d5b135641"
     },
     {
       "role": "rx",

@@ -1,6 +1,6 @@
 {
   "firmware": {
-    "AXORA": "2.9.11",
+    "AXORA": "2.9.12",
     "AXORA AIR": "2.7.1"
   },
   "files": [
@@ -8,22 +8,22 @@
       "language": "uk",
       "file": "AXORA-User-Guide-UK.pdf",
       "pages": 6,
-      "bytes": 679879,
-      "sha256": "5354152f6b2c990354ac70ddd9c7c7bea68ec1d06e91d11d8df13773e0464051"
+      "bytes": 679907,
+      "sha256": "59e9b55556476defa50d291800e8cb5176dff1cb49e3d9a1b3680042dbc741db"
     },
     {
       "language": "en",
       "file": "AXORA-User-Guide-EN.pdf",
       "pages": 6,
-      "bytes": 665082,
-      "sha256": "d10a56ba7145a5b0c091015b2ec772f0106243e71502c63e6e2f13040f9c52e7"
+      "bytes": 665101,
+      "sha256": "75d892fb7f5ff72ac64bc4a47d5ea5eae839df6ddfbb351df858d89d25d65a19"
     }
   ],
+  "sourceCommit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae",
+  "sourcePath": "docs/user-guide/build_guides.py",
   "checks": [
     "Both six-page PDFs rendered and visually checked",
-    "CAD hover/start, long-hold resume, Mouse preservation and re-entry instructions match 2.9.11",
-    "Ukrainian and English, inline wordmarks, language-specific links and no numeric IP addresses verified"
-  ],
-  "sourceCommit": "6189786461610c8cda71b1ee22868594543d62ac",
-  "sourcePath": "docs/user-guide/build_guides.py"
+    "Ukrainian/English and no numeric IP addresses",
+    "Navigation preserves the selected mode; Mouse settings opt in and cube hover/physical resume remain documented"
+  ]
 }
