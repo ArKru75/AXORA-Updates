@@ -1,0 +1,36 @@
+{
+  "channel": "bluetooth",
+  "branch": "codex/axora-bluetooth",
+  "firmware": [
+    {
+      "role": "tx",
+      "version": "2.9.11",
+      "file": "axora-max-tx-2.9.11.bin",
+      "bytes": 1034688,
+      "sha256": "b3f5749fc1f71b4308085c113723b0c4b257ec57e4ee21b3a9dcf3aef9a88771"
+    },
+    {
+      "role": "tx",
+      "version": "2.9.10",
+      "file": "axora-max-tx-2.9.10.bin",
+      "bytes": 1033840,
+      "sha256": "326c8978addfad60086ac888f4757f4ed5a84eb47a384761b8e3064d5b135641"
+    },
+    {
+      "role": "rx",
+      "version": "2.7.1",
+      "file": "axora-esp32-wireless-rx-2.7.1.bin",
+      "bytes": 642768,
+      "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299"
+    },
+    {
+      "role": "rx",
+      "version": "2.7.0",
+      "file": "axora-esp32-wireless-rx-2.7.0.bin",
+      "bytes": 642752,
+      "sha256": "8e9ddf9c76e830bbddcd2f35a4f4c94ea3970cc995ea602020b01dd51ab297e1"
+    }
+  ],
+  "factoryRepository": "https://github.com/ArKru75/AXORA/tree/main/factory/bluetooth",
+  "guides": "USER-GUIDES.json"
+}

@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "2.9.10",
-  "size": 1033840,
-  "sha256": "326c8978addfad60086ac888f4757f4ed5a84eb47a384761b8e3064d5b135641",
+  "version": "2.9.11",
+  "size": 1034688,
+  "sha256": "b3f5749fc1f71b4308085c113723b0c4b257ec57e4ee21b3a9dcf3aef9a88771",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-bluetooth",
-    "commit": "b27470058efa57714756d84446e6fc567daa3ae1"
+    "commit": "6189786461610c8cda71b1ee22868594543d62ac"
   },
   "notes": {
-    "uk": "Вихід із паузи — довге натискання та відпускання кнопки 4 на AXORA Pro або 2 на AXORA, як перемикання CAD/миша. Утримуйте близько секунди. Коротке натискання більше не завершує перевірку кнопок. Повертається попередній режим; незавершені процеси зупиняються, збережені налаштування та чернетки залишаються. Оновіть лише AXORA й перезавантажте всі вкладки калібратора. AIR 2.7.1 без змін.",
-    "en": "Leave pause by holding and releasing button 4 on AXORA Pro or 2 on AXORA, like the CAD/Mouse switch. Hold for about a second. A short click no longer exits button testing. The previous mode is restored; unfinished processes stop, while saved settings and browser drafts remain. Update AXORA only, then reload all calibrator tabs. AIR 2.7.1 is unchanged."
+    "uk": "Вхід у налаштування CAD зберігає режим миші. Для перевірки наведіть курсор на куб або натисніть Почати тест. Довге натискання й відпускання 4 на AXORA Pro / 2 на AXORA повертає мишу й залишає налаштування відкритими. Для повторного тесту виведіть курсор із куба й наведіть знову. Локальні зміни діють на кубі до збереження. Інструкції оновлено обома мовами. AIR 2.7.1 без змін. Перезавантажте вкладки калібратора після оновлення.",
+    "en": "Entering CAD settings preserves Mouse mode. Hover over the cube or select Start test to preview. Hold and release 4 on AXORA Pro / 2 on AXORA to restore Mouse and keep settings open. Move out of the cube and back in to retest. Draft settings affect only the preview until saved. Both user guides updated. AIR 2.7.1 is unchanged. Reload calibrator tabs after updating."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1"

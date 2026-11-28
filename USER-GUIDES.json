@@ -1,32 +1,29 @@
 {
   "firmware": {
-    "AXORA": "2.9.3",
-    "AXORA AIR": "2.7.0"
+    "AXORA": "2.9.11",
+    "AXORA AIR": "2.7.1"
   },
   "files": [
     {
       "language": "uk",
       "file": "AXORA-User-Guide-UK.pdf",
       "pages": 6,
-      "bytes": 679723,
-      "sha256": "67a4f99916c3bef9cf5a2a4976d375b9b9709dfa377449454af706a903cc5a3e"
+      "bytes": 679879,
+      "sha256": "5354152f6b2c990354ac70ddd9c7c7bea68ec1d06e91d11d8df13773e0464051"
     },
     {
       "language": "en",
       "file": "AXORA-User-Guide-EN.pdf",
       "pages": 6,
-      "bytes": 664896,
-      "sha256": "d758a54747bdc4c59ecf40afa279f05a03e2ad3b9b874b9d40d7cf3814de4f92"
+      "bytes": 665082,
+      "sha256": "d10a56ba7145a5b0c091015b2ec772f0106243e71502c63e6e2f13040f9c52e7"
     }
   ],
   "checks": [
-    "Content cross-checked with current calibrator, controller, phone Wi-Fi policy and AIR code",
-    "All twelve rendered pages visually reviewed",
-    "Ukrainian and English: six pages, font embedding, content, links and page bounds verified",
-    "Device names use inline wordmarks throughout; address links and literal Wi-Fi network name remain readable",
-    "Cover model captions retain button counts and omit light counts",
-    "No numeric IP addresses, legacy models or unnecessary firmware terminology"
+    "Both six-page PDFs rendered and visually checked",
+    "CAD hover/start, long-hold resume, Mouse preservation and re-entry instructions match 2.9.11",
+    "Ukrainian and English, inline wordmarks, language-specific links and no numeric IP addresses verified"
   ],
-  "sourceCommit": "bf514776000b94f32322f8b26a5407a7c0be1038",
+  "sourceCommit": "6189786461610c8cda71b1ee22868594543d62ac",
   "sourcePath": "docs/user-guide/build_guides.py"
 }
