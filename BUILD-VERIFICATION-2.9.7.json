@@ -1,0 +1,83 @@
+{
+  "version": "2.9.7",
+  "airVersion": "2.7.1",
+  "sourceCommit": "9efce4e5f970310bf15dc8b043ed74ba89bf3c0f",
+  "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
+  "channel": "experimental",
+  "ci": {
+    "status": "success",
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46132616041",
+    "sourceCommit": "9efce4e5f970310bf15dc8b043ed74ba89bf3c0f"
+  },
+  "hardwareTested": false,
+  "records": [
+    {
+      "device": "AXORA / AXORA Pro",
+      "role": "tx",
+      "version": "2.9.7",
+      "file": "axora-max-tx-2.9.7.bin",
+      "bytes": 1031408,
+      "capacity": 1048576,
+      "free": 17168,
+      "sha256": "ebad0696efd8216714f57d2944ab881b309f60b6e6d1b240edc03429afce59a3",
+      "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
+      "signatureVerified": true,
+      "factory": {
+        "file": "factory/axora-max-tx-2.9.7-factory.bin",
+        "sha256": "d6180d9b20e0e4fceb7cf5b0d270f11164aa749afedd92c2bef628bf1b657189"
+      }
+    },
+    {
+      "device": "AXORA AIR",
+      "role": "rx",
+      "version": "2.7.1",
+      "file": "axora-esp32-wireless-rx-2.7.1.bin",
+      "bytes": 642768,
+      "capacity": 1310720,
+      "free": 667952,
+      "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299",
+      "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
+      "signatureVerified": true,
+      "factory": {
+        "file": "factory/axora-esp32-wireless-rx-2.7.1-factory.bin",
+        "sha256": "60c784126c5bcc9696b5b442eb31635a2933a9593eb4e84f014bae2318c19bd7"
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": 0,
+      "name": "AXORA",
+      "buttons": 4,
+      "leds": 7,
+      "pins": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "actions": [
+        "Escape",
+        "Fit",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AXORA Pro",
+      "buttons": 15,
+      "leds": 7,
+      "input": "PCF8575, existing former Max wiring"
+    }
+  ],
+  "checks": [
+    "Native UBSan, firmware/publisher, Bluetooth crypto/OTA and eight browser suites passed",
+    "Retained firmware failure window: exact displacement, noise, spike, drift, rail and button-abort reasons; readonly diagnostics do not postpone retry or change calibration/flash",
+    "Native legacy DIAG syntax, invalid arguments, 128-byte reply bounds, explicit measurement rejection and successful recovery clearing verified",
+    "Production browser UI: each numeric reason, matching advice, Ukrainian/English and phone layout; retry retention, inconsistent snapshot rejection, button-only abort, manual measurement and success clearing",
+    "Actual HTTP content security policy, embedded logo image, original OTA partitions, signed BIN/factory equality, capacity and SHA-256 verified",
+    "Original signed AIR 2.7.1 application and factory retained byte-for-byte; no receiver reflash required"
+  ],
+  "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
+}

@@ -1,30 +1,30 @@
 {
-  "version": "2.9.7",
+  "version": "2.9.8",
   "airVersion": "2.7.1",
-  "sourceCommit": "9efce4e5f970310bf15dc8b043ed74ba89bf3c0f",
+  "sourceCommit": "2d799de1b3906edaa66bf6552f2fb62616726caa",
   "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
   "channel": "experimental",
   "ci": {
     "status": "success",
-    "url": "https://github.com/ArKru75/AXORA/actions/runs/46132616041",
-    "sourceCommit": "9efce4e5f970310bf15dc8b043ed74ba89bf3c0f"
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46143006141",
+    "sourceCommit": "2d799de1b3906edaa66bf6552f2fb62616726caa"
   },
   "hardwareTested": false,
   "records": [
     {
       "device": "AXORA / AXORA Pro",
       "role": "tx",
-      "version": "2.9.7",
-      "file": "axora-max-tx-2.9.7.bin",
-      "bytes": 1031408,
+      "version": "2.9.8",
+      "file": "axora-max-tx-2.9.8.bin",
+      "bytes": 1032128,
       "capacity": 1048576,
-      "free": 17168,
-      "sha256": "ebad0696efd8216714f57d2944ab881b309f60b6e6d1b240edc03429afce59a3",
+      "free": 16448,
+      "sha256": "9a1daae1a58ef5576bf788038689e28185f3952bd984bfe0e24bcdaa5e7c7dd6",
       "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
       "signatureVerified": true,
       "factory": {
-        "file": "factory/axora-max-tx-2.9.7-factory.bin",
-        "sha256": "d6180d9b20e0e4fceb7cf5b0d270f11164aa749afedd92c2bef628bf1b657189"
+        "file": "factory/axora-max-tx-2.9.8-factory.bin",
+        "sha256": "869e384a50de61330e2924f6bb0491b9f612daed9ce8ee05a44becbb98ac4f8b"
       }
     },
     {
@@ -73,10 +73,11 @@
   ],
   "checks": [
     "Native UBSan, firmware/publisher, Bluetooth crypto/OTA and eight browser suites passed",
-    "Retained firmware failure window: exact displacement, noise, spike, drift, rail and button-abort reasons; readonly diagnostics do not postpone retry or change calibration/flash",
-    "Native legacy DIAG syntax, invalid arguments, 128-byte reply bounds, explicit measurement rejection and successful recovery clearing verified",
-    "Production browser UI: each numeric reason, matching advice, Ukrainian/English and phone layout; retry retention, inconsistent snapshot rejection, button-only abort, manual measurement and success clearing",
-    "Actual HTTP content security policy, embedded logo image, original OTA partitions, signed BIN/factory equality, capacity and SHA-256 verified",
+    "Production Help geometry: cards and their headings, content, actions and button labels never overlap or clip at 320/390/768/1440 px in both languages",
+    "Expanded troubleshooting, 150% text on phone, minimum touch targets and no horizontal overflow verified; desktop and phone screenshots visually inspected",
+    "Indication navigation, heading and pending-change names; guide language, offline restrictions, shop/Telegram links and exported support report retained",
+    "Existing exact center diagnostic reasons and recovery tests, HTTP content security policy and embedded logo verified",
+    "Original OTA partitions, signed BIN/factory equality, capacity and SHA-256 verified",
     "Original signed AIR 2.7.1 application and factory retained byte-for-byte; no receiver reflash required"
   ],
   "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."

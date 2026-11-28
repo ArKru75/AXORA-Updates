@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "2.9.7",
-  "size": 1031408,
-  "sha256": "ebad0696efd8216714f57d2944ab881b309f60b6e6d1b240edc03429afce59a3",
+  "version": "2.9.8",
+  "size": 1032128,
+  "sha256": "9a1daae1a58ef5576bf788038689e28185f3952bd984bfe0e24bcdaa5e7c7dd6",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-bluetooth",
-    "commit": "9efce4e5f970310bf15dc8b043ed74ba89bf3c0f"
+    "commit": "2d799de1b3906edaa66bf6552f2fb62616726caa"
   },
   "notes": {
-    "uk": "У «Центрах датчиків» показано точні причини невдалої перевірки: номер датчика, фактичні значення, допустимі межі та рекомендації. Збережено результати саме невдалого вимірювання, окремо від поточних показань. Помилка зникає після успішної перевірки. Українська й англійська, USB, AIR та Wi-Fi. Калібрування й пара зберігаються. AIR 2.7.1 без змін; після оновлення перезавантажте сторінку.",
-    "en": "Sensor centers now explains failed checks with sensor numbers, measured values, limits and appropriate advice. The rejected measurement is retained separately from live readings. The report clears after successful verification. Available in Ukrainian and English over USB, AIR and Wi-Fi. Calibration and pairing are preserved. AIR 2.7.1 is unchanged; reload the page after updating."
+    "uk": "Розділ «Підсвічування» перейменовано на «Індикація». Допомогу розділено на чотири зручні картки: початок роботи, інструкція та підтримка, драйвер, магазин і зв’язок. Виправлено відступи, перенесення тексту й розміщення кнопок на комп’ютері та телефоні. Калібрування, налаштування й пара зберігаються. AIR 2.7.1 без змін. Після встановлення перезавантажте сторінку.",
+    "en": "Renamed Lighting to Indicators. Help now has four clear cards: Getting started, Guide and support, Driver, and Shop and contact. Improved spacing, text wrapping and button layout on desktop and phones. Calibration, settings and pairing are preserved. AIR 2.7.1 is unchanged. Reload the page after updating."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1"
