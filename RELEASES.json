@@ -1,20 +1,13 @@
 {
-  "channel": "bluetooth",
-  "branch": "codex/axora-bluetooth",
+  "channel": "rgb13",
+  "branch": "codex/axora-rgb13",
   "firmware": [
     {
       "role": "tx",
-      "version": "2.9.14",
-      "file": "axora-max-tx-2.9.14.bin",
-      "bytes": 1034640,
-      "sha256": "a64e1b79c2d57b0e153618d230d637faa4231676ace922b55c33371e22aa3173"
-    },
-    {
-      "role": "tx",
-      "version": "2.9.13",
-      "file": "axora-max-tx-2.9.13.bin",
-      "bytes": 1034608,
-      "sha256": "9542189631f42f1bd0e2aac53abfd500d0ac2c14f834f9c231e445aa6227ab16"
+      "version": "2.9.14.2",
+      "file": "axora-max-tx-2.9.14.2.bin",
+      "bytes": 1035040,
+      "sha256": "25b2fa23b82ce641dbcc095ed53d98bc5545ab0d6d7fd585fec9f33db1ae0917"
     },
     {
       "role": "rx",
@@ -31,6 +24,6 @@
       "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299"
     }
   ],
-  "factoryRepository": "https://github.com/ArKru75/AXORA/tree/main/factory/bluetooth",
+  "factoryRepository": "https://github.com/ArKru75/AXORA/tree/codex/axora-pro-gpio10-int-gpio13-rgb/factory/custom-pro",
   "guides": "USER-GUIDES.json"
 }

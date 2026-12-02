@@ -1,52 +1,44 @@
 {
-  "version": "2.9.14",
+  "version": "2.9.14.2",
   "airVersion": "2.7.2",
-  "sourceCommit": "260b79da400b9b466ecc37947dc9614a16cd59c0",
-  "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
-  "channel": "experimental",
-  "ci": {
-    "status": "success",
-    "url": "https://github.com/ArKru75/AXORA/actions/runs/46854267739",
-    "sourceCommit": "260b79da400b9b466ecc37947dc9614a16cd59c0"
+  "channel": "rgb13",
+  "sourceCommit": "ded2cb532a0d4c11f0d81d6a1b56acd1ee1d4f72",
+  "builder": "Official ESP-IDF v5.5.2 on the existing Windows self-hosted runner",
+  "firmwareChecks": {
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46895514163",
+    "sourceCommit": "ded2cb532a0d4c11f0d81d6a1b56acd1ee1d4f72",
+    "steps": [
+      "Native firmware and publisher regression tests",
+      "Desktop and mobile web regression tests",
+      "Build AXORA and verify OTA and factory images"
+    ],
+    "result": "success",
+    "note": "Those steps passed; that earlier run stopped at signing before the existing key path was supplied."
+  },
+  "signing": {
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46904737153",
+    "result": "success",
+    "verifiedOriginalUnsignedSha256": "601e9a9ae18fd1f31fe2addbe818f4d0770cb964623048299550173b1b3bd0d9"
   },
   "hardwareTested": false,
   "records": [
     {
-      "device": "AXORA / AXORA Pro",
       "role": "tx",
-      "version": "2.9.14",
-      "file": "axora-max-tx-2.9.14.bin",
-      "bytes": 1034640,
+      "version": "2.9.14.2",
+      "file": "axora-max-tx-2.9.14.2.bin",
+      "bytes": 1035040,
+      "sha256": "25b2fa23b82ce641dbcc095ed53d98bc5545ab0d6d7fd585fec9f33db1ae0917",
       "capacity": 1048576,
-      "free": 13936,
-      "sha256": "a64e1b79c2d57b0e153618d230d637faa4231676ace922b55c33371e22aa3173",
+      "free": 13536,
       "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
       "signatureVerified": true,
       "factory": {
         "repository": "ArKru75/AXORA",
-        "branch": "main",
-        "file": "factory/bluetooth/axora-max-tx-2.9.14-factory.bin",
-        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.14-factory.bin",
-        "sha256": "ce0aca390b15a5d7c4746d72e7cb0be53ceb9c27894f5a89999a22c1a1aec914"
-      }
-    },
-    {
-      "device": "AXORA AIR",
-      "role": "rx",
-      "version": "2.7.2",
-      "file": "axora-esp32-wireless-rx-2.7.2.bin",
-      "bytes": 642896,
-      "capacity": 1310720,
-      "free": 667824,
-      "sha256": "3c72c555f7ffad4854a528ec25a1690cb6439e62636824224291b102d6f0a347",
-      "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
-      "signatureVerified": true,
-      "factory": {
-        "repository": "ArKru75/AXORA",
-        "branch": "main",
-        "file": "factory/bluetooth/axora-esp32-wireless-rx-2.7.2-factory.bin",
-        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-esp32-wireless-rx-2.7.2-factory.bin",
-        "sha256": "2b8e054102434e3d4a0f1dd9f91b441f0835a68c1db0fb1920180649ee696c8e"
+        "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
+        "file": "factory/custom-pro/axora-max-tx-2.9.14.2-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/codex/axora-pro-gpio10-int-gpio13-rgb/factory/custom-pro/axora-max-tx-2.9.14.2-factory.bin",
+        "bytes": 1100576,
+        "sha256": "556d470452be1122961777bd769d562ec461d65d691c97b1ec198dfc41704db3"
       }
     }
   ],
@@ -54,34 +46,49 @@
     {
       "id": 0,
       "name": "AXORA",
-      "buttons": 4,
-      "leds": 7,
-      "pins": [
+      "buttons": [
+        9,
         10,
         11,
-        12,
-        13
+        12
       ],
-      "actions": [
-        "Escape",
-        "Fit",
-        "1",
-        "2"
-      ]
+      "sensors": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        3
+      ],
+      "rgb": 13
     },
     {
       "id": 2,
       "name": "AXORA Pro",
-      "buttons": 15,
-      "leds": 7,
-      "input": "PCF8575, existing former Max wiring"
+      "input": "PCF8575",
+      "int": 10,
+      "scl": 11,
+      "sda": 12,
+      "sensors": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "rgb": 13
     }
   ],
   "checks": [
-    "Native tests, desktop/mobile browser suites and both ESP32-S3 builds passed",
-    "PCF8575 retry, latch reinitialization, persistent failure, and recovery tested",
-    "Manufacturer signature, original OTA layout and app/factory equality verified",
-    "Original signed AIR 2.7.2 files retained"
-  ],
-  "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
+    "Original manufacturer ECDSA-P256-SHA256 signature independently verified",
+    "Signed factory/application equality and SHA-256 verified",
+    "Original 1 MiB OTA partition capacity retained",
+    "Embedded web assets point to codex/axora-rgb13",
+    "General codex/axora-bluetooth channel unchanged"
+  ]
 }
