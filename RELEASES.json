@@ -4,17 +4,24 @@
   "firmware": [
     {
       "role": "tx",
+      "version": "2.9.13",
+      "file": "axora-max-tx-2.9.13.bin",
+      "bytes": 1034608,
+      "sha256": "9542189631f42f1bd0e2aac53abfd500d0ac2c14f834f9c231e445aa6227ab16"
+    },
+    {
+      "role": "rx",
+      "version": "2.7.2",
+      "file": "axora-esp32-wireless-rx-2.7.2.bin",
+      "bytes": 642896,
+      "sha256": "3c72c555f7ffad4854a528ec25a1690cb6439e62636824224291b102d6f0a347"
+    },
+    {
+      "role": "tx",
       "version": "2.9.12",
       "file": "axora-max-tx-2.9.12.bin",
       "bytes": 1034640,
       "sha256": "b6157219d45bec6e5d0f1de10a6325a0941a80b54a6d82b19d564471f19144f1"
-    },
-    {
-      "role": "tx",
-      "version": "2.9.11",
-      "file": "axora-max-tx-2.9.11.bin",
-      "bytes": 1034688,
-      "sha256": "b3f5749fc1f71b4308085c113723b0c4b257ec57e4ee21b3a9dcf3aef9a88771"
     },
     {
       "role": "rx",
@@ -22,13 +29,6 @@
       "file": "axora-esp32-wireless-rx-2.7.1.bin",
       "bytes": 642768,
       "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299"
-    },
-    {
-      "role": "rx",
-      "version": "2.7.0",
-      "file": "axora-esp32-wireless-rx-2.7.0.bin",
-      "bytes": 642752,
-      "sha256": "8e9ddf9c76e830bbddcd2f35a4f4c94ea3970cc995ea602020b01dd51ab297e1"
     }
   ],
   "factoryRepository": "https://github.com/ArKru75/AXORA/tree/main/factory/bluetooth",

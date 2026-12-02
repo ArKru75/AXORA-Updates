@@ -1,0 +1,89 @@
+{
+  "version": "2.9.12",
+  "airVersion": "2.7.1",
+  "sourceCommit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae",
+  "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
+  "channel": "experimental",
+  "ci": {
+    "status": "success",
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46201438269",
+    "sourceCommit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae"
+  },
+  "hardwareTested": false,
+  "records": [
+    {
+      "device": "AXORA / AXORA Pro",
+      "role": "tx",
+      "version": "2.9.12",
+      "file": "axora-max-tx-2.9.12.bin",
+      "bytes": 1034640,
+      "capacity": 1048576,
+      "free": 13936,
+      "sha256": "b6157219d45bec6e5d0f1de10a6325a0941a80b54a6d82b19d564471f19144f1",
+      "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
+      "signatureVerified": true,
+      "factory": {
+        "repository": "ArKru75/AXORA",
+        "branch": "main",
+        "file": "factory/bluetooth/axora-max-tx-2.9.12-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.12-factory.bin",
+        "sha256": "770b91285b9c2f6b58b83b82e3dc27298c37eaf432fad18b9d516f6e0e68fc5e"
+      }
+    },
+    {
+      "device": "AXORA AIR",
+      "role": "rx",
+      "version": "2.7.1",
+      "file": "axora-esp32-wireless-rx-2.7.1.bin",
+      "bytes": 642768,
+      "capacity": 1310720,
+      "free": 667952,
+      "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299",
+      "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
+      "signatureVerified": true,
+      "factory": {
+        "repository": "ArKru75/AXORA",
+        "branch": "main",
+        "file": "factory/bluetooth/axora-esp32-wireless-rx-2.7.1-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-esp32-wireless-rx-2.7.1-factory.bin",
+        "sha256": "60c784126c5bcc9696b5b442eb31635a2933a9593eb4e84f014bae2318c19bd7"
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": 0,
+      "name": "AXORA",
+      "buttons": 4,
+      "leds": 7,
+      "pins": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "actions": [
+        "Escape",
+        "Fit",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AXORA Pro",
+      "buttons": 15,
+      "leds": 7,
+      "input": "PCF8575, existing former Max wiring"
+    }
+  ],
+  "checks": [
+    "Native UBSan, publisher, Bluetooth crypto/OTA, all eight browser suites and both firmware builds passed",
+    "Desktop and mobile ordinary section navigation preserves CAD, Mouse and explicit Pause without MODE/RUN/HOLD writes",
+    "Mouse settings still opt in to Mouse; button test completion restores Mouse; AIR navigation preserves Mouse",
+    "Cube preview expiration restores its underlying mode; manual and physical mode controls, stale-poll and generation protections passed",
+    "Unchanged OTA partitions and original signed AIR 2.7.1; signed app/factory equality, embedded generated JS and capacity verified",
+    "Both updated six-page PDF guides rendered and visually checked"
+  ],
+  "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
+}

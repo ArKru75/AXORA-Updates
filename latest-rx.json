@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "2.7.1",
-  "size": 642768,
-  "sha256": "a5bd24300626602af98751ad008062666161ffb872c7408b9e522ac27a40c299",
+  "version": "2.7.2",
+  "size": 642896,
+  "sha256": "3c72c555f7ffad4854a528ec25a1690cb6439e62636824224291b102d6f0a347",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-bluetooth",
-    "commit": "17290eed86125123093ea24b8c40d4d02b0b112f"
+    "commit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516"
   },
   "notes": {
-    "uk": "Виправлено політику безпеки сторінки: фоновий логотип калібратора тепер відображається і через AXORA AIR. Для підсвічування центрів датчиків оновіть AXORA до 2.9.6. Пара зберігається. Після оновлення перезавантажте сторінку браузера.",
-    "en": "Fixed the page security policy so the calibrator background logo displays over AXORA AIR. Update AXORA to 2.9.6 for live sensor-center range highlighting. Pairing is preserved. Reload the browser page after updating."
+    "uk": "Горизонтальне прокручування ділить USB-канал із курсором. Відпускання кнопок має пріоритет. Стан Bluetooth і свіжість рухів відстежуються окремо.",
+    "en": "Horizontal scroll shares USB slots with pointer movement. Button releases take priority. Bluetooth status and fresh motion reports are tracked independently."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "2.9.12",
+  "recommendedAxoraVersion": "2.9.13",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",

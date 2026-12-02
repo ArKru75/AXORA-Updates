@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "2.9.12",
-  "size": 1034640,
-  "sha256": "b6157219d45bec6e5d0f1de10a6325a0941a80b54a6d82b19d564471f19144f1",
+  "version": "2.9.13",
+  "size": 1034608,
+  "sha256": "9542189631f42f1bd0e2aac53abfd500d0ac2c14f834f9c231e445aa6227ab16",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-bluetooth",
-    "commit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae"
+    "commit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516"
   },
   "notes": {
-    "uk": "Переходи між розділами калібратора й відкриття AXORA AIR більше не вмикають CAD примусово. Вибраний режим зберігається. Налаштування миші, як і раніше, вмикають Мишу. Для ручного перемикання використовуйте CAD / Миша / Пауза або довге натискання кнопки приладу. AIR 2.7.1 без змін. Після оновлення перезавантажте вкладки калібратора.",
-    "en": "Changing calibrator sections or opening AXORA AIR no longer forces CAD. Your chosen mode is preserved. Mouse settings still enable Mouse. Use CAD / Mouse / Pause or the physical long-press shortcut for intentional changes. AIR 2.7.1 is unchanged. Reload calibrator tabs after updating."
+    "uk": "Калібратор робить менше запитів через AIR, коректно обробляє заміну приладу та швидше перевіряє його доступність під час оновлення. Калібрування і пара зберігаються.",
+    "en": "The calibrator reduces routine radio requests, handles replacement devices correctly and checks reachability before updates. Calibration and pairing are preserved."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1"
   },
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "2.7.1",
+  "recommendedAirVersion": "2.7.2",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",

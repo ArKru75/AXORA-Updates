@@ -1,13 +1,13 @@
-# AXORA 2.9.12 · AXORA AIR 2.7.1
+# AXORA 2.9.13 · AXORA AIR 2.7.2
 
 Актуальна гілка: `codex/axora-bluetooth`. Залишено останню й попередню
 версії для кожного приладу. Оновлюйте AXORA через вебкалібратор;
-**AXORA AIR 2.7.1 не потребує повторного встановлення**.
+Оновіть **AXORA AIR до 2.7.2**, щоб отримати виправлення прокручування та відображення стану Bluetooth.
 
 | Прилад | Актуальна | Попередня |
 |---|---|---|
-| AXORA / AXORA Pro | [2.9.12](axora-max-tx-2.9.12.bin) | [2.9.11](axora-max-tx-2.9.11.bin) |
-| AXORA AIR | [2.7.1](axora-esp32-wireless-rx-2.7.1.bin) | [2.7.0](axora-esp32-wireless-rx-2.7.0.bin) |
+| AXORA / AXORA Pro | [2.9.13](axora-max-tx-2.9.13.bin) | [2.9.12](axora-max-tx-2.9.12.bin) |
+| AXORA AIR | [2.7.2](axora-esp32-wireless-rx-2.7.2.bin) | [2.7.1](axora-esp32-wireless-rx-2.7.1.bin) |
 
 ## Режими керування
 

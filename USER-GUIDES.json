@@ -1,29 +1,27 @@
 {
   "firmware": {
-    "AXORA": "2.9.12",
-    "AXORA AIR": "2.7.1"
+    "AXORA": "2.9.13",
+    "AXORA AIR": "2.7.2"
   },
   "files": [
     {
       "language": "uk",
       "file": "AXORA-User-Guide-UK.pdf",
       "pages": 6,
-      "bytes": 679907,
-      "sha256": "59e9b55556476defa50d291800e8cb5176dff1cb49e3d9a1b3680042dbc741db"
+      "bytes": 679905,
+      "sha256": "abe2c85e4f62fec2ed231ff9c50ef8f09cf9aa94cebaad238da3ba408cd9fa95"
     },
     {
       "language": "en",
       "file": "AXORA-User-Guide-EN.pdf",
       "pages": 6,
-      "bytes": 665101,
-      "sha256": "75d892fb7f5ff72ac64bc4a47d5ea5eae839df6ddfbb351df858d89d25d65a19"
+      "bytes": 665098,
+      "sha256": "4690eeb486963028c7ec4b0be58cda5a9361a18b7cf5a89e00524db423ac78cb"
     }
   ],
-  "sourceCommit": "2f54e694b5712e5d94112afe8c24b8bb96f117ae",
-  "sourcePath": "docs/user-guide/build_guides.py",
   "checks": [
-    "Both six-page PDFs rendered and visually checked",
-    "Ukrainian/English and no numeric IP addresses",
-    "Navigation preserves the selected mode; Mouse settings opt in and cube hover/physical resume remain documented"
-  ]
+    "Both six-page PDF guides rendered and visually checked"
+  ],
+  "sourceCommit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516",
+  "sourcePath": "docs/user-guide/build_guides.py"
 }
