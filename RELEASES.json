@@ -4,6 +4,20 @@
   "firmware": [
     {
       "role": "tx",
+      "version": "3.0.1",
+      "file": "axora-max-tx-3.0.1.bin",
+      "bytes": 1037344,
+      "sha256": "b685944764004086d4a0a2b6c63d0b55cc4d194f9b720c1b76b6b2674d2904c5"
+    },
+    {
+      "role": "rx",
+      "version": "3.0.1",
+      "file": "axora-esp32-wireless-rx-3.0.1.bin",
+      "bytes": 642928,
+      "sha256": "94819cd6364a05a63c3f80c035fb9f274fe1f04f01bfbc256b07170903faffbf"
+    },
+    {
+      "role": "tx",
       "version": "3.0.0",
       "file": "axora-max-tx-3.0.0.bin",
       "bytes": 1036672,

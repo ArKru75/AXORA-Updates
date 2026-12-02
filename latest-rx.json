@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "size": 642928,
-  "sha256": "1a964edd671243201937e92df3aefc788911a0a34a55bfaf2cb2daeaff95fdf5",
+  "sha256": "94819cd6364a05a63c3f80c035fb9f274fe1f04f01bfbc256b07170903faffbf",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "7720e4038934db098d4a5ef51aa7e0445bba18ed"
+    "commit": "fef90562df4dbc2d5b13a6f0cbbc7ca932884307"
   },
   "notes": {
     "uk": "Виправлено хибні індикатори «AXORA не відповідає» та «Калібратор недоступний» для версій AXORA з чотирьох частин, зокрема 2.9.14.2. Підтримуються також звичайні номери з трьох частин. Радіопротокол і збережена пара без змін.",
     "en": "Fixes false AXORA-not-responding and calibrator-unavailable indicators for four-part AXORA versions such as 2.9.14.2. Standard three-part versions remain supported. Radio protocol and saved pairing are unchanged."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "3.0.0",
+  "recommendedAxoraVersion": "3.0.1",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
