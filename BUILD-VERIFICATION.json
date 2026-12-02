@@ -1,38 +1,21 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "channel": "rgb13",
-  "sourceCommit": "fef90562df4dbc2d5b13a6f0cbbc7ca932884307",
-  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/46958346423",
-  "checks": {
-    "nativeTests": true,
-    "browserSuites": 8,
-    "allTwelveSidebarGeometriesIdentical": true,
-    "languages": [
-      "uk",
-      "en"
-    ],
-    "laptopViewport": "1366x768",
-    "mobileTouchTargetsPreserved": true,
-    "signatureVerifiedIndependently": true,
-    "compiledCompactStylesHash": "50df0b3a80d0d20883f75f5f3056a78efa7ad4cb7f1edb14f79c6a71df943303",
-    "otaFactoryEquality": true,
-    "physicalHardwareTest": false
-  },
   "tx": {
-    "version": "3.0.1",
+    "version": "3.0.2",
     "channel": "rgb13",
-    "sourceCommit": "fef90562df4dbc2d5b13a6f0cbbc7ca932884307",
+    "sourceCommit": "a7b2d18104d54f175ff6540cfa89d9e0a1db46ca",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.0.1.bin",
-    "appSha256": "b685944764004086d4a0a2b6c63d0b55cc4d194f9b720c1b76b6b2674d2904c5",
-    "appBytes": 1037344,
-    "factoryName": "axora-max-tx-3.0.1-factory.bin",
-    "factorySha256": "b1932a3fab413609f99e1abc9a3e575cd0071435ca57d15a6d1246709674b30a",
-    "factoryBytes": 1102880,
+    "appName": "axora-max-tx-3.0.2.bin",
+    "appSha256": "47fbbf85a1df063ffc014e787297bc0fa780120876a6c68b02abb1c058d46e46",
+    "appBytes": 1036768,
+    "factoryName": "axora-max-tx-3.0.2-factory.bin",
+    "factorySha256": "4f596eda9a2fe881dcbb511812402554b0237cd1a3453e2078408ae1b72a99bd",
+    "factoryBytes": 1102304,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 11232
+    "free": 11808
   },
   "rx": {
     "version": "3.0.1",
@@ -50,5 +33,17 @@
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1310720,
     "free": 667792
+  },
+  "sourceCommit": "a7b2d18104d54f175ff6540cfa89d9e0a1db46ca",
+  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/46964191465",
+  "checks": {
+    "nativeTests": true,
+    "browserSuites": 8,
+    "freshQuickDiagnostics": true,
+    "normalAndExpertCadAndMouseDesktopAndMobile": true,
+    "signatureVerifiedIndependently": true,
+    "otaFactoryEquality": true,
+    "embeddedCalibratorMatchesSource": true,
+    "physicalHardwareTest": false
   }
 }
