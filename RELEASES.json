@@ -10,6 +10,13 @@
       "sha256": "000ffefffe397b79d1ee3f21cb11e867279defc718765edc9004323fcf1a7cee"
     },
     {
+      "role": "rx",
+      "version": "3.0.2",
+      "file": "axora-esp32-wireless-rx-3.0.2.bin",
+      "bytes": 642224,
+      "sha256": "b07d49037b71c74078a6ad7104f85c301d6f7a7fac602ec6c8f827635c689a50"
+    },
+    {
       "role": "tx",
       "version": "3.0.2",
       "file": "axora-max-tx-3.0.2.bin",

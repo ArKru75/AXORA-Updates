@@ -1,27 +1,27 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.1",
-  "size": 642928,
-  "sha256": "94819cd6364a05a63c3f80c035fb9f274fe1f04f01bfbc256b07170903faffbf",
+  "version": "3.0.2",
+  "size": 642224,
+  "sha256": "b07d49037b71c74078a6ad7104f85c301d6f7a7fac602ec6c8f827635c689a50",
   "transport": "ble",
   "experimental": true,
+  "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "fef90562df4dbc2d5b13a6f0cbbc7ca932884307"
+    "commit": "0ed4463ff69aa9ff08f4d12a290419bce4c6071f"
   },
   "notes": {
-    "uk": "Виправлено хибні індикатори «AXORA не відповідає» та «Калібратор недоступний» для версій AXORA з чотирьох частин, зокрема 2.9.14.2. Підтримуються також звичайні номери з трьох частин. Радіопротокол і збережена пара без змін.",
-    "en": "Fixes false AXORA-not-responding and calibrator-unavailable indicators for four-part AXORA versions such as 2.9.14.2. Standard three-part versions remain supported. Radio protocol and saved pairing are unchanged."
+    "uk": "Компактна сторінка AXORA AIR для комп’ютера й телефона. Стан зв’язку і кнопка відкриття AXORA разом. Оновлення має окремий блок із повідомленнями про перебіг встановлення.",
+    "en": "Compact AXORA AIR page for desktop and phone. Link status sits next to Open AXORA. Updates have a dedicated panel with installation feedback."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "3.0.1",
+  "recommendedAxoraVersion": "3.0.3",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
     "trailerBytes": 128,
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872"
-  },
-  "channel": "rgb13"
+  }
 }
