@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.0.2",
-  "size": 1036768,
-  "sha256": "47fbbf85a1df063ffc014e787297bc0fa780120876a6c68b02abb1c058d46e46",
+  "version": "3.0.3",
+  "size": 1036896,
+  "sha256": "000ffefffe397b79d1ee3f21cb11e867279defc718765edc9004323fcf1a7cee",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "a7b2d18104d54f175ff6540cfa89d9e0a1db46ca"
+    "commit": "085fd6fd9680741c1ca91acd112ddffc4e84d8a9"
   },
   "notes": {
-    "uk": "Результати швидкої діагностики скидаються при поверненні до розділу. У звичайному режимі залишено основні налаштування CAD і миші. Для приладів каналу RGB13.",
-    "en": "Quick Diagnostics starts fresh when reopened. Normal mode shows the essential CAD and mouse settings. For RGB13 devices."
+    "uk": "Додано підпис «Інтерфейс». Швидка діагностика пропонує калібрування, коли його ще не збережено. Виправлено перемикання на AXORA Pro, коли входи попередньої моделі виглядали як затиснуті кнопки. Для каналу RGB13.",
+    "en": "Added an Interface label. Quick Diagnostics offers calibration when no full calibration is saved. Fixed switching to AXORA Pro when inputs under the previous model appeared to be held buttons. For the RGB13 channel."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
