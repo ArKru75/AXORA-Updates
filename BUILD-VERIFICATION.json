@@ -1,21 +1,21 @@
 {
-  "version": "3.0.3",
+  "version": "3.0.4",
   "channel": "rgb13",
   "tx": {
-    "version": "3.0.3",
+    "version": "3.0.4",
     "channel": "rgb13",
-    "sourceCommit": "085fd6fd9680741c1ca91acd112ddffc4e84d8a9",
+    "sourceCommit": "48098ee24d052e84609c09569a07ca4e00dfdff9",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.0.3.bin",
-    "appSha256": "000ffefffe397b79d1ee3f21cb11e867279defc718765edc9004323fcf1a7cee",
-    "appBytes": 1036896,
-    "factoryName": "axora-max-tx-3.0.3-factory.bin",
-    "factorySha256": "8b5b3bc7c1cec96cbb48afe9b1806fd46a97c47f222e50071007b54a86e4f227",
-    "factoryBytes": 1102432,
+    "appName": "axora-max-tx-3.0.4.bin",
+    "appSha256": "bee2f70b72e192feb240b50624e40b2bcc1a3cccc87d042e7339ee38350a7ffd",
+    "appBytes": 1036960,
+    "factoryName": "axora-max-tx-3.0.4-factory.bin",
+    "factorySha256": "96be56a381f9d01443e35dc932e5c267d8a193dc5648657b2191444f186f176e",
+    "factoryBytes": 1102496,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 11680
+    "free": 11616
   },
   "rx": {
     "version": "3.0.2",
@@ -34,14 +34,18 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "085fd6fd9680741c1ca91acd112ddffc4e84d8a9",
-  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/46969072103",
+  "sourceCommit": "48098ee24d052e84609c09569a07ca4e00dfdff9",
+  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/46977733999",
   "checks": {
     "nativeTests": true,
     "browserSuites": 8,
-    "diagnosticsCalibrationAction": true,
-    "localizedInterfaceSwitchDesktopAndMobile": true,
-    "modelSwitchWithStalePressedInputs": true,
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "bothPhysicalButtonLayouts": true,
+    "narrowestTestViewportPixels": 320,
+    "distinctHitTargetsAndButtonFeedback": true,
     "signatureVerifiedIndependently": true,
     "otaFactoryEquality": true,
     "embeddedCalibratorMatchesSource": true,
