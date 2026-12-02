@@ -1,94 +1,50 @@
 {
-  "version": "2.9.14.2",
-  "airVersion": "2.7.2",
+  "version": "3.0.0",
   "channel": "rgb13",
-  "sourceCommit": "ded2cb532a0d4c11f0d81d6a1b56acd1ee1d4f72",
-  "builder": "Official ESP-IDF v5.5.2 on the existing Windows self-hosted runner",
-  "firmwareChecks": {
-    "url": "https://github.com/ArKru75/AXORA/actions/runs/46895514163",
-    "sourceCommit": "ded2cb532a0d4c11f0d81d6a1b56acd1ee1d4f72",
-    "steps": [
-      "Native firmware and publisher regression tests",
-      "Desktop and mobile web regression tests",
-      "Build AXORA and verify OTA and factory images"
-    ],
-    "result": "success",
-    "note": "Those steps passed; that earlier run stopped at signing before the existing key path was supplied."
+  "sourceCommit": "7720e4038934db098d4a5ef51aa7e0445bba18ed",
+  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/46935562776",
+  "checks": {
+    "nativeTests": true,
+    "browserSuites": 8,
+    "laptopViewport": "1366x768",
+    "inlineNumericEditing": true,
+    "rainbowCalibrationProgress": true,
+    "signaturesVerifiedIndependently": true,
+    "embeddedCustomUpdateChannelsVerified": true,
+    "otaFactoryAppEquality": true,
+    "physicalHardwareTest": false
   },
-  "signing": {
-    "url": "https://github.com/ArKru75/AXORA/actions/runs/46904737153",
-    "result": "success",
-    "verifiedOriginalUnsignedSha256": "601e9a9ae18fd1f31fe2addbe818f4d0770cb964623048299550173b1b3bd0d9"
+  "tx": {
+    "version": "3.0.0",
+    "channel": "rgb13",
+    "sourceCommit": "7720e4038934db098d4a5ef51aa7e0445bba18ed",
+    "signatureVerified": true,
+    "appName": "axora-max-tx-3.0.0.bin",
+    "appSha256": "625f82296bac1a8a0065852b5ddcfc8f8c2b0b0cb563a95afcd5d527dedc41d2",
+    "appBytes": 1036672,
+    "factoryName": "axora-max-tx-3.0.0-factory.bin",
+    "factorySha256": "e2f6598b4a4df69d06b62275f0faeaf21dc97595ef9adef1b059d21a6ade8a1c",
+    "factoryBytes": 1102208,
+    "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
+    "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
+    "capacity": 1048576,
+    "free": 11904
   },
-  "hardwareTested": false,
-  "records": [
-    {
-      "role": "tx",
-      "version": "2.9.14.2",
-      "file": "axora-max-tx-2.9.14.2.bin",
-      "bytes": 1035040,
-      "sha256": "25b2fa23b82ce641dbcc095ed53d98bc5545ab0d6d7fd585fec9f33db1ae0917",
-      "capacity": 1048576,
-      "free": 13536,
-      "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
-      "signatureVerified": true,
-      "factory": {
-        "repository": "ArKru75/AXORA",
-        "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-        "file": "factory/custom-pro/axora-max-tx-2.9.14.2-factory.bin",
-        "url": "https://github.com/ArKru75/AXORA/blob/codex/axora-pro-gpio10-int-gpio13-rgb/factory/custom-pro/axora-max-tx-2.9.14.2-factory.bin",
-        "bytes": 1100576,
-        "sha256": "556d470452be1122961777bd769d562ec461d65d691c97b1ec198dfc41704db3"
-      }
-    }
-  ],
-  "models": [
-    {
-      "id": 0,
-      "name": "AXORA",
-      "buttons": [
-        9,
-        10,
-        11,
-        12
-      ],
-      "sensors": [
-        1,
-        2,
-        4,
-        5,
-        6,
-        7,
-        8,
-        3
-      ],
-      "rgb": 13
-    },
-    {
-      "id": 2,
-      "name": "AXORA Pro",
-      "input": "PCF8575",
-      "int": 10,
-      "scl": 11,
-      "sda": 12,
-      "sensors": [
-        1,
-        2,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9
-      ],
-      "rgb": 13
-    }
-  ],
-  "checks": [
-    "Original manufacturer ECDSA-P256-SHA256 signature independently verified",
-    "Signed factory/application equality and SHA-256 verified",
-    "Original 1 MiB OTA partition capacity retained",
-    "Embedded web assets point to codex/axora-rgb13",
-    "General codex/axora-bluetooth channel unchanged"
-  ]
+  "rx": {
+    "version": "3.0.0",
+    "role": "rx",
+    "sourceCommit": "7720e4038934db098d4a5ef51aa7e0445bba18ed",
+    "signatureVerified": true,
+    "unsignedAppSha256": "9fca20fb581dc890920ce5c64814b21362bd61e1311c2c0136ff1d46b1b4e80a",
+    "appName": "axora-esp32-wireless-rx-3.0.0.bin",
+    "appSha256": "1a964edd671243201937e92df3aefc788911a0a34a55bfaf2cb2daeaff95fdf5",
+    "appBytes": 642928,
+    "factoryName": "axora-esp32-wireless-rx-3.0.0-factory.bin",
+    "factorySha256": "e0a86edc53088358fa771af22b2e6816c966bb935846b7e2414cd6241acc13c0",
+    "factoryBytes": 708464,
+    "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
+    "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
+    "capacity": 1310720,
+    "free": 667792
+  }
 }

@@ -1,26 +1,27 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "2.7.2",
-  "size": 642896,
-  "sha256": "3c72c555f7ffad4854a528ec25a1690cb6439e62636824224291b102d6f0a347",
+  "version": "3.0.0",
+  "size": 642928,
+  "sha256": "1a964edd671243201937e92df3aefc788911a0a34a55bfaf2cb2daeaff95fdf5",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
-    "branch": "codex/axora-bluetooth",
-    "commit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516"
+    "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
+    "commit": "7720e4038934db098d4a5ef51aa7e0445bba18ed"
   },
   "notes": {
-    "uk": "Горизонтальне прокручування ділить USB-канал із курсором. Відпускання кнопок має пріоритет. Стан Bluetooth і свіжість рухів відстежуються окремо.",
-    "en": "Horizontal scroll shares USB slots with pointer movement. Button releases take priority. Bluetooth status and fresh motion reports are tracked independently."
+    "uk": "Виправлено хибні індикатори «AXORA не відповідає» та «Калібратор недоступний» для версій AXORA з чотирьох частин, зокрема 2.9.14.2. Підтримуються також звичайні номери з трьох частин. Радіопротокол і збережена пара без змін.",
+    "en": "Fixes false AXORA-not-responding and calibrator-unavailable indicators for four-part AXORA versions such as 2.9.14.2. Standard three-part versions remain supported. Radio protocol and saved pairing are unchanged."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "2.9.14",
+  "recommendedAxoraVersion": "3.0.0",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
     "trailerBytes": 128,
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872"
-  }
+  },
+  "channel": "rgb13"
 }

@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "2.9.14.2",
-  "size": 1035040,
-  "sha256": "25b2fa23b82ce641dbcc095ed53d98bc5545ab0d6d7fd585fec9f33db1ae0917",
+  "version": "3.0.0",
+  "size": 1036672,
+  "sha256": "625f82296bac1a8a0065852b5ddcfc8f8c2b0b0cb563a95afcd5d527dedc41d2",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "ded2cb532a0d4c11f0d81d6a1b56acd1ee1d4f72"
+    "commit": "7720e4038934db098d4a5ef51aa7e0445bba18ed"
   },
   "notes": {
-    "uk": "Окремий канал RGB13: RGB AXORA та Pro — GPIO13; кнопки звичайної AXORA B1..B4 — GPIO9..12, S8 — GPIO3; Pro INT10/SCL11/SDA12, S8 — GPIO9. Потрібне відповідне перепідключення. Калібрування, пара та призначення кнопок зберігаються.",
-    "en": "Isolated RGB13 channel: AXORA and Pro RGB on GPIO13; AXORA B1..B4 on GPIO9..12, S8 on GPIO3; Pro INT10/SCL11/SDA12, S8 on GPIO9. Rewire to match before installation. Calibration, pairing and button assignments are retained."
+    "uk": "Версія 3.0: райдужний прогрес калібрування, компактні налаштування CAD і миші, введення чисел на місці. Окремий канал RGB13: RGB AXORA та Pro — GPIO13; кнопки звичайної AXORA B1..B4 — GPIO9..12, S8 — GPIO3; Pro INT10/SCL11/SDA12. Потрібне відповідне перепідключення. Калібрування, пара та призначення кнопок зберігаються.",
+    "en": "Version 3.0: rainbow calibration progress, compact CAD and mouse settings, inline numeric editing. Isolated RGB13 channel: AXORA and Pro RGB on GPIO13; AXORA B1..B4 on GPIO9..12, S8 on GPIO3; Pro INT10/SCL11/SDA12. Rewire to match before installation. Calibration, pairing and button assignments are retained."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
-    "variant": "rgb13-axora-buttons9-12-s8gpio3-pros8gpio9",
+    "variant": "rgb13-buttons9-12-s8gpio3",
     "rgb": 13,
     "axoraButtons": [
       9,
@@ -39,21 +39,21 @@
     "pro": {
       "int": 10,
       "scl": 11,
-      "sda": 12
-    },
-    "proSensors": [
-      1,
-      2,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-    ]
+      "sda": 12,
+      "sensors": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
   },
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "2.7.2",
+  "recommendedAirVersion": "3.0.0",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
