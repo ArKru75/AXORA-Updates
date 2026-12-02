@@ -1,4 +1,4 @@
-# AXORA 2.9.13 · AXORA AIR 2.7.2
+# AXORA 2.9.14 · AXORA AIR 2.7.2
 
 Актуальна гілка: `codex/axora-bluetooth`. Залишено останню й попередню
 версії для кожного приладу. Оновлюйте AXORA через вебкалібратор;
@@ -6,8 +6,14 @@
 
 | Прилад | Актуальна | Попередня |
 |---|---|---|
-| AXORA / AXORA Pro | [2.9.13](axora-max-tx-2.9.13.bin) | [2.9.12](axora-max-tx-2.9.12.bin) |
+| AXORA / AXORA Pro | [2.9.14](axora-max-tx-2.9.14.bin) | [2.9.13](axora-max-tx-2.9.13.bin) |
 | AXORA AIR | [2.7.2](axora-esp32-wireless-rx-2.7.2.bin) | [2.7.1](axora-esp32-wireless-rx-2.7.1.bin) |
+
+## Кнопки AXORA Pro
+
+Версія 2.9.14 зменшує частоту I²C до 100 кГц і повторює невдале зчитування.
+SDA — GPIO10, SCL — GPIO11, INT — GPIO12, адреса `0x20`. Підключайте VCC
+модуля до 3,3 В і використовуйте спільний GND. AXORA AIR 2.7.2 сумісна.
 
 ## Режими керування
 

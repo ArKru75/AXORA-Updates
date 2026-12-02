@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "2.9.13",
-  "size": 1034608,
-  "sha256": "9542189631f42f1bd0e2aac53abfd500d0ac2c14f834f9c231e445aa6227ab16",
+  "version": "2.9.14",
+  "size": 1034640,
+  "sha256": "a64e1b79c2d57b0e153618d230d637faa4231676ace922b55c33371e22aa3173",
   "transport": "ble",
   "experimental": true,
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-bluetooth",
-    "commit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516"
+    "commit": "260b79da400b9b466ecc37947dc9614a16cd59c0"
   },
   "notes": {
-    "uk": "Калібратор робить менше запитів через AIR, коректно обробляє заміну приладу та швидше перевіряє його доступність під час оновлення. Калібрування і пара зберігаються.",
-    "en": "The calibrator reduces routine radio requests, handles replacement devices correctly and checks reachability before updates. Calibration and pairing are preserved."
+    "uk": "Стабілізовано зчитування кнопок AXORA Pro. Частота I²C знижена до 100 кГц. Після разової помилки прилад повторює зчитування. Якщо блок не відповідає після повтору, кнопки відпускаються. AXORA AIR 2.7.2 сумісна.",
+    "en": "Stabilizes AXORA Pro button reads. I²C now runs at 100 kHz and a failed sample is retried. If the expander still does not respond, the keys are released. Compatible with AXORA AIR 2.7.2."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1"

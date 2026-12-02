@@ -1,33 +1,33 @@
 {
-  "version": "2.9.13",
+  "version": "2.9.14",
   "airVersion": "2.7.2",
-  "sourceCommit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516",
+  "sourceCommit": "260b79da400b9b466ecc37947dc9614a16cd59c0",
   "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
   "channel": "experimental",
   "ci": {
     "status": "success",
-    "url": "https://github.com/ArKru75/AXORA/actions/runs/46851911811",
-    "sourceCommit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516"
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46854267739",
+    "sourceCommit": "260b79da400b9b466ecc37947dc9614a16cd59c0"
   },
   "hardwareTested": false,
   "records": [
     {
       "device": "AXORA / AXORA Pro",
       "role": "tx",
-      "version": "2.9.13",
-      "file": "axora-max-tx-2.9.13.bin",
-      "bytes": 1034608,
+      "version": "2.9.14",
+      "file": "axora-max-tx-2.9.14.bin",
+      "bytes": 1034640,
       "capacity": 1048576,
-      "free": 13968,
-      "sha256": "9542189631f42f1bd0e2aac53abfd500d0ac2c14f834f9c231e445aa6227ab16",
+      "free": 13936,
+      "sha256": "a64e1b79c2d57b0e153618d230d637faa4231676ace922b55c33371e22aa3173",
       "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
       "signatureVerified": true,
       "factory": {
         "repository": "ArKru75/AXORA",
         "branch": "main",
-        "file": "factory/bluetooth/axora-max-tx-2.9.13-factory.bin",
-        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.13-factory.bin",
-        "sha256": "619fe3da13f03acbecf6fb562aecef5887a8e35ee6495a337a32693cb92d14cb"
+        "file": "factory/bluetooth/axora-max-tx-2.9.14-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.14-factory.bin",
+        "sha256": "ce0aca390b15a5d7c4746d72e7cb0be53ceb9c27894f5a89999a22c1a1aec914"
       }
     },
     {
@@ -78,10 +78,10 @@
     }
   ],
   "checks": [
-    "Native, desktop/mobile browser, and both ESP32-S3 builds passed",
-    "Receiver mouse report arbitration, retry, and button release priority",
-    "Browser status traffic, update preflight, and device replacement regression coverage",
-    "Both publisher signatures, unchanged partitions and app/factory equality verified"
+    "Native tests, desktop/mobile browser suites and both ESP32-S3 builds passed",
+    "PCF8575 retry, latch reinitialization, persistent failure, and recovery tested",
+    "Manufacturer signature, original OTA layout and app/factory equality verified",
+    "Original signed AIR 2.7.2 files retained"
   ],
   "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
 }

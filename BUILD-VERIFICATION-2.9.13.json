@@ -1,0 +1,87 @@
+{
+  "version": "2.9.13",
+  "airVersion": "2.7.2",
+  "sourceCommit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516",
+  "builder": "Local self-hosted Windows toolchain, official ESP-IDF v5.5.2, GCC 14.2.0",
+  "channel": "experimental",
+  "ci": {
+    "status": "success",
+    "url": "https://github.com/ArKru75/AXORA/actions/runs/46851911811",
+    "sourceCommit": "ef7c0975c7764c2bf2c45065a90d6a0bf5e51516"
+  },
+  "hardwareTested": false,
+  "records": [
+    {
+      "device": "AXORA / AXORA Pro",
+      "role": "tx",
+      "version": "2.9.13",
+      "file": "axora-max-tx-2.9.13.bin",
+      "bytes": 1034608,
+      "capacity": 1048576,
+      "free": 13968,
+      "sha256": "9542189631f42f1bd0e2aac53abfd500d0ac2c14f834f9c231e445aa6227ab16",
+      "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
+      "signatureVerified": true,
+      "factory": {
+        "repository": "ArKru75/AXORA",
+        "branch": "main",
+        "file": "factory/bluetooth/axora-max-tx-2.9.13-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-max-tx-2.9.13-factory.bin",
+        "sha256": "619fe3da13f03acbecf6fb562aecef5887a8e35ee6495a337a32693cb92d14cb"
+      }
+    },
+    {
+      "device": "AXORA AIR",
+      "role": "rx",
+      "version": "2.7.2",
+      "file": "axora-esp32-wireless-rx-2.7.2.bin",
+      "bytes": 642896,
+      "capacity": 1310720,
+      "free": 667824,
+      "sha256": "3c72c555f7ffad4854a528ec25a1690cb6439e62636824224291b102d6f0a347",
+      "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
+      "signatureVerified": true,
+      "factory": {
+        "repository": "ArKru75/AXORA",
+        "branch": "main",
+        "file": "factory/bluetooth/axora-esp32-wireless-rx-2.7.2-factory.bin",
+        "url": "https://github.com/ArKru75/AXORA/blob/main/factory/bluetooth/axora-esp32-wireless-rx-2.7.2-factory.bin",
+        "sha256": "2b8e054102434e3d4a0f1dd9f91b441f0835a68c1db0fb1920180649ee696c8e"
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": 0,
+      "name": "AXORA",
+      "buttons": 4,
+      "leds": 7,
+      "pins": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "actions": [
+        "Escape",
+        "Fit",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "AXORA Pro",
+      "buttons": 15,
+      "leds": 7,
+      "input": "PCF8575, existing former Max wiring"
+    }
+  ],
+  "checks": [
+    "Native, desktop/mobile browser, and both ESP32-S3 builds passed",
+    "Receiver mouse report arbitration, retry, and button release priority",
+    "Browser status traffic, update preflight, and device replacement regression coverage",
+    "Both publisher signatures, unchanged partitions and app/factory equality verified"
+  ],
+  "pendingHardwareChecks": "See docs/COMMERCIAL_RELEASE_CHECKLIST.md in source repository. No device was flashed."
+}
