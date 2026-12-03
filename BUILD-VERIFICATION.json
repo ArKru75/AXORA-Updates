@@ -1,21 +1,21 @@
 {
-  "version": "3.0.5",
+  "version": "3.0.6",
   "channel": "rgb13",
   "tx": {
-    "version": "3.0.5",
+    "version": "3.0.6",
     "channel": "rgb13",
-    "sourceCommit": "aac80862bdee5a3f2cdd1d68c011ea89adef050b",
+    "sourceCommit": "cb72b23d5ab2abbe62bd58bbab08f1be4313ec51",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.0.5.bin",
-    "appSha256": "33e438f0c21e02ef99c14f77bbffe5f4889309312aca695c9a235b78c7dbfc2d",
-    "appBytes": 1039904,
-    "factoryName": "axora-max-tx-3.0.5-factory.bin",
-    "factorySha256": "273e862731f17fefc6ae165e93c53b7fc23e733a60146f983978a0c192a57d9d",
-    "factoryBytes": 1105440,
+    "appName": "axora-max-tx-3.0.6.bin",
+    "appSha256": "51cbb0763dcba97f04c39e669a0697cdc7b801a68a368b35bc134209384abd75",
+    "appBytes": 1040032,
+    "factoryName": "axora-max-tx-3.0.6-factory.bin",
+    "factorySha256": "271569a1abd4a553b3ce9ceee229a09da99f2d5e3b4883ab59c0c714083263ec",
+    "factoryBytes": 1105568,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 8672
+    "free": 8544
   },
   "rx": {
     "version": "3.0.2",
@@ -34,23 +34,15 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "aac80862bdee5a3f2cdd1d68c011ea89adef050b",
-  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/47073990354",
+  "sourceCommit": "cb72b23d5ab2abbe62bd58bbab08f1be4313ec51",
+  "workflow": "https://github.com/ArKru75/AXORA/actions/runs/47087753537",
   "checks": {
     "nativeTests": true,
     "browserSuites": 8,
-    "models": [
-      "AXORA",
-      "AXORA Pro"
-    ],
-    "posesPerModel": 12,
-    "checkedViewportWidths": [
-      390,
-      1280
-    ],
+    "middleButtonLatchAndRelease": true,
+    "middleButtonYawAndTiltRejection": true,
     "signatureVerifiedIndependently": true,
     "otaFactoryEquality": true,
-    "embeddedCalibratorMatchesSource": true,
     "physicalHardwareTest": false
   },
   "airWorkflow": {
