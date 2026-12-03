@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.0.4",
-  "size": 1036960,
-  "sha256": "bee2f70b72e192feb240b50624e40b2bcc1a3cccc87d042e7339ee38350a7ffd",
+  "version": "3.0.5",
+  "size": 1039904,
+  "sha256": "33e438f0c21e02ef99c14f77bbffe5f4889309312aca695c9a235b78c7dbfc2d",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "48098ee24d052e84609c09569a07ca4e00dfdff9"
+    "commit": "aac80862bdee5a3f2cdd1d68c011ea89adef050b"
   },
   "notes": {
-    "uk": "Схеми кнопок AXORA та AXORA Pro відтворюють форму й розташування реальних клавіш. Призначення відкриваються на клавішах, а перевірені клавіші підсвічуються зеленим. Для каналу RGB13.",
-    "en": "The AXORA and AXORA Pro button layouts match the physical key shapes and positions. Assignments open on the keys, and tested keys are highlighted in green. For the RGB13 channel."
+    "uk": "У калібраторі використано нові зображення AXORA та AXORA Pro. Стрілки всіх 12 рухів вирівняно відносно рукоятки. Для каналу RGB13.",
+    "en": "Updated the AXORA and AXORA Pro calibration renders and aligned all 12 direction arrows to the handle. For the RGB13 channel."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
