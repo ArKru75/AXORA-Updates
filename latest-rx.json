@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "size": 642224,
-  "sha256": "b07d49037b71c74078a6ad7104f85c301d6f7a7fac602ec6c8f827635c689a50",
+  "sha256": "48d410804c3246827877e370843106631467c7ea66ee1becc70847eb5c1bc25b",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "0ed4463ff69aa9ff08f4d12a290419bce4c6071f"
+    "commit": "17b2d3f164bcc87e6180af4fe23343a5cd80ff4f"
   },
   "notes": {
-    "uk": "Компактна сторінка AXORA AIR для комп’ютера й телефона. Стан зв’язку і кнопка відкриття AXORA разом. Оновлення має окремий блок із повідомленнями про перебіг встановлення.",
-    "en": "Compact AXORA AIR page for desktop and phone. Link status sits next to Open AXORA. Updates have a dedicated panel with installation feedback."
+    "uk": "AXORA AIR переходить в енергозбереження, коли положення та стан кнопок миші не змінюються, зокрема при фіксації кнопки.",
+    "en": "AXORA AIR can enter power saving when mouse motion and button states stop changing, including while a mouse button is latched."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "3.0.3",
+  "recommendedAxoraVersion": "3.0.9",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
