@@ -61,5 +61,7 @@
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872"
   },
   "releaseName": "3.2.3 BETA",
-  "prerelease": true
+  "prerelease": true,
+  "downloadUrl": "https://raw.githubusercontent.com/ArKru75/AXORA-Updates/70b5c03ac481f05d14dcdcf10b3988293f4dfd77/axora-max-tx-3.2.3.bin",
+  "supersededBy": "3.2.3"
 }
