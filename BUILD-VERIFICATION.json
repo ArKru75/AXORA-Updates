@@ -1,21 +1,21 @@
 {
-  "version": "3.2.6",
+  "version": "3.2.7",
   "channel": "rgb13",
   "tx": {
-    "version": "3.2.6",
+    "version": "3.2.7",
     "channel": "rgb13",
-    "sourceCommit": "a47db1a94de7dcb51aac12a37990c39e1a5af73c",
+    "sourceCommit": "81f355cff82113933894461b22f949d147dc4699",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.2.6.bin",
-    "appSha256": "b75954f626771037ed4c51c4ff2cdfaf79f7ae55006d7502ec5058d28cb2129b",
-    "appBytes": 1045072,
-    "factoryName": "axora-max-tx-3.2.6-factory.bin",
-    "factorySha256": "7d1e4d1daa8de428273dccba786d6ea1a1b104589002b841e142b957c2992a19",
-    "factoryBytes": 1110608,
+    "appName": "axora-max-tx-3.2.7.bin",
+    "appSha256": "b7ea00d559cce88323987aea85c8a1639b00d2cb2af8022ccd79109fdc07982d",
+    "appBytes": 1045392,
+    "factoryName": "axora-max-tx-3.2.7-factory.bin",
+    "factorySha256": "c9fa86a2b6bc83a3b39fe3719e4c6924eb0b4dfd80eca58672527046b5b92c16",
+    "factoryBytes": 1110928,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 3504
+    "free": 3184
   },
   "rx": {
     "version": "3.0.3",
@@ -34,16 +34,18 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "a47db1a94de7dcb51aac12a37990c39e1a5af73c",
+  "sourceCommit": "81f355cff82113933894461b22f949d147dc4699",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
+    "darkLearningHint": true,
     "signatureVerified": true,
+    "browserRegressionChecked": true,
+    "transparentOuterBackgroundOnBothModels": true,
+    "unchangedPressAndLearningColors": true,
     "turquoiseTestedKeysOnBothModels": true,
-    "otaFactoryEquality": true,
     "physicalHardwareTest": false,
     "factoryPublished": true,
-    "unchangedPressAndLearningColors": true,
-    "browserRegressionChecked": true
+    "otaFactoryEquality": true
   },
   "airWorkflow": {
     "version": "3.0.3",
@@ -58,7 +60,7 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "74d52a5fa94d10b6015338dfb6884c41e765f7853970d34d5df91cd5e3a4301f",
+  "unsignedAppSha256": "1fcbad8b0988448e142a39b7f71ebdad16712fe2716f615621a80fe8cf119276",
   "signingProvider": "Google Cloud KMS",
-  "factorySourceCommit": "c3ec0ea0dcdfddd34166b7a9f349df18927a4a01"
+  "factorySourceCommit": "e2e124c7be5dd31476b2e8b407ab50febe9712fd"
 }
