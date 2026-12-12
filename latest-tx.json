@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.1.3",
-  "size": 1047552,
-  "sha256": "23d1b47c299145233419451deeb43618a3897fb32446d8b7f80042165beaa48f",
+  "version": "3.1.4",
+  "size": 1047520,
+  "sha256": "0a8c4b5800598ce401f0a45f6c411f370a431712576538a813b8dfda78cb1a45",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "65cfd415ef3c1d5f6475dc141b7d5d23e3e18150"
+    "commit": "461af9146ba15d4f907821108ebf3ba63815c528"
   },
   "notes": {
-    "uk": "Експертний режим → Кнопки → Навчання кнопок: призначення фізичних входів за підсвічуванням схеми. Піни, дії кнопок і калібрування не змінюються автоматично.",
-    "en": "Expert → Buttons → Learn button inputs: map the wired inputs using the highlighted layout. Existing pin definitions, button actions and calibration are preserved."
+    "uk": "У навчанні кнопок червоний і зелений кольори заповнюють саму кнопку на схемі. Прив’язки та калібрування не змінюються.",
+    "en": "In button learning, red and green now fill the key on the layout itself. Button mappings and calibration are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
