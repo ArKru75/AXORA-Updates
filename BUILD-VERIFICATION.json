@@ -1,21 +1,21 @@
 {
-  "version": "3.1.2",
+  "version": "3.1.3",
   "channel": "rgb13",
   "tx": {
-    "version": "3.1.2",
+    "version": "3.1.3",
     "channel": "rgb13",
-    "sourceCommit": "5d07f524d484a5da11a6b04c7a7c19be2630dd0c",
+    "sourceCommit": "65cfd415ef3c1d5f6475dc141b7d5d23e3e18150",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.1.2.bin",
-    "appSha256": "7b627561d5e8766ef36db03ae97a0bf78565466a04f4fd96746c3bd1437b637f",
-    "appBytes": 1047216,
-    "factoryName": "axora-max-tx-3.1.2-factory.bin",
-    "factorySha256": "fd3b223fb6a1f106ed673e22a14f9306d1f725aac998c15679ed648a6339b00d",
-    "factoryBytes": 1112752,
+    "appName": "axora-max-tx-3.1.3.bin",
+    "appSha256": "23d1b47c299145233419451deeb43618a3897fb32446d8b7f80042165beaa48f",
+    "appBytes": 1047552,
+    "factoryName": "axora-max-tx-3.1.3-factory.bin",
+    "factorySha256": "604c6a84ac898e6633d403663b09b048e7a1e8f14a8128199d0be7e80bbaadfd",
+    "factoryBytes": 1113088,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 1360
+    "free": 1024
   },
   "rx": {
     "version": "3.0.3",
@@ -34,14 +34,14 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "5d07f524d484a5da11a6b04c7a7c19be2630dd0c",
-  "buildEnvironment": "ESP-IDF 5.5.2, Windows local build",
+  "sourceCommit": "65cfd415ef3c1d5f6475dc141b7d5d23e3e18150",
+  "buildEnvironment": "ESP-IDF 5.5.2, ArKruPC Windows local build",
   "checks": {
     "nativeRegressionTests": true,
-    "browserRegressionTests": true,
-    "cadDuplicateModeCommands": true,
+    "buttonLearningProtocol": true,
+    "expertButtonLearningBrowser": true,
     "calibratorVersionMatchesFirmware": true,
-    "signatureVerifiedIndependently": true,
+    "signatureVerified": true,
     "otaFactoryEquality": true,
     "physicalHardwareTest": false
   },
