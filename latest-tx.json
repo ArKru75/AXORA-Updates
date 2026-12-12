@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.1.8",
-  "size": 1047936,
-  "sha256": "6660b8a9cc25823a82514aabd918a4643fabcb8e64aaccea2635bbb5fcd3feed",
+  "version": "3.1.9",
+  "size": 1048112,
+  "sha256": "0a2ba67ad916874f2a4b3c1b958351fdc754146aadab879bdb5e5eaf44b639b1",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "0146bbdb33fc0a1d7be1ddadd11cc06de789539c"
+    "commit": "08dd03be86612c69e1d59007715caa18eed90d8c"
   },
   "notes": {
-    "uk": "У шапці «Сервіс» має іконку гайкового ключа. Перехід в інтерфейс «Експерт» запитує пароль. У широкому вигляді «Перевірка миші» має однакові відступи зверху і справа в обох інтерфейсах.",
-    "en": "Service now has a wrench icon. Entering the Expert interface prompts for a password. On wide screens, the mouse test has equal top and right insets in either interface."
+    "uk": "Компактне вікно «Вхід в інтерфейс Експерт» у стилі AXORA: підпис над полем, однакові кнопки й повідомлення про помилку без перекриття. Пароль не змінено.",
+    "en": "Compact Expert interface sign-in in the AXORA style: a label over the field, even buttons, and a separate error message. Password unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
