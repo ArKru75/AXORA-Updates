@@ -1,16 +1,16 @@
 {
-  "version": "3.2.0",
+  "version": "3.2.1",
   "channel": "rgb13",
   "tx": {
-    "version": "3.2.0",
+    "version": "3.2.1",
     "channel": "rgb13",
-    "sourceCommit": "432b6a60501bb241dfdbd3d2c1f09ec2f41b1bbe",
+    "sourceCommit": "27af6b3a8ac8a6ca57ebc0424b46486a4ad441f5",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.2.0.bin",
-    "appSha256": "58164d0c1a6f609f2b59b625e01cd91d377bd12511697e14b98005a5cdf6e642",
+    "appName": "axora-max-tx-3.2.1.bin",
+    "appSha256": "aa6d86ccaeee46d8aa0a0cf7545fd44e8b719c009f6514ce1db77dcbfa180285",
     "appBytes": 1048384,
-    "factoryName": "axora-max-tx-3.2.0-factory.bin",
-    "factorySha256": "bb841715b1cd7c1346c44c84c43bad78be82bdf16dc346e89b62cc1bbff35d6e",
+    "factoryName": "axora-max-tx-3.2.1-factory.bin",
+    "factorySha256": "f6e091f64a54217301fa38e057f97711f79802d80beeff6820874cfaeb74ff12",
     "factoryBytes": 1113920,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
@@ -34,10 +34,10 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "432b6a60501bb241dfdbd3d2c1f09ec2f41b1bbe",
+  "sourceCommit": "27af6b3a8ac8a6ca57ebc0424b46486a4ad441f5",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "expertButtonsAlignWithPasswordFieldAt3203901280": true,
+    "equalExpertDialogPaddingAt3203901280": true,
     "expertUnlockBehaviorUnchanged": true,
     "browserRegressionChecked": true,
     "calibratorVersionMatchesFirmware": true,
@@ -58,6 +58,6 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "99c857a9b60bb96da1fce33862e51b0ce94a0e12aa36f960fd84da0cf95e4783",
+  "unsignedAppSha256": "c2359fa7feb44677e1090555a2af6a377843548381c2dbba75ad9d9b547b22cd",
   "signingProvider": "Google Cloud KMS"
 }
