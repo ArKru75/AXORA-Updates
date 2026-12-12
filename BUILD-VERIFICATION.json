@@ -1,16 +1,16 @@
 {
-  "version": "3.1.10",
+  "version": "3.2.0",
   "channel": "rgb13",
   "tx": {
-    "version": "3.1.10",
+    "version": "3.2.0",
     "channel": "rgb13",
-    "sourceCommit": "299bed9a6b912777e23739b72fa73af705a8295b",
+    "sourceCommit": "432b6a60501bb241dfdbd3d2c1f09ec2f41b1bbe",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.1.10.bin",
-    "appSha256": "abb3d7819fa0f261e3e13e913d8872a613748acb273d0c3250c99577a1441a55",
+    "appName": "axora-max-tx-3.2.0.bin",
+    "appSha256": "58164d0c1a6f609f2b59b625e01cd91d377bd12511697e14b98005a5cdf6e642",
     "appBytes": 1048384,
-    "factoryName": "axora-max-tx-3.1.10-factory.bin",
-    "factorySha256": "766d3828f053626a96a71c3a1f6a27d33c859a68568ff16599b5f41d8b1e2b02",
+    "factoryName": "axora-max-tx-3.2.0-factory.bin",
+    "factorySha256": "bb841715b1cd7c1346c44c84c43bad78be82bdf16dc346e89b62cc1bbff35d6e",
     "factoryBytes": 1113920,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
@@ -34,12 +34,11 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "299bed9a6b912777e23739b72fa73af705a8295b",
+  "sourceCommit": "432b6a60501bb241dfdbd3d2c1f09ec2f41b1bbe",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "transparentCalibrationCompositing": true,
-    "smallerButtonAndIndicatorDiagrams": true,
-    "expertFieldAlignedWithTitle": true,
+    "expertButtonsAlignWithPasswordFieldAt3203901280": true,
+    "expertUnlockBehaviorUnchanged": true,
     "browserRegressionChecked": true,
     "calibratorVersionMatchesFirmware": true,
     "signatureVerified": true,
@@ -59,6 +58,6 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "70fc8431ea03e7a0c8466a1a03f82764fce2729a7843d856741081fdef3900c8",
+  "unsignedAppSha256": "99c857a9b60bb96da1fce33862e51b0ce94a0e12aa36f960fd84da0cf95e4783",
   "signingProvider": "Google Cloud KMS"
 }
