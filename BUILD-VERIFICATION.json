@@ -1,21 +1,21 @@
 {
-  "version": "3.3.2",
+  "version": "3.3.3",
   "channel": "rgb13",
   "tx": {
-    "version": "3.3.2",
+    "version": "3.3.3",
     "channel": "rgb13",
-    "sourceCommit": "b86086effd8aef154edaa352e7aaca3eac944904",
+    "sourceCommit": "e2126d151623e64a6e61b1a866e4af20204471e0",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.3.2.bin",
-    "appSha256": "29215405db48b0e7d9a16646d6b20f266415ffe923235d947cb5ba2b38bbd837",
-    "appBytes": 1042560,
-    "factoryName": "axora-max-tx-3.3.2-factory.bin",
-    "factorySha256": "5fff8b113186dd7ddd37427a7118801b8a71833ec8caa8780acabba17b56e8e7",
-    "factoryBytes": 1108096,
+    "appName": "axora-max-tx-3.3.3.bin",
+    "appSha256": "f17e9a6001788618f6b4a75cd55523b08b68f16e98100097a180dc1cb3681df7",
+    "appBytes": 1043024,
+    "factoryName": "axora-max-tx-3.3.3-factory.bin",
+    "factorySha256": "e278875b9877654954783b69382d6790cc357110c164a423eab782e4eb9abe28",
+    "factoryBytes": 1108560,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 6016
+    "free": 5552
   },
   "rx": {
     "version": "3.0.3",
@@ -34,24 +34,25 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "b86086effd8aef154edaa352e7aaca3eac944904",
+  "sourceCommit": "e2126d151623e64a6e61b1a866e4af20204471e0",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "buttonLegendAndOfficialWordmarkChecked": true,
-    "centerTableBothLanguagesAndWidthsChecked": true,
-    "lightingLayoutBothLanguagesAndScreenSizes": true,
-    "buttonAutoFinishBothModelsAndAllControlModes": true,
     "darkLearningHint": true,
-    "browserRegressionChecked": true,
-    "physicalHardwareTest": false,
-    "factoryPublished": true,
     "unchangedPressAndLearningColors": true,
     "transparentOuterBackgroundOnBothModels": true,
-    "signatureVerified": true,
+    "browserRegressionChecked": true,
     "otaFactoryEquality": true,
-    "buttonPanelBoundsBothModelsChecked": true,
+    "factoryPublished": true,
+    "turquoiseTestedKeysOnBothModels": true,
+    "buttonLegendAndOfficialWordmarkChecked": true,
+    "signatureVerified": true,
     "calibratorDarkSurfaceAudit": true,
-    "turquoiseTestedKeysOnBothModels": true
+    "physicalHardwareTest": false,
+    "buttonAndCadHeaderActionsChecked": true,
+    "buttonPanelBoundsBothModelsChecked": true,
+    "lightingLayoutBothLanguagesAndScreenSizes": true,
+    "centerTableBothLanguagesAndWidthsChecked": true,
+    "buttonAutoFinishBothModelsAndAllControlModes": true
   },
   "airWorkflow": {
     "version": "3.0.3",
@@ -66,7 +67,7 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "d8487dd6533b25460fc2b5867b609c1510c8a5ce76a2fd93a80715a5b3e4ebd1",
+  "unsignedAppSha256": "c72afa88a7445634ac3893801aa970724509f5c9b76e67e6b0f4f9928af830ab",
   "signingProvider": "Google Cloud KMS",
-  "factorySourceCommit": "ef5e8b32a4a88976d239bcf2ed5e321daba6d43c"
+  "factorySourceCommit": "0ab23242af17d19e15b3daacd4757e3a7537fa82"
 }
