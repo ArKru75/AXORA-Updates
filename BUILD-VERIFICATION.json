@@ -1,21 +1,21 @@
 {
-  "version": "3.2.5",
+  "version": "3.2.6",
   "channel": "rgb13",
   "tx": {
-    "version": "3.2.5",
+    "version": "3.2.6",
     "channel": "rgb13",
-    "sourceCommit": "5e4ce91a5a20c56135a1cf2edc9f9f131c0bc22d",
+    "sourceCommit": "a47db1a94de7dcb51aac12a37990c39e1a5af73c",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.2.5.bin",
-    "appSha256": "50e642ed6e426d19cb44c04e0627bfd6ae5945ea995cd2227962368ef69712f4",
-    "appBytes": 1045056,
-    "factoryName": "axora-max-tx-3.2.5-factory.bin",
-    "factorySha256": "b03976dfd86faccce0caff0b0f5118041e9121b3b1315a6b8e76fec1b688c487",
-    "factoryBytes": 1110592,
+    "appName": "axora-max-tx-3.2.6.bin",
+    "appSha256": "b75954f626771037ed4c51c4ff2cdfaf79f7ae55006d7502ec5058d28cb2129b",
+    "appBytes": 1045072,
+    "factoryName": "axora-max-tx-3.2.6-factory.bin",
+    "factorySha256": "7d1e4d1daa8de428273dccba786d6ea1a1b104589002b841e142b957c2992a19",
+    "factoryBytes": 1110608,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 3520
+    "free": 3504
   },
   "rx": {
     "version": "3.0.3",
@@ -34,18 +34,16 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "5e4ce91a5a20c56135a1cf2edc9f9f131c0bc22d",
+  "sourceCommit": "a47db1a94de7dcb51aac12a37990c39e1a5af73c",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "serviceModeLabelsInUkAndEn": true,
     "signatureVerified": true,
+    "turquoiseTestedKeysOnBothModels": true,
+    "otaFactoryEquality": true,
     "physicalHardwareTest": false,
     "factoryPublished": true,
-    "legacyKeyOverlaysRemoved": true,
-    "browserRegressionChecked": true,
-    "bothModelsBothLanguages": true,
-    "otaFactoryEquality": true,
-    "liveIndicatorWithTransparentCorners": true
+    "unchangedPressAndLearningColors": true,
+    "browserRegressionChecked": true
   },
   "airWorkflow": {
     "version": "3.0.3",
@@ -60,7 +58,7 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "5140803235dbff8aed06053c6ef8cb97b0337ded2646f1baccf2496380d20f9a",
+  "unsignedAppSha256": "74d52a5fa94d10b6015338dfb6884c41e765f7853970d34d5df91cd5e3a4301f",
   "signingProvider": "Google Cloud KMS",
-  "factorySourceCommit": "c8bbde929e3a114565f00f97e94ba9da8f7f34d4"
+  "factorySourceCommit": "c3ec0ea0dcdfddd34166b7a9f349df18927a4a01"
 }
