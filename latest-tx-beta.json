@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "target": "axora-max-tx",
+  "version": "3.2.3",
+  "size": 1038640,
+  "sha256": "272e1bb3de8b3d9a260d2977186e47990990e456489912645941eda43c090981",
+  "transport": "ble",
+  "experimental": true,
+  "channel": "rgb13",
+  "source": {
+    "repository": "ArKru75/AXORA",
+    "branch": "preview/storefront-ui-323",
+    "commit": "07d701cd01aba0a10fbbad55c0d784e29be52d8d"
+  },
+  "notes": {
+    "uk": "3.2.3 BETA: нове оформлення вебкалібратора у стилі магазину AXORA. Керування, калібрування й налаштування не змінені. Для повернення встановіть 3.2.2 з файлу.",
+    "en": "3.2.3 BETA: storefront-inspired styling for AXORA Local. Controls, calibration and settings are unchanged. Install 3.2.2 from file to roll back."
+  },
+  "hardware": {
+    "maxButtons": "pcf8575-p07-v1",
+    "variant": "rgb13-buttons9-12-s8gpio3",
+    "rgb": 13,
+    "axoraButtons": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "axoraSensors": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      3
+    ],
+    "pro": {
+      "int": 10,
+      "scl": 11,
+      "sda": 12,
+      "sensors": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "compatibleAirVersion": "2.5.0",
+  "recommendedAirVersion": "3.0.3",
+  "signature": {
+    "format": "axora-signed-v1",
+    "algorithm": "ECDSA-P256-SHA256",
+    "trailerBytes": 128,
+    "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872"
+  },
+  "releaseName": "3.2.3 BETA",
+  "prerelease": true
+}
