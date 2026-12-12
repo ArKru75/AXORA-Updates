@@ -1,21 +1,21 @@
 {
-  "version": "3.2.3",
+  "version": "3.2.4",
   "channel": "rgb13",
   "tx": {
-    "version": "3.2.3",
+    "version": "3.2.4",
     "channel": "rgb13",
-    "sourceCommit": "d6e563b864fc88f48f1a09cbee12fe1ce01b6a1f",
+    "sourceCommit": "f3eeb46f0f079eb1770be66ed28bcc7ac1bbe79c",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.2.3.bin",
-    "appSha256": "b8016385577057131072d76190ab36ae2992b935e52764cd01a68a19aa64465b",
-    "appBytes": 1038576,
-    "factoryName": "axora-max-tx-3.2.3-factory.bin",
-    "factorySha256": "82f43533cda6aef1824e1d364279e59bc112a4c6a456bd5123e65acd1867e48b",
-    "factoryBytes": 1104112,
+    "appName": "axora-max-tx-3.2.4.bin",
+    "appSha256": "f7a591e5913d9226c1eb49ed4d96d4ddaa0f3552bd1663dfb29d1de43c730985",
+    "appBytes": 1044912,
+    "factoryName": "axora-max-tx-3.2.4-factory.bin",
+    "factorySha256": "ca79dbac05157ba0a112e311de775950b4ee1bd367c475e6ca23d6e1db7304a6",
+    "factoryBytes": 1110448,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 10000
+    "free": 3664
   },
   "rx": {
     "version": "3.0.3",
@@ -34,17 +34,20 @@
     "capacity": 1310720,
     "free": 668496
   },
-  "sourceCommit": "d6e563b864fc88f48f1a09cbee12fe1ce01b6a1f",
+  "sourceCommit": "f3eeb46f0f079eb1770be66ed28bcc7ac1bbe79c",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "calibratorVersionMatchesFirmware": true,
-    "bothModelsBothLanguages": true,
-    "keyLabelContrastAllStates": true,
-    "browserRegressionChecked": true,
     "otaFactoryEquality": true,
-    "signatureVerified": true,
+    "browserRegressionChecked": true,
+    "embeddedPictureAssetsVerified": true,
+    "calibratorVersionMatchesFirmware": true,
+    "keyAssignmentPersistence": true,
+    "liveIndicatorColorsInBrowser": true,
     "factoryPublished": false,
-    "physicalHardwareTest": false
+    "physicalHardwareTest": false,
+    "signatureVerified": true,
+    "bothModelsBothLanguages": true,
+    "buttonTestAndWiringLearning": true
   },
   "airWorkflow": {
     "version": "3.0.3",
@@ -59,6 +62,6 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "d6160bc421f1345e29a8a072f46dfd52182216f189efdae21c10aed9626bb1d4",
+  "unsignedAppSha256": "d0df13f50df193983f6c41a9a2deabda515c8560c8968cacd615bff8c7371c86",
   "signingProvider": "Google Cloud KMS"
 }
