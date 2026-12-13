@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.5.0",
-  "size": 1046144,
-  "sha256": "75a6cf06fe975706100528fbcc3a9656d52fb5fdaa75b5c570b792a5fd19ff78",
+  "version": "3.5.1",
+  "size": 1046528,
+  "sha256": "7eafa518b50b988be5c0873fedb84196756ba45ac5a9a20d98ad65c1cc371db0",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "8251d4fb5d0637f0ea97c2f92e14cbcfdb22d65e"
+    "commit": "75d1959794ade75b6acea2b268fcaea3dfddeccb"
   },
   "notes": {
-    "uk": "Повернуто автоматичне відкриття AXORA Local через системний портал Wi-Fi. Оновлення з файла збережено. Мобільний інтернет та його маршрутизацію не змінено.",
-    "en": "Restored the AXORA Local Wi-Fi captive portal. File-based updates are unchanged. Mobile data routing is not changed."
+    "uk": "Індикатор показує активний CAD-профіль. Звичайний: усі зелені. Точний і швидкий: перші два світлодіоди блакитні або фіолетові. У вебкалібраторі оновлено опис сигналів.",
+    "en": "The indicator shows the active CAD profile. Normal is all green; Precise and Fast use blue or violet for the first two LEDs. The web calibrator signal guide has been updated."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
