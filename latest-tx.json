@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.4.4",
-  "size": 1045408,
-  "sha256": "469c5d336f44e1397d9bb6c3f4197e91a340273f749ef52028fa368793d1cc3f",
+  "version": "3.4.5",
+  "size": 1045472,
+  "sha256": "e0da2cf639f6445f4597ddd707a18730114de9b8430e8b06369fd08beb514e61",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "9e5055da0e2ac888649789369305688a074af23e"
+    "commit": "cf9d3a4e203d705a0e9be9a734f8c867f62723b2"
   },
   "notes": {
-    "uk": "Прибрано текстову підказку, що дублювала схему жестів у налаштуваннях миші. Підпис відцентровано під індикатором.",
-    "en": "Removed the redundant mouse hint already covered by the gesture guide. Centered the caption below the indicator."
+    "uk": "Компактна картка Wi-Fi й окрема колонка для зміни пароля.",
+    "en": "Compact Wi-Fi details card and a separate column for changing the password."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
