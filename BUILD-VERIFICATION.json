@@ -1,21 +1,21 @@
 {
-  "version": "3.4.9",
+  "version": "3.5.0",
   "channel": "rgb13",
   "tx": {
-    "version": "3.4.9",
+    "version": "3.5.0",
     "channel": "rgb13",
-    "sourceCommit": "2e5bc3ed98b9bdff1d0dd1c3451178dcb993664e",
+    "sourceCommit": "8251d4fb5d0637f0ea97c2f92e14cbcfdb22d65e",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.4.9.bin",
-    "appSha256": "dedb2fa1e48ebb0eb77f3ff9a7d308ee0f0a84a3791625b42c313ff2c04b72dc",
-    "appBytes": 1044208,
-    "factoryName": "axora-max-tx-3.4.9-factory.bin",
-    "factorySha256": "a918bb6cda5c2c84c1153f49cf7f4f0a7d0af32ec362935af595d9af864e71ed",
-    "factoryBytes": 1109744,
+    "appName": "axora-max-tx-3.5.0.bin",
+    "appSha256": "75a6cf06fe975706100528fbcc3a9656d52fb5fdaa75b5c570b792a5fd19ff78",
+    "appBytes": 1046144,
+    "factoryName": "axora-max-tx-3.5.0-factory.bin",
+    "factorySha256": "b5574859748471c012fb56a35c6bfea8b8aab51fdf292718ddc5c9a061fd6fb1",
+    "factoryBytes": 1111680,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 4368
+    "free": 2432
   },
   "rx": {
     "version": "3.0.4",
@@ -34,7 +34,7 @@
     "capacity": 1310720,
     "free": 667824
   },
-  "sourceCommit": "2e5bc3ed98b9bdff1d0dd1c3451178dcb993664e",
+  "sourceCommit": "8251d4fb5d0637f0ea97c2f92e14cbcfdb22d65e",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
     "mobileWifiOtaAndGuideBrowser": true,
