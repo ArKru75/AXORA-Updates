@@ -1,21 +1,21 @@
 {
-  "version": "3.3.9",
+  "version": "3.4.0",
   "channel": "rgb13",
   "tx": {
-    "version": "3.3.9",
+    "version": "3.4.0",
     "channel": "rgb13",
-    "sourceCommit": "bfb7c3db4b0a3423b5f35a59b1b92958b93a7f9c",
+    "sourceCommit": "f050d436f955971ce82853c7b74c69af383b56ed",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.3.9.bin",
-    "appSha256": "9cb7c2c81c6cd141de9a5022b0714f0c3ba47b3a03b4e3aaec14d75405af205f",
-    "appBytes": 1046192,
-    "factoryName": "axora-max-tx-3.3.9-factory.bin",
-    "factorySha256": "18286e9df652cf8bf6724ff44c552bf259a731c0de91f441d9ed476812f81298",
-    "factoryBytes": 1111728,
+    "appName": "axora-max-tx-3.4.0.bin",
+    "appSha256": "c6ded2d2fac66b2ebbb96f45b1b8a4e8d185874132de21826fcce368ea0e8fd7",
+    "appBytes": 1046320,
+    "factoryName": "axora-max-tx-3.4.0-factory.bin",
+    "factorySha256": "65da1a8db07fc6f6a1f6d1e58b2d730e2ba158b6976b6241f4849cd0e7815d28",
+    "factoryBytes": 1111856,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 2384
+    "free": 2256
   },
   "rx": {
     "version": "3.0.4",
@@ -34,13 +34,14 @@
     "capacity": 1310720,
     "free": 667824
   },
-  "sourceCommit": "bfb7c3db4b0a3423b5f35a59b1b92958b93a7f9c",
+  "sourceCommit": "f050d436f955971ce82853c7b74c69af383b56ed",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "otaFactoryEquality": true,
-    "physicalHardwareTest": false,
     "signatureVerified": true,
-    "calibrationFocusBrowser": true
+    "physicalHardwareTest": false,
+    "otaFactoryEquality": true,
+    "calibrationFocusBrowser": true,
+    "quickDiagnosticsBrowser": true
   },
   "airWorkflow": {
     "version": "3.0.3",
@@ -55,7 +56,7 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "165e55c69015b1763a95735cec8a509c47e35dc20cbdad7fe66c9c4501b62941",
+  "unsignedAppSha256": "fa7a56963442067109840b34e4b5af86f2d8ddbd6d360eb8343eb3f162fbe864",
   "signingProvider": "Google Cloud KMS",
-  "factorySourceCommit": "98563f492fb0a57737684ae8afb19229f08bee08"
+  "factorySourceCommit": "7dabedbce7777c9f062db612207f74ff1edbae44"
 }
