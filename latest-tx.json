@@ -5,7 +5,7 @@
   "size": 1045648,
   "sha256": "b9d5c7eb0e006c481f441cf3d6cc5bbb71a353e079c3a1b4bc864ac8cdbaaca5",
   "transport": "ble",
-  "experimental": true,
+  "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
@@ -53,7 +53,7 @@
     }
   },
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.3",
+  "recommendedAirVersion": "3.0.4",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
