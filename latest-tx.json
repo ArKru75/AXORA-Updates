@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.4.0",
-  "size": 1046320,
-  "sha256": "c6ded2d2fac66b2ebbb96f45b1b8a4e8d185874132de21826fcce368ea0e8fd7",
+  "version": "3.4.1",
+  "size": 1045552,
+  "sha256": "9040e89cfe1d0bb3bd62387080066b69fa6d07030a10773a3ecc1974b5b379ba",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "f050d436f955971ce82853c7b74c69af383b56ed"
+    "commit": "648040f076977401904e10e7c97ce8ced7adf83b"
   },
   "notes": {
-    "uk": "Швидка діагностика: кожен стан в одному рядку, кнопка праворуч в одному рядку із заголовком; підказку уточнено.",
-    "en": "Quick Diagnostics keeps each device status on one line, with the check button beside the section title and updated instructions."
+    "uk": "Наочна інструкція режиму миші, вище поле перевірки та легенда внизу. Шість компактних результатів діагностики; кнопки калібрування відповідають поточному кроку.",
+    "en": "Illustrated Mouse guide, taller test area and legend. Six compact diagnostics results and step-specific calibration controls."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
