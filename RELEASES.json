@@ -4,6 +4,13 @@
   "firmware": [
     {
       "role": "tx",
+      "version": "3.4.3",
+      "file": "axora-max-tx-3.4.3.bin",
+      "bytes": 1045584,
+      "sha256": "4312ad5f2cbec87f64a51f7f33d3a253953402c37870467c8cdec6919dcda0d3"
+    },
+    {
+      "role": "tx",
       "version": "3.4.2",
       "file": "axora-max-tx-3.4.2.bin",
       "bytes": 1045632,
