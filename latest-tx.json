@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.3.5",
-  "size": 1044592,
-  "sha256": "44fa1b75a34e5d6d6f2b34585d2e7db70c850fe462ebf7021f5195a3893d0269",
+  "version": "3.3.6",
+  "size": 1045456,
+  "sha256": "cfafbda2a65877ea660981454ada82c238f310eb7d1ad35c37690860e30306b8",
   "transport": "ble",
-  "experimental": false,
+  "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "ce88fc89f67fbd3b4606168d88ace718b63414ba"
+    "commit": "a3296baf4911689ab1d6fd021d2708ca4ba399e0"
   },
   "notes": {
-    "uk": "У налаштуваннях CAD низ напису «Один напрямок» вирівняно з нижнім краєм видимої смуги повзунка.",
-    "en": "In CAD settings, the One direction label aligns with the bottom edge of the visible slider track."
+    "uk": "У вебкалібраторі «Кнопки» мають спільну ширину, висота панелей відповідає вмісту. Додано іконки розділів, магазину й Telegram.",
+    "en": "Buttons shares the standard panel width; panels fit their content. Added section, shop and Telegram icons."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
@@ -53,7 +53,7 @@
     }
   },
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.4",
+  "recommendedAirVersion": "3.0.3",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
