@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.4.1",
-  "size": 1045552,
-  "sha256": "9040e89cfe1d0bb3bd62387080066b69fa6d07030a10773a3ecc1974b5b379ba",
+  "version": "3.4.2",
+  "size": 1045632,
+  "sha256": "893ef4c2bb82c12892e49db47ee8cb85c9f83d8effbeb094164ae7d1a55ba9ff",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "648040f076977401904e10e7c97ce8ced7adf83b"
+    "commit": "99f0eb5e5ce5172ab1405891101d8504b9c5eb0b"
   },
   "notes": {
-    "uk": "Наочна інструкція режиму миші, вище поле перевірки та легенда внизу. Шість компактних результатів діагностики; кнопки калібрування відповідають поточному кроку.",
-    "en": "Illustrated Mouse guide, taller test area and legend. Six compact diagnostics results and step-specific calibration controls."
+    "uk": "Зелені стрілки й компактні підписи в схемі миші. Заголовок діагностики як у модулях; кнопку вирівняно з другою колонкою.",
+    "en": "The mouse guide has green arrows and compact captions. The diagnostics button aligns with the results column."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
