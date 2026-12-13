@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.4.6",
-  "size": 1045200,
-  "sha256": "b3a97a9480a21bc18e321b41d2020d2afad6b25b33caddd97b63aede41fa01d2",
+  "version": "3.4.7",
+  "size": 1045216,
+  "sha256": "94eaca516090f0655d342eef65bb1b1bc4229ee0cb09c2e4b3811b0350b25353",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "8111b47af50523997bd21cdf29ea4be806444ebf"
+    "commit": "e095b7b2fb17c7f0de7e529058fb2b05e31380d0"
   },
   "notes": {
-    "uk": "Спрощено перевірку миші, повзунки піднято ближче до заголовка. Кнопка збереження Wi-Fi праворуч від поля, опис Wi-Fi на всю ширину.",
-    "en": "Simplified mouse testing and moved the sliders closer to the heading. The Wi-Fi save button is beside the password field and the Wi-Fi introduction uses the full width."
+    "uk": "Темну підкладку смуги збереження в налаштуваннях миші прибрано.",
+    "en": "Removed the mouse settings save bar backdrop."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
