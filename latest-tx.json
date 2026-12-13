@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.3.8",
-  "size": 1045872,
-  "sha256": "ebdf6443050e90a017844942dd3d096f4e019c5e9ac05931fb0741506ada4ef1",
+  "version": "3.3.9",
+  "size": 1046192,
+  "sha256": "9cb7c2c81c6cd141de9a5022b0714f0c3ba47b3a03b4e3aaec14d75405af205f",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "62bbf508770a101fc1d7966f705ecab05e78ef0d"
+    "commit": "bfb7c3db4b0a3423b5f35a59b1b92958b93a7f9c"
   },
   "notes": {
-    "uk": "Швидка діагностика: стан пристрою ліворуч, запуск і результати праворуч; на телефоні основні колонки йдуть одна під одною.",
-    "en": "Quick Diagnostics separates device status from test controls and two-across results, with stacked main columns on narrow screens."
+    "uk": "Команда калібрування більша й виділена зеленим зі стрілки. Меню та сторонні дії заблоковані до завершення або скасування.",
+    "en": "Calibration prompts use large bold arrow green, and unrelated controls stay locked until calibration completes or is canceled."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
