@@ -1,21 +1,21 @@
 {
-  "version": "3.5.5",
+  "version": "3.5.6",
   "channel": "rgb13",
   "tx": {
-    "version": "3.5.5",
+    "version": "3.5.6",
     "channel": "rgb13",
-    "sourceCommit": "32fe90b6e4a7da98b061a4a5f76ee156a5665a0a",
+    "sourceCommit": "55ceebded9f9249d63e6b0d29f3547131001e3f9",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.5.5.bin",
-    "appSha256": "4aa830db761a5f4278b2b7fd6b929243628184c8d48494da9fda7431625990d5",
-    "appBytes": 1048160,
-    "factoryName": "axora-max-tx-3.5.5-factory.bin",
-    "factorySha256": "08638579d37a6f09ad9d672e5aebdd4c9385dd8162a365bf6ed8aec0427368e8",
-    "factoryBytes": 1113696,
+    "appName": "axora-max-tx-3.5.6.bin",
+    "appSha256": "da19d987e60de2bc85db9af05dcbb3ccab7251e095a9b2a491772ca6c5aae65a",
+    "appBytes": 1047984,
+    "factoryName": "axora-max-tx-3.5.6-factory.bin",
+    "factorySha256": "5321064f7a985691eefd2da08da1667dc781664679920fd5e99efbdf06f2ff91",
+    "factoryBytes": 1113520,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 416
+    "free": 592
   },
   "rx": {
     "version": "3.0.4",
@@ -34,10 +34,11 @@
     "capacity": 1310720,
     "free": 667824
   },
-  "sourceCommit": "32fe90b6e4a7da98b061a4a5f76ee156a5665a0a",
+  "sourceCommit": "55ceebded9f9249d63e6b0d29f3547131001e3f9",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
     "bothModelsAndLanguagesBrowser": true,
+    "scrollPaneBelowHeaderBrowser": true,
     "stickyHeaderAndNavigationBrowser": true,
     "shortcutDisclosureKeyboardBrowser": true,
     "embeddedWebAssets": true,
@@ -60,7 +61,7 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "760c60fa07ad046ad6687411980ce2c5ebf003d054441435b9869bdbe0afd2ec",
+  "unsignedAppSha256": "e3bfb04218281ceb910a508dd31c9a799586fef950abf780f42f9c750108bcbe",
   "signingProvider": "Google Cloud KMS",
   "factorySourceCommit": "be2026501e9f05b10f33eac685399cae420fb309"
 }
