@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.5.8",
-  "size": 1048096,
-  "sha256": "f48b44a6dfda2c344bdacbc4064fc22a01e907ab1710839292531b471ffeab10",
+  "version": "3.5.9",
+  "size": 1048288,
+  "sha256": "9deac066c4f6feae29432a103b59587524bfe36f033b39345a9c879a9ade7c12",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "75d6716fb85ff1f29e913805f76894bc911ddd57"
+    "commit": "8ba2ee6f29318ca400e6d67a00781c29679980e8"
   },
   "notes": {
-    "uk": "У звичайному CAD після модуля профілю видно лише пояснення. Таблиця параметрів осей і куб доступні в «Експерті». У меню назви скорочено до «Миша» й «CAD», а довідка «AXORA в режимі миші» згорнута за замовчуванням.",
-    "en": "Normal CAD shows the profile module and its explanation. The axis table and cube are available in Expert. The sidebar uses CAD and Mouse, and the mouse gesture guide is collapsed by default."
+    "uk": "Зі згорнутою довідкою повзунки й довідка ближче до заголовка, а поле перевірки коротше. Розгорнутий вигляд і прокручування в тесті не змінено.",
+    "en": "With the mouse guide collapsed, sliders and the guide sit closer to the heading and the test field is shorter. Expanded layout and in-test scrolling are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
