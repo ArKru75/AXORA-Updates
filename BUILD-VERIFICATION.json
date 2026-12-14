@@ -1,21 +1,21 @@
 {
-  "version": "3.5.9",
+  "version": "3.6.0",
   "channel": "rgb13",
   "tx": {
-    "version": "3.5.9",
+    "version": "3.6.0",
     "channel": "rgb13",
-    "sourceCommit": "8ba2ee6f29318ca400e6d67a00781c29679980e8",
+    "sourceCommit": "2946f8fa5a1b9208d805e0c2ed96aabe292c8710",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.5.9.bin",
-    "appSha256": "9deac066c4f6feae29432a103b59587524bfe36f033b39345a9c879a9ade7c12",
-    "appBytes": 1048288,
-    "factoryName": "axora-max-tx-3.5.9-factory.bin",
-    "factorySha256": "0f70905f782f280354310dba447eb45baefae2e9180e3a647e68b553f732c323",
-    "factoryBytes": 1113824,
+    "appName": "axora-max-tx-3.6.0.bin",
+    "appSha256": "30478c97e8ab7de560afdc09aa49feb81814ac0429685ec3b15b1c6834dff0ca",
+    "appBytes": 1048352,
+    "factoryName": "axora-max-tx-3.6.0-factory.bin",
+    "factorySha256": "46e665bf461415fcf0e88089f64caca64f53a338e0f7456f1959765fea322533",
+    "factoryBytes": 1113888,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 288
+    "free": 224
   },
   "rx": {
     "version": "3.0.4",
@@ -34,7 +34,7 @@
     "capacity": 1310720,
     "free": 667824
   },
-  "sourceCommit": "8ba2ee6f29318ca400e6d67a00781c29679980e8",
+  "sourceCommit": "2946f8fa5a1b9208d805e0c2ed96aabe292c8710",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
     "mouseCollapsedAndExpandedBrowser": true,
@@ -56,7 +56,7 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "613e243188525f4479f33e14e12b32d04aef2baafc266cf87e95d64a04d3fcce",
+  "unsignedAppSha256": "41f16ecc59e7c6b71a998a72d6bd9b6755f2187b416f09a662b0e0990e013421",
   "signingProvider": "Google Cloud KMS",
   "factorySourceCommit": "be2026501e9f05b10f33eac685399cae420fb309"
 }
