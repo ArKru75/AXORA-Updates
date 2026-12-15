@@ -1,21 +1,21 @@
 {
-  "version": "3.6.7",
+  "version": "3.6.8",
   "channel": "rgb13",
   "tx": {
-    "version": "3.6.7",
+    "version": "3.6.8",
     "channel": "rgb13",
-    "sourceCommit": "47a0650509853d0b0f8b26e3abf28533869ebdbc",
+    "sourceCommit": "3a5bb9ba40a1f5c47a3f2acc4eb3808096260240",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.6.7.bin",
-    "appSha256": "62cbc8a8f3b23df3a64315f151125a5bb12f1abc20aa2a9d574ace68432062bd",
-    "appBytes": 1044384,
-    "factoryName": "axora-max-tx-3.6.7-factory.bin",
-    "factorySha256": "d99fd4b947ea4d23a599d6440bba3e471c563c19f60b43ad13d6029af3ac6973",
-    "factoryBytes": 1109920,
+    "appName": "axora-max-tx-3.6.8.bin",
+    "appSha256": "913cb35b8add98de8f8aef10edc1425586c019d083be13e5819c5477285c6846",
+    "appBytes": 1044432,
+    "factoryName": "axora-max-tx-3.6.8-factory.bin",
+    "factorySha256": "052ccdf2887d5a2e54a2c00e9dbd6c890d9d649b385d489f156d277d26f4a5d9",
+    "factoryBytes": 1109968,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
     "capacity": 1048576,
-    "free": 4192
+    "free": 4144
   },
   "rx": {
     "version": "3.0.5",
@@ -34,16 +34,16 @@
     "capacity": 1310720,
     "free": 666384
   },
-  "sourceCommit": "47a0650509853d0b0f8b26e3abf28533869ebdbc",
+  "sourceCommit": "3a5bb9ba40a1f5c47a3f2acc4eb3808096260240",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruBook Windows local build",
   "checks": {
-    "offlineFaviconChrome": true,
-    "icon16_32_64": true,
-    "originalMarkPreserved": true,
-    "physicalHardwareTest": false,
+    "browserSuites": 3,
+    "directWiFiOfflineUi": true,
+    "usbAndAirOptionsPreserved": true,
     "embeddedWebAssets": true,
     "otaFactoryEquality": true,
-    "signatureVerified": true
+    "signatureVerified": true,
+    "physicalHardwareTest": false
   },
   "airWorkflow": {
     "version": "3.0.5",
@@ -56,8 +56,8 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "4f5c47130fac64096ca4e617ea901c8ce3f15b567406588a5b576b41696eddc0",
+  "unsignedAppSha256": "3104c35696fc73dd6f1da392141acb464c82cb44d4a12b5e3547593ca4bd3314",
   "signingProvider": "Google Cloud KMS",
-  "factorySourceCommit": "47a0650509853d0b0f8b26e3abf28533869ebdbc",
-  "factoryPublicationCommit": "b0ec752ea8787bd71229c0719478cc3617233b9a"
+  "factorySourceCommit": "3a5bb9ba40a1f5c47a3f2acc4eb3808096260240",
+  "factoryPublicationCommit": "36e08ffdf152a74a4717555a1b3dcb8dd8950b76"
 }
