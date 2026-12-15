@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.6.6",
-  "size": 1043520,
-  "sha256": "6f95f60dc1c5eae05ad1d94f38fa5eed3cdc19443c5809c9da97f0fa158715ea",
+  "version": "3.6.7",
+  "size": 1044384,
+  "sha256": "62cbc8a8f3b23df3a64315f151125a5bb12f1abc20aa2a9d574ace68432062bd",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "880250b1c4cb6c8b819ae975e0387e6c9bcbcc3e"
+    "commit": "47a0650509853d0b0f8b26e3abf28533869ebdbc"
   },
   "notes": {
-    "uk": "На телефоні шапка й розкритий список розділів прокручуються разом зі сторінкою. На комп’ютері шапка й меню залишаються закріпленими. AXORA Air без змін.",
-    "en": "On phones, the header and the expanded section menu scroll with the page. The desktop header and navigation remain fixed. AXORA Air is unchanged."
+    "uk": "Іконка вкладки AXORA Local тепер має салатове тло й відрізняється від бірюзової іконки магазину. Решта вебкалібратора й AXORA Air без змін.",
+    "en": "AXORA Local now uses a lime browser-tab icon to distinguish it from the teal storefront icon. The rest of the calibrator and AXORA Air are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
