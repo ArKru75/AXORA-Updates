@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.6.3",
-  "size": 1041296,
-  "sha256": "61f67bc5f25f3554e11a9d306b13dc861221b3baa0df45ac4f472e63d09b51d5",
+  "version": "3.6.5",
+  "size": 1043344,
+  "sha256": "b2fc5e58cadf421bd57fdee691b3b1e05f8ffef4b1d22828c323baba26d493f7",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "a8ffb44107c88543726991f6299c65ba05ffd59d"
+    "commit": "df5e99eabfb8300db3d8142a05bd4e9ae1499643"
   },
   "notes": {
-    "uk": "Логотип підключеної моделі показано у шапці та у списку «Експерта». У перевірці миші прибрано відсоток біля легенди, поріг і роботу тесту не змінено.",
-    "en": "The header and Expert model picker display model logos. The mouse test legend no longer shows the threshold percentage; test behavior and settings are unchanged."
+    "uk": "AXORA Local використовує оригінальний фавікон магазину навіть без інтернету. На сенсорних екранах прокрутка від верхнього краю не перезавантажує сторінку. AXORA Air без змін.",
+    "en": "AXORA Local uses the storefront favicon offline. Touch scrolling from the top no longer triggers a page reload. AXORA Air is unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
