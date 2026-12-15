@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.4",
-  "size": 642896,
-  "sha256": "5a6bd12dcb378e69c9ee0e5053f277b05144cb70262770c2c16100590631d6df",
+  "version": "3.0.5",
+  "size": 644336,
+  "sha256": "cf8e01e52ec4b66f0dacdcc8eca5a8bfefa561870b772cbd1cf3feb1ed64e7f6",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "ce88fc89f67fbd3b4606168d88ace718b63414ba"
+    "commit": "6e60982a6779774dadd580a586dce77488b7b61d"
   },
   "notes": {
-    "uk": "AXORA AIR у стилі AXORA Local: темні панелі, світлий логотип без підкладки та однаково оформлені кнопки. Сполучення, діагностика та кольори сигналів не змінені.",
-    "en": "AXORA AIR matches AXORA Local with dark panels, a light wordmark with no backing, and consistent buttons. Pairing, diagnostics and signal colors are unchanged."
+    "uk": "Після втрати зв’язку AIR чекає відпускання кнопок. Уточнено стан зв’язку, доступність калібратора та видалення пари через USB. Оновлення перевіряє перезапуск і повідомляє про відкат.",
+    "en": "AIR waits for button release after a lost connection. Clearer link, calibrator and USB unpairing status. Updates verify reboot and report rollback."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "3.3.5",
+  "recommendedAxoraVersion": "3.6.2",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
