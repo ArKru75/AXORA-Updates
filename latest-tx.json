@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.6.8",
-  "size": 1044432,
-  "sha256": "913cb35b8add98de8f8aef10edc1425586c019d083be13e5819c5477285c6846",
+  "version": "3.6.9",
+  "size": 1046224,
+  "sha256": "9128f73cf14f15993c38c3efbfeb98d94c4cb96bb207735626984aebf8290321",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "3a5bb9ba40a1f5c47a3f2acc4eb3808096260240"
+    "commit": "175ae2177173d3a83ffee8af95a01d21ddab03bc"
   },
   "notes": {
-    "uk": "Через прямий Wi-Fi AXORA доступні лише локальні функції. Оновлення, інструкція, 3DxWare, магазин і Telegram приховані в цьому режимі. Через USB і AXORA Air вони доступні як і раніше.",
-    "en": "Direct AXORA Wi-Fi now shows only offline features. Updates, guide and 3DxWare downloads, the store and Telegram are hidden on the AXORA access point. USB and AXORA Air keep the existing options."
+    "uk": "Білий логотип AXORA та логотип підключеної моделі видно й у прямому Wi-Fi. Зображення вбудовано в сторінку, зокрема для меню «Експерта». Головне лого також залишається у компактній горизонтальній шапці.",
+    "en": "The white AXORA wordmark and connected model badge are visible on direct AXORA Wi-Fi. Logos are embedded, including the Expert model menu. The compact landscape header keeps the main wordmark visible."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
