@@ -1,20 +1,22 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.7.3",
-  "size": 1030752,
-  "sha256": "8834d749098ce0a995afb59b177bf569a77cc7706075ec982dd35f0d103eb967",
+  "version": "3.7.4",
+  "size": 1030992,
+  "sha256": "fd5408cf262b58f7c71032ba1a5e6826d978291df71f65f4b947f1cda99265cf",
   "transport": "ble",
-  "experimental": true,
   "channel": "rgb13",
+  "experimental": true,
+  "compatibleAirVersion": "2.5.0",
+  "recommendedAirVersion": "3.0.5",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "d1af2a4d1e66a0697e25e30a9b16697f37d1d570"
+    "commit": "774f648cab986d464477b0df63cd5aee013397b1"
   },
   "notes": {
-    "uk": "Оптимізовано використання флеш-пам’яті без змін керування, розпіновки або калібрування.",
-    "en": "Lower flash usage with no changes to controls, pinout or calibration."
+    "uk": "Вебкалібратор чіткіше показує стан оновлення та причину, якщо перевірка не вдалася. Керування й калібрування без змін.",
+    "en": "The calibrator shows clearer update status and failure reasons. Controls and calibration are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
@@ -56,8 +58,6 @@
       ]
     }
   },
-  "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.5",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
