@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.6.9",
-  "size": 1046224,
-  "sha256": "9128f73cf14f15993c38c3efbfeb98d94c4cb96bb207735626984aebf8290321",
+  "version": "3.7.0",
+  "size": 1044752,
+  "sha256": "ebbdecd58f9f8c006ec65b48457ac262adc18f0eda0b9bb861196ef178fec1e1",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "175ae2177173d3a83ffee8af95a01d21ddab03bc"
+    "commit": "4f4f773ce4a44893f413a6e6e9939cef94dfa819"
   },
   "notes": {
-    "uk": "Білий логотип AXORA та логотип підключеної моделі видно й у прямому Wi-Fi. Зображення вбудовано в сторінку, зокрема для меню «Експерта». Головне лого також залишається у компактній горизонтальній шапці.",
-    "en": "The white AXORA wordmark and connected model badge are visible on direct AXORA Wi-Fi. Logos are embedded, including the Expert model menu. The compact landscape header keeps the main wordmark visible."
+    "uk": "Під час повного калібрування AXORA Pro визначає, куди підключено S8: GPIO3 чи GPIO9. Якщо сигнал неоднозначний, попереднє калібрування лишається, а вхід можна вибрати вручну. У звичайній AXORA S8 залишається на GPIO3. AXORA Air без змін.",
+    "en": "During full calibration, AXORA Pro identifies the S8 input on GPIO3 or GPIO9. If uncertain, it keeps the previous calibration and offers manual pin selection. AXORA keeps S8 on GPIO3. AXORA Air is unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
@@ -48,6 +48,10 @@
         6,
         7,
         8,
+        9
+      ],
+      "s8AutoGpios": [
+        3,
         9
       ]
     }
