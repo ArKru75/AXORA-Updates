@@ -1,16 +1,16 @@
 {
-  "version": "3.6.2",
+  "version": "3.7.3",
   "channel": "rgb13",
-  "sourceCommit": "6e60982a6779774dadd580a586dce77488b7b61d",
+  "sourceCommit": "d1af2a4d1e66a0697e25e30a9b16697f37d1d570",
   "signatureVerified": true,
-  "appName": "axora-max-tx-3.6.2.bin",
-  "appSha256": "29d1ee19bb1dfb4eb4c103ec6ddd6bedd1190961f943dd16e4880e888327d9e8",
-  "appBytes": 1040384,
-  "factoryName": "axora-max-tx-3.6.2-factory.bin",
-  "factorySha256": "4d8d78ef7d170d2d634673266265443980871947c3296cc161ca08c76d9abcf6",
-  "factoryBytes": 1105920,
+  "appName": "axora-max-tx-3.7.3.bin",
+  "appSha256": "8834d749098ce0a995afb59b177bf569a77cc7706075ec982dd35f0d103eb967",
+  "appBytes": 1030752,
+  "factoryName": "axora-max-tx-3.7.3-factory.bin",
+  "factorySha256": "40dbd1142342a74ae1c4cf05fed7e0354c98ed840ca3209317a931fd4c45f279",
+  "factoryBytes": 1096288,
   "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
   "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
   "capacity": 1048576,
-  "free": 8192
+  "free": 17824
 }
