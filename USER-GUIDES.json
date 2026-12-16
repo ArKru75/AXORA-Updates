@@ -1,28 +1,28 @@
 {
   "firmware": {
-    "AXORA": "3.2.2",
-    "AXORA Pro": "3.2.2",
-    "AXORA AIR": "3.0.3"
+    "AXORA": "3.7.3",
+    "AXORA Pro": "3.7.3",
+    "AXORA AIR": "3.0.5"
   },
   "files": [
     {
       "language": "uk",
       "file": "AXORA-User-Guide-UK.pdf",
       "pages": 6,
-      "bytes": 915810,
-      "sha256": "eb59f7c087d291e32e28be8256145ba7b3104cdafc8029df82b837eab246f82c"
+      "bytes": 915680,
+      "sha256": "b28ab695b3ad729df050ca3c97d4046c79384aefb9f452dda8b4b9d6789bb35a"
     },
     {
       "language": "en",
       "file": "AXORA-User-Guide-EN.pdf",
       "pages": 6,
-      "bytes": 903389,
-      "sha256": "9546b6c060be03c6fc88098309ac92009f132310560d66b5f2ab207d91845413"
+      "bytes": 903552,
+      "sha256": "af70fc07f76332ec6e043b3c6d8c4a22ce7b7d8e7f71a7b2b6ed34c170507c1a"
     }
   ],
   "checks": [
-    "Both six-page PDF guides rendered and visually checked",
-    "Physical button shortcuts checked against firmware source"
+    "Both PDF guides checked for layout, links, and matching Ukrainian and English instructions",
+    "Controls, calibration, modes, indicators and updates checked against the released AXORA web calibrator and firmware behavior"
   ],
-  "firmwareSourceCommit": "59abc2a37df119d1b386f357d133a9b277d53415"
+  "firmwareSourceCommit": "d1af2a4d1e66a0697e25e30a9b16697f37d1d570"
 }
