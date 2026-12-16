@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.7.1",
-  "size": 1044752,
-  "sha256": "496a64cc1189c4b8aa685f84ad32e19844d86f0b5a061e90711546b8bcac5a96",
+  "version": "3.7.2",
+  "size": 1044944,
+  "sha256": "6d111d15dfbefba958104a36622f48b2c6b08a0c74cb72b01a8663875c46a849",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "bf10fddb77bac62b4c295c7ad7526db31022e42c"
+    "commit": "4369e75ffe41a116ae33ece892d5bbdffb5ac8b4"
   },
   "notes": {
-    "uk": "До збереження повного калібрування індикатор блимає помаранчевим, навіть якщо вибрано CAD або мишу. Після повного калібрування повертається колір режиму. Керування й AXORA Air без змін.",
-    "en": "The indicator blinks orange until full calibration is saved, even if CAD or Mouse is selected. The active mode color returns after full calibration. Control behavior and AXORA AIR are unchanged."
+    "uk": "Якщо під час калібрування датчик виходить за межі вимірювання, підказка просить повторити вимірювання й не доводити рукоятку до упору.",
+    "en": "If a sensor goes outside its range during position calibration, the prompt asks you to measure again without moving the handle to the end stop."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
