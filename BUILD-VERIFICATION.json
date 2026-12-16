@@ -1,16 +1,16 @@
 {
-  "version": "3.7.0",
+  "version": "3.7.1",
   "channel": "rgb13",
   "tx": {
-    "version": "3.7.0",
+    "version": "3.7.1",
     "channel": "rgb13",
-    "sourceCommit": "4f4f773ce4a44893f413a6e6e9939cef94dfa819",
+    "sourceCommit": "bf10fddb77bac62b4c295c7ad7526db31022e42c",
     "signatureVerified": true,
-    "appName": "axora-max-tx-3.7.0.bin",
-    "appSha256": "ebbdecd58f9f8c006ec65b48457ac262adc18f0eda0b9bb861196ef178fec1e1",
+    "appName": "axora-max-tx-3.7.1.bin",
+    "appSha256": "496a64cc1189c4b8aa685f84ad32e19844d86f0b5a061e90711546b8bcac5a96",
     "appBytes": 1044752,
-    "factoryName": "axora-max-tx-3.7.0-factory.bin",
-    "factorySha256": "800125968566dbd91d7a05abb1a6d7a139fc3ea950d27f466a246b38f031c328",
+    "factoryName": "axora-max-tx-3.7.1-factory.bin",
+    "factorySha256": "d339395585e2f85c964f7a73bc9063d025bd528e4209f13fbb68dad92a5e6a67",
     "factoryBytes": 1110288,
     "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
     "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
@@ -34,14 +34,12 @@
     "capacity": 1310720,
     "free": 666384
   },
-  "sourceCommit": "4f4f773ce4a44893f413a6e6e9939cef94dfa819",
+  "sourceCommit": "bf10fddb77bac62b4c295c7ad7526db31022e42c",
   "buildEnvironment": "ESP-IDF 5.5.2, ArKruPC Windows local build",
   "checks": {
-    "browserSuites": 2,
-    "nativeSuites": 4,
-    "s8DetectionAndPersistence": true,
+    "nativeSuites": 3,
+    "uncalibratedIndicatorAndModeColors": true,
     "legacyAxesAndButtons": true,
-    "manualS8InWebCalibrator": true,
     "unchangedPartitionTable": true,
     "embeddedWebAssets": true,
     "otaFactoryEquality": true,
@@ -59,8 +57,8 @@
       "physicalHardwareTest": false
     }
   },
-  "unsignedAppSha256": "d57a6bea75779a57693714e88310ddad09034b6373df9792729c1f078c474320",
+  "unsignedAppSha256": "22be169d3dc432c76c621df30b752d8424d7b6b92892ecefd0d4ac8184308463",
   "signingProvider": "Google Cloud KMS",
-  "factorySourceCommit": "4f4f773ce4a44893f413a6e6e9939cef94dfa819",
-  "factoryPublicationCommit": "29bee6aea6c7cfa312e6ccb8eb76fa4071c6ae99"
+  "factorySourceCommit": "bf10fddb77bac62b4c295c7ad7526db31022e42c",
+  "factoryPublicationCommit": "2563bb086d11285cd20ee9aded116a449e2acb16"
 }
