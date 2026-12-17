@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.7.5",
-  "size": 1031088,
-  "sha256": "8cae60afb2cdaa90a0d282d9175b5909d65b580fab6ce9c9ca0d21d0e635c295",
+  "version": "3.7.6",
+  "size": 1031136,
+  "sha256": "3f85490578921b08a0fb90803536712659ec4c23b5db89efbc0142e67282f455",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "05313810e36929a1bc36c640c6f4355b96023697"
+    "commit": "09a9d1e41b52e4d9554173c9887801092172afbb"
   },
   "notes": {
-    "uk": "Вебкалібратор розрізняє помилки даних оновлення, каналу та зв’язку з пристроєм. Керування й калібрування без змін.",
-    "en": "The calibrator distinguishes invalid update data, channel failures and lost device access. Controls and calibration are unchanged."
+    "uk": "У режимі «Миша» зафіксована середня кнопка більше не блокує рух курсора по X/Y під час прокрутки. Версія для AXORA та AXORA Pro; прошивка AXORA Air 3.0.5 без змін.",
+    "en": "In Mouse mode, a latched middle button no longer lets scrolling suppress X/Y cursor movement. For AXORA and AXORA Pro; AXORA Air firmware stays on 3.0.5."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",

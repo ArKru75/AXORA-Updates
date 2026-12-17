@@ -1,4 +1,6 @@
-# AXORA / AXORA Pro 3.7.5 та AXORA AIR 3.0.5 — канал RGB13
+# AXORA / AXORA Pro 3.7.6 та AXORA AIR 3.0.5 — канал RGB13
+
+- [AXORA 3.7.6](AXORA-3.7.6.md) · [Підписаний OTA BIN](axora-max-tx-3.7.6.bin)
 
 - [AXORA 3.7.5](AXORA-3.7.5.md): точніші повідомлення про причини помилок оновлення; прошивка AXORA Air без змін.
 - [AXORA 3.7.4](AXORA-3.7.4.md): зрозуміліші повідомлення про перевірку оновлень; AXORA Air без змін.
