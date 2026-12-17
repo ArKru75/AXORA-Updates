@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.7.6",
-  "size": 1031136,
-  "sha256": "3f85490578921b08a0fb90803536712659ec4c23b5db89efbc0142e67282f455",
+  "version": "3.7.7",
+  "size": 1031104,
+  "sha256": "954a4c6b7a1bb2ff6ca39778478737e20831f535372cfac4e2216063406e8766",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "09a9d1e41b52e4d9554173c9887801092172afbb"
+    "commit": "cd4637fadfcfd0f9f40ca37dcedadbfc22e8cbb4"
   },
   "notes": {
-    "uk": "У режимі «Миша» зафіксована середня кнопка більше не блокує рух курсора по X/Y під час прокрутки. Версія для AXORA та AXORA Pro; прошивка AXORA Air 3.0.5 без змін.",
-    "en": "In Mouse mode, a latched middle button no longer lets scrolling suppress X/Y cursor movement. For AXORA and AXORA Pro; AXORA Air firmware stays on 3.0.5."
+    "uk": "У режимі миші початок вертикальної або горизонтальної прокрутки знімає фіксацію лівої, середньої чи правої кнопки. Звичайний рух курсора зберігає фіксацію.",
+    "en": "In Mouse mode, vertical or horizontal scrolling releases any latched mouse button. Ordinary pointer movement keeps the button latched."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
