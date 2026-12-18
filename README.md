@@ -1,4 +1,6 @@
-# AXORA / AXORA Pro 3.8.0 та AXORA AIR 3.0.5 — канал RGB13
+# AXORA / AXORA Pro 3.8.1 та AXORA AIR 3.0.5 — канал RGB13
+
+- [AXORA 3.8.1](AXORA-3.8.1.md) | [OTA BIN](axora-max-tx-3.8.1.bin)
 
 - [AXORA 3.8.0](AXORA-3.8.0.md) · [Підписаний OTA BIN](axora-max-tx-3.8.0.bin)
 
@@ -92,6 +94,7 @@
 
 ## Оновлення
 
+- [AXORA / AXORA Pro 3.8.1 - OTA BIN](axora-max-tx-3.8.1.bin)
 - [AXORA / AXORA Pro 3.8.0 — підписаний BIN](axora-max-tx-3.8.0.bin)
 - [AXORA / AXORA Pro 3.7.7 — попередня версія](axora-max-tx-3.7.7.bin)
 - [AXORA / AXORA Pro 3.7.5 — підписаний BIN](axora-max-tx-3.7.5.bin)

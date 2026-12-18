@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.0",
-  "size": 1031616,
-  "sha256": "a908a65ac0b3d8a1123d334b78d2fbd492d41de7e022800a1ac0e264cba64624",
+  "version": "3.8.1",
+  "size": 1031952,
+  "sha256": "b225ff99122b9940d762ffa9f5863a78f2f1b814586bb55a4351c616b2d8c859",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "2b1bec6dfcef0c78e8f920ab617e798bfb8595f9"
+    "commit": "8b43bdeb6c653eea0bfa963ac30ad880968d830b"
   },
   "notes": {
-    "uk": "У «Центрах датчиків» можна змінювати GPIO під час повторної перевірки центру. Пояснення помилок під таблицею; оновлення й резервне копіювання доступні без підтвердження центрів.",
-    "en": "Sensor GPIOs can be changed during a startup center retry. Sensor error details appear below the table. Updates and backups remain available while centers are unconfirmed."
+    "uk": "У повному калібруванні доступний «Крок назад», щоб повторити попереднє положення. Кнопка «Допомога» більше не блимає під час калібрування.",
+    "en": "Full calibration adds Back to repeat the previous position. The Help button stays steady during calibration."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
