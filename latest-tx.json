@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.7.7",
-  "size": 1031104,
-  "sha256": "954a4c6b7a1bb2ff6ca39778478737e20831f535372cfac4e2216063406e8766",
+  "version": "3.8.0",
+  "size": 1031616,
+  "sha256": "a908a65ac0b3d8a1123d334b78d2fbd492d41de7e022800a1ac0e264cba64624",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "cd4637fadfcfd0f9f40ca37dcedadbfc22e8cbb4"
+    "commit": "2b1bec6dfcef0c78e8f920ab617e798bfb8595f9"
   },
   "notes": {
-    "uk": "У режимі миші початок вертикальної або горизонтальної прокрутки знімає фіксацію лівої, середньої чи правої кнопки. Звичайний рух курсора зберігає фіксацію.",
-    "en": "In Mouse mode, vertical or horizontal scrolling releases any latched mouse button. Ordinary pointer movement keeps the button latched."
+    "uk": "У «Центрах датчиків» можна змінювати GPIO під час повторної перевірки центру. Пояснення помилок під таблицею; оновлення й резервне копіювання доступні без підтвердження центрів.",
+    "en": "Sensor GPIOs can be changed during a startup center retry. Sensor error details appear below the table. Updates and backups remain available while centers are unconfirmed."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
@@ -51,9 +51,28 @@
         7,
         8,
         9
-      ],
-      "s8AutoGpios": [
+      ]
+    },
+    "manualSensorGpios": {
+      "axora": [
+        1,
+        2,
         3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pro": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
         9
       ]
     }
