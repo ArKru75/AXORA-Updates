@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.3",
-  "size": 1031776,
-  "sha256": "f287598e28dab2ae75c29a1f798b876d81bfc9a8e5572250438fd5f3df164df3",
+  "version": "3.9.4",
+  "size": 1031824,
+  "sha256": "143c2e06ceecabf12e2d6f01fe94d4be2bc8f9e4bc22134f79d9b5b26b5840f3",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "2524314a14df3e09a844fd6eb047433699031a56"
+    "commit": "bb8499c19b3faf2c340d21c4eb2c78d483c1b126"
   },
   "notes": {
-    "uk": "У CAD і тренажері куби тепер виглядають як гральні кістки: крапки 1–6 і зрізані кути. Керування й калібрування не змінено.",
-    "en": "The CAD and trainer cubes look like dice, with six pip faces and bevelled corners. Input and calibration are unchanged."
+    "uk": "У вправі №8 тренажера куб рухається вглиб або наближається при прокрутці вперед-назад і зсувається вліво-вправо при горизонтальній прокрутці. Куб не обертається. Порядок вправ і жести миші поза тренажером не змінено.",
+    "en": "In trainer exercise 8, vertical scrolling moves the cube along its depth axis and horizontal scrolling shifts it left or right, without rotating it. Other exercises and mouse gestures are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
