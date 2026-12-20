@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.1",
-  "size": 1031952,
-  "sha256": "b225ff99122b9940d762ffa9f5863a78f2f1b814586bb55a4351c616b2d8c859",
+  "version": "3.8.2",
+  "size": 1030704,
+  "sha256": "088ef0367851af6fb7198d110df2bd4a5911512f74060dd209c1eb9abbd4ca2b",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "8b43bdeb6c653eea0bfa963ac30ad880968d830b"
+    "commit": "ab952ad4aafa2dcaf89e57f6c03291aa5b36e3e2"
   },
   "notes": {
-    "uk": "У повному калібруванні доступний «Крок назад», щоб повторити попереднє положення. Кнопка «Допомога» більше не блимає під час калібрування.",
-    "en": "Full calibration adds Back to repeat the previous position. The Help button stays steady during calibration."
+    "uk": "В Axora Local додано окремий розділ «Тренажер»: 17 вправ із кубом для режимів миші та CAD.",
+    "en": "Axora Local adds Trainer, a separate section with 17 cube exercises for Mouse and CAD modes."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
