@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.6",
-  "size": 1032160,
-  "sha256": "4d862b9dbb7cb32fe3293a5fcba9fbddf598002d10f1b45f7a4e74ae922457ff",
+  "version": "3.8.7",
+  "size": 1032176,
+  "sha256": "cc7f3fcb22bf377842655583e8ea7bf3f4e196f5008f49753ce612abfd211763",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "92a8191763f65c01eb0281f4a9f71f9a8477e062"
+    "commit": "74ada61986d9339f009aca84f8f19a938284a251"
   },
   "notes": {
-    "uk": "У «Тренажері» лівий клік вибирає грань куба, а правий відкриває її демоменю. Вправи проходяться по черзі, без пропуску. Після завершення курсу тренажер повертається до першої вправи. На широкому екрані завдання ліворуч, збільшений куб із шістьма пронумерованими гранями праворуч; у заголовку видно активний режим, а виконані підкроки позначаються зеленими галочками.",
-    "en": "In Trainer, a left click selects a cube face and a right click opens its demo menu. Exercises run in order without skipping, and the course returns to the first exercise after completion. A large cube with numbered faces sits beside the exercise on wide screens; the heading shows the active mode and completed steps have green checkmarks."
+    "uk": "У «Тренажері» правий клік спрацьовує в усьому полі з кубом. Збільшено напис режиму та квадрати з галочками, додано підказку перемістити курсор. Банер чернеток не перекриває вправи.",
+    "en": "Trainer accepts a right click anywhere in the cube area, shows a pointer hint and enlarges the mode label and checkboxes. The drafts banner is hidden only during training."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
