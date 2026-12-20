@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.9",
-  "size": 1032160,
-  "sha256": "a3e701f169e01ecbac8a3e327cab609d1ea45eb52c8ab930b1f14b674c3037d9",
+  "version": "3.9.0",
+  "size": 1032192,
+  "sha256": "388120d0987dd5eb9d7a40304ddbaccb2556ebd8fc7da300cf9d18abffa5be3e",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "0b504374a919f211b5c99aa25a2b7004ee151282"
+    "commit": "2af71fe7f82ceb082874b5047e00ccf0ab1d88b2"
   },
   "notes": {
-    "uk": "У вправі №8 кожна вісь прокрутки має окремі щонайменше чотири секунди практики. Куб реагує одразу. Щоб перейти далі, прокрутіть в обидва боки, а потім поверніть рукоятку в центр.",
-    "en": "Trainer lesson 8 gives each scroll axis at least four seconds of practice. The cube responds immediately. Scroll both ways, then center the handle to continue."
+    "uk": "У «Тренажері» при переході в режим миші відображається збережена швидкість курсора без хибного повідомлення про незбережені зміни. У шапці Axora Local після логотипа додано напис «Модель» перед позначкою AXORA або AXORA Pro.",
+    "en": "Trainer shows the saved pointer speed when switching to Mouse mode without a false unsaved-changes notice. The Axora Local header labels the AXORA or AXORA Pro badge as Model."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
