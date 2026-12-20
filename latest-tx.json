@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.2",
-  "size": 1030704,
-  "sha256": "088ef0367851af6fb7198d110df2bd4a5911512f74060dd209c1eb9abbd4ca2b",
+  "version": "3.8.3",
+  "size": 1031632,
+  "sha256": "14a9e24c008abfd31f4840489810963a56f47d3b0bb946e0797556c0f15dc3ae",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "ab952ad4aafa2dcaf89e57f6c03291aa5b36e3e2"
+    "commit": "e7a88bd46293c968b5895695ae6b21f39fa38028"
   },
   "notes": {
-    "uk": "В Axora Local додано окремий розділ «Тренажер»: 17 вправ із кубом для режимів миші та CAD.",
-    "en": "Axora Local adds Trainer, a separate section with 17 cube exercises for Mouse and CAD modes."
+    "uk": "У «Тренажері» завдання помітніші й переходять далі автоматично. Куб у CAD рухається плавніше, а в окремих вправах реагує лише на потрібну вісь.",
+    "en": "Trainer tasks are clearer and advance automatically. CAD cube rendering is smoother, and single-axis exercises ignore other axes."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
