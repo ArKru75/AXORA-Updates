@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.5",
-  "size": 1032080,
-  "sha256": "b268f75fac24cffa57f0afac6405b2e45e67027dcb14ce16cc93143e2147e3d0",
+  "version": "3.8.6",
+  "size": 1032160,
+  "sha256": "4d862b9dbb7cb32fe3293a5fcba9fbddf598002d10f1b45f7a4e74ae922457ff",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "f915a093125c6741e48d6cb1a8a059472586402f"
+    "commit": "92a8191763f65c01eb0281f4a9f71f9a8477e062"
   },
   "notes": {
-    "uk": "У «Тренажері» кроки виконуються по черзі: активний крок зелений, виконані закреслені. На схемі рухаються лише стрілки поточного кроку. У вправах Миші курсор підказує клік і фіксацію.",
-    "en": "Trainer steps are sequential: the current step is green, completed steps are crossed out, and only the current arrows move. In Mouse exercises the cursor indicates clicks and held buttons."
+    "uk": "У «Тренажері» лівий клік вибирає грань куба, а правий відкриває її демоменю. Вправи проходяться по черзі, без пропуску. Після завершення курсу тренажер повертається до першої вправи. На широкому екрані завдання ліворуч, збільшений куб із шістьма пронумерованими гранями праворуч; у заголовку видно активний режим, а виконані підкроки позначаються зеленими галочками.",
+    "en": "In Trainer, a left click selects a cube face and a right click opens its demo menu. Exercises run in order without skipping, and the course returns to the first exercise after completion. A large cube with numbered faces sits beside the exercise on wide screens; the heading shows the active mode and completed steps have green checkmarks."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
