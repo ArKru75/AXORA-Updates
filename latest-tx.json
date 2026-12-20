@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.8.7",
+  "version": "3.8.8",
   "size": 1032176,
-  "sha256": "cc7f3fcb22bf377842655583e8ea7bf3f4e196f5008f49753ce612abfd211763",
+  "sha256": "df511876ff6470dff1751962637614995bddc89f67a81d5c3b6871c2fd15555f",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "74ada61986d9339f009aca84f8f19a938284a251"
+    "commit": "890f0eeb4699e1d39bae399b23301dea6beeb786"
   },
   "notes": {
-    "uk": "У «Тренажері» правий клік спрацьовує в усьому полі з кубом. Збільшено напис режиму та квадрати з галочками, додано підказку перемістити курсор. Банер чернеток не перекриває вправи.",
-    "en": "Trainer accepts a right click anywhere in the cube area, shows a pointer hint and enlarges the mode label and checkboxes. The drafts banner is hidden only during training."
+    "uk": "У «Тренажері» вправа 4 зараховує лише підтверджений правий клік, а при фіксації підказує, як її зняти. Результат видно 2 секунди, демоменю — 3. Підказка курсора в заголовку, у поточного кроку лише зелений текст.",
+    "en": "Trainer lesson 4 distinguishes a confirmed right click from a latch and explains how to release it. Results remain visible for two seconds and the demo menu for three. The pointer hint moved to the heading; current steps use green text without a background."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
