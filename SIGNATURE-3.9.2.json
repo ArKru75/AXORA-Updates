@@ -1,0 +1,16 @@
+{
+  "version": "3.9.2",
+  "channel": "rgb13",
+  "sourceCommit": "e0da0abe061db7ccfbb1465a1a992117e1e9208c",
+  "signatureVerified": true,
+  "appName": "axora-max-tx-3.9.2.bin",
+  "appSha256": "c7c9ddd889c8e549fff751ca1d759ac61169a5ccfd1ee9bc34a9eeb1f7107bbc",
+  "appBytes": 1032176,
+  "factoryName": "axora-max-tx-3.9.2-factory.bin",
+  "factorySha256": "021d597c5f22b1cd92ee9383a61d02b25b6618674a9f7d9b9b54fbae071dc3a5",
+  "factoryBytes": 1097712,
+  "partitionTableSha256": "d1c0e9d02fa9d26cd2e1984e7b5dd20157204f501ddc83ce82229e5f3175ee8b",
+  "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
+  "capacity": 1048576,
+  "free": 16400
+}
