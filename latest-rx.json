@@ -17,7 +17,7 @@
     "en": "AIR waits for button release after a lost connection. Clearer link, calibrator and USB unpairing status. Updates verify reboot and report rollback."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "3.9.0",
+  "recommendedAxoraVersion": "3.9.1",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
