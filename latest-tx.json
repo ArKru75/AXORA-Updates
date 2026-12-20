@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.2",
-  "size": 1032176,
-  "sha256": "c7c9ddd889c8e549fff751ca1d759ac61169a5ccfd1ee9bc34a9eeb1f7107bbc",
+  "version": "3.9.3",
+  "size": 1031776,
+  "sha256": "f287598e28dab2ae75c29a1f798b876d81bfc9a8e5572250438fd5f3df164df3",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "e0da0abe061db7ccfbb1465a1a992117e1e9208c"
+    "commit": "2524314a14df3e09a844fd6eb047433699031a56"
   },
   "notes": {
-    "uk": "У тренажері анімація по центру над підказками. Інструкції коротші й займають всю ширину, а блок зберігає висоту між кроками. Калібрування не змінено.",
-    "en": "Trainer animations are centered above shorter full-width instructions. The panel stays the same height between steps. Calibration is unchanged."
+    "uk": "У CAD і тренажері куби тепер виглядають як гральні кістки: крапки 1–6 і зрізані кути. Керування й калібрування не змінено.",
+    "en": "The CAD and trainer cubes look like dice, with six pip faces and bevelled corners. Input and calibration are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
