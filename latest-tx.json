@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.5",
+  "version": "3.9.6",
   "size": 1032064,
-  "sha256": "acaddec21a6513a18da64d519ea07c23b236dffe0b1a3ee175f62532fcf1bc56",
+  "sha256": "1bcff8a631992a0057c93c6d9d2312bfa2bf44cccdc047a3f3a1379f2e987b70",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "8f492a1f11daefb1fa8c61924284cf06de690b61"
+    "commit": "63ed1348839774b74fd72a8d0896cc5ea4286bf9"
   },
   "notes": {
-    "uk": "У тренажері зсув виду рухає куб, сітку й мітку разом. Під час перетягування куб рухається по нерухомій сітці. У CAD-вправах назви пояснюють, який рух відпрацьовується.",
-    "en": "Panning in the trainer moves the cube, grid and marker together. Dragging moves only the cube. CAD exercise titles describe the movement being practiced."
+    "uk": "У тренажері додано відступ між назвою вправи та вказівками. Розмір панелі й порядок вправ не змінено.",
+    "en": "Trainer exercise titles now have more space above the instructions. Panel size and exercise order are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
