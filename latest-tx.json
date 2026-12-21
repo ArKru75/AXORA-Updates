@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.4",
-  "size": 1031824,
-  "sha256": "143c2e06ceecabf12e2d6f01fe94d4be2bc8f9e4bc22134f79d9b5b26b5840f3",
+  "version": "3.9.5",
+  "size": 1032064,
+  "sha256": "acaddec21a6513a18da64d519ea07c23b236dffe0b1a3ee175f62532fcf1bc56",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "bb8499c19b3faf2c340d21c4eb2c78d483c1b126"
+    "commit": "8f492a1f11daefb1fa8c61924284cf06de690b61"
   },
   "notes": {
-    "uk": "У вправі №8 тренажера куб рухається вглиб або наближається при прокрутці вперед-назад і зсувається вліво-вправо при горизонтальній прокрутці. Куб не обертається. Порядок вправ і жести миші поза тренажером не змінено.",
-    "en": "In trainer exercise 8, vertical scrolling moves the cube along its depth axis and horizontal scrolling shifts it left or right, without rotating it. Other exercises and mouse gestures are unchanged."
+    "uk": "У тренажері зсув виду рухає куб, сітку й мітку разом. Під час перетягування куб рухається по нерухомій сітці. У CAD-вправах назви пояснюють, який рух відпрацьовується.",
+    "en": "Panning in the trainer moves the cube, grid and marker together. Dragging moves only the cube. CAD exercise titles describe the movement being practiced."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",

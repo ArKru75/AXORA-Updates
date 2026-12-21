@@ -106,3 +106,4 @@ a3e701f169e01ecbac8a3e327cab609d1ea45eb52c8ab930b1f14b674c3037d9  axora-max-tx-3
 c7c9ddd889c8e549fff751ca1d759ac61169a5ccfd1ee9bc34a9eeb1f7107bbc  axora-max-tx-3.9.2.bin
 f287598e28dab2ae75c29a1f798b876d81bfc9a8e5572250438fd5f3df164df3  axora-max-tx-3.9.3.bin
 143c2e06ceecabf12e2d6f01fe94d4be2bc8f9e4bc22134f79d9b5b26b5840f3  axora-max-tx-3.9.4.bin
+acaddec21a6513a18da64d519ea07c23b236dffe0b1a3ee175f62532fcf1bc56  axora-max-tx-3.9.5.bin
