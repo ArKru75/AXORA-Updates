@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.0.5",
-  "size": 1029824,
-  "sha256": "ee16da73eb0f92ea1e7a15cc06bb659126079a8f968078a5f27d052d2e5606cf",
+  "version": "4.0.6",
+  "size": 1030128,
+  "sha256": "d9d1dd57506fc8c0abbe47d48225604c975f6a2c026cde62968b206bc3ce4fee",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "28d97ed50435070f65d9f5293d30bab7c617b81c"
+    "commit": "e98524a8026516f014618157de1634d8ead440e5"
   },
   "notes": {
-    "uk": "Знижено потужність Wi-Fi: 10 дБм від початку роботи радіо та 8,5 дБм під час роботи точки доступу. Ширина каналу 20 МГц. Без попереднього сканування; контроль запуску і повторні спроби на каналах 6, 1, 11. База 3.9.9; діагностичні інтерфейси не включено.",
-    "en": "Reduced Wi-Fi transmit power: 10 dBm from PHY startup and 8.5 dBm during AP operation; 20 MHz bandwidth; no pre-scan; AP confirmation and retry on channels 6, 1, 11. Based on 3.9.9; diagnostic interfaces excluded."
+    "uk": "Wi-Fi-версія Axora Local: сім розділів (швидка діагностика, калібрування, перевірка рухів, центри датчиків, кнопки, індикація, журнал) в Expert; компактна шапка без селекторів моделі, інтерфейсу й режиму. USB та AIR зберігають повний інтерфейс.",
+    "en": "Direct Wi-Fi Axora Local offers seven expert sections with a compact header and no model, interface or mode selectors. USB and AIR retain the full interface."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
