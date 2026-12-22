@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.7",
-  "size": 1032016,
-  "sha256": "31874f20fc6987f8ea58596a3ce061cfa0b00f42d7a544acebc1c92c22d5612a",
+  "version": "3.9.8",
+  "size": 1032192,
+  "sha256": "294e05b1d6bb4fa4e45f56d7d9ff7b3d709e1666e12abf2ed8ebac5db0c1aa50",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "832e95a42e88cff207aa8c3281f3bd6c60dab624"
+    "commit": "55732bd96517f6d48498c22a17b47147bf6a0854"
   },
   "notes": {
-    "uk": "У вправах №5–7 тренажера після виконаного руху зняття фіксації завершує вправу, навіть якщо коротке підняття рукоятки відбулося між опитуваннями. Передчасне відпускання не зараховується.",
-    "en": "Trainer exercises 5–7 now recognize confirmed button release once the movement is complete, even when the brief lift occurs between samples. Premature releases do not complete an exercise."
+    "uk": "У вправі №8 потрібно досягти обох крайніх положень куба по кожній осі: очікування за таймером прибрано. Вправа №17 відпрацьовує лише перемикання трьох CAD-профілів з підказками кнопок для моделі. Тренажер перший у меню й відкривається за замовчуванням. Іконки режиму: жовта миша, зелений CAD.",
+    "en": "Exercise 8 requires both end positions on each scroll axis with no countdown. Exercise 17 practices switching all three CAD profiles with model-specific keys only. Trainer is the first menu item and default page. The mode badge uses a yellow mouse or green CAD icon."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
