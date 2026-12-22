@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.6",
-  "size": 1032064,
-  "sha256": "1bcff8a631992a0057c93c6d9d2312bfa2bf44cccdc047a3f3a1379f2e987b70",
+  "version": "3.9.7",
+  "size": 1032016,
+  "sha256": "31874f20fc6987f8ea58596a3ce061cfa0b00f42d7a544acebc1c92c22d5612a",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "63ed1348839774b74fd72a8d0896cc5ea4286bf9"
+    "commit": "832e95a42e88cff207aa8c3281f3bd6c60dab624"
   },
   "notes": {
-    "uk": "У тренажері додано відступ між назвою вправи та вказівками. Розмір панелі й порядок вправ не змінено.",
-    "en": "Trainer exercise titles now have more space above the instructions. Panel size and exercise order are unchanged."
+    "uk": "У вправах №5–7 тренажера після виконаного руху зняття фіксації завершує вправу, навіть якщо коротке підняття рукоятки відбулося між опитуваннями. Передчасне відпускання не зараховується.",
+    "en": "Trainer exercises 5–7 now recognize confirmed button release once the movement is complete, even when the brief lift occurs between samples. Premature releases do not complete an exercise."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
