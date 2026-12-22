@@ -1,4 +1,6 @@
-# AXORA / AXORA Pro 4.0.6 та AXORA AIR 3.0.5 — канал RGB13
+# AXORA / AXORA Pro 4.0.7 та AXORA AIR 3.0.5 — канал RGB13
+
+- [AXORA 4.0.7](AXORA-4.0.7.md) | [OTA BIN](axora-max-tx-4.0.7.bin) | [Rollback 4.0.6](axora-max-tx-4.0.6.bin)
 
 - [AXORA 4.0.6](AXORA-4.0.6.md) | [OTA BIN](axora-max-tx-4.0.6.bin) | [Відкат до 3.8.1](axora-max-tx-3.8.1.bin)
 
