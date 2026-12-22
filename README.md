@@ -1,4 +1,6 @@
-# AXORA / AXORA Pro 3.9.8 та AXORA AIR 3.0.5 — канал RGB13
+# AXORA / AXORA Pro 3.9.9 та AXORA AIR 3.0.5 — канал RGB13
+
+- [AXORA 3.9.9](AXORA-3.9.9.md) | [OTA BIN](axora-max-tx-3.9.9.bin) | [Відкат до 3.8.1](axora-max-tx-3.8.1.bin)
 
 - [AXORA 3.9.8](AXORA-3.9.8.md) | [OTA BIN](axora-max-tx-3.9.8.bin) | [Відкат до 3.8.1](axora-max-tx-3.8.1.bin)
 
