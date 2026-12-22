@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "3.9.9",
-  "size": 1032128,
-  "sha256": "ab01f326ed4686ef77b7faf8afd0332a327e6b2a998be2d4504cb0e5089981e2",
+  "version": "4.0.0",
+  "size": 1031584,
+  "sha256": "9d9df640507eb0a1933022ac7aaadd36a1933a20c16965e42b0f4b8cc383ccfe",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "a49feac0627c5bdfa3c945fe775fb95e9f260d21"
+    "commit": "c343e45cd554f3b8cd5884a705035a3160c03b71"
   },
   "notes": {
-    "uk": "Вправа №8 називається «Пересуньте в двох напрямках». Над кубом у №17 відображається індикатор активного CAD-профілю. Після всього курсу на 2 с з’являється великий напис «Тренування закінчено», потім курс починається знову. Тренажер відокремлений у меню; «Модель» і AXORA Pro у шапці білі.",
-    "en": "Exercise 8 is named Move in both directions. Exercise 17 shows the active CAD profile indicator above the cube. Training complete overlays the scene for two seconds before restarting the course. Trainer is separated in the menu; the model label and AXORA Pro are white."
+    "uk": "Перед увімкненням точки доступу AXORA оцінює сусідні мережі й автоматично обирає найменш завантажений за їхніми сигналами канал 1, 6 або 11. Під час активного підключення канал не змінюється; при помилці сканування використовується канал 6.",
+    "en": "AXORA automatically selects a Wi-Fi channel (1, 6 or 11) based on nearby networks and their signal levels before enabling its phone access point. The active connection is not interrupted; if scanning fails, channel 6 is used."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
