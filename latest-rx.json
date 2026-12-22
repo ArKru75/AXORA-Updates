@@ -17,7 +17,7 @@
     "en": "Disconnected power saving uses a dim 250 ms red pulse every four seconds. Normal indication, updates, radio and HID are unchanged."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "4.0.8",
+  "recommendedAxoraVersion": "4.0.9",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",

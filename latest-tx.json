@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.0.8",
-  "size": 1031040,
-  "sha256": "d19632f8b53f2dc53ee18c251e2d93923c53f242958554e65de1025756e07cdb",
+  "version": "4.0.9",
+  "size": 1031248,
+  "sha256": "0caff33c1429f1c276d6c46587c1df44a7a7aca2ceda40055292da6df8b68219",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "e8bb3f62154c2b1886a3f944203e6ebc35084a93"
+    "commit": "a86f67fc41297c254ba913bf91d45b6c4542c3d0"
   },
   "notes": {
-    "uk": "CAD: короткі шумові імпульси до 3 одиниць більше не перезапускають таймер енергозбереження. Справжні рухи та кнопки враховуються; точність, чутливість, калібрування й HID-звіти не змінено.",
-    "en": "CAD inactivity ignores isolated noise up to three HID counts; sustained weak and stronger movements and buttons remain activity. Motion reports, sensitivity and calibration are unchanged."
+    "uk": "Поетапний старт AXORA: 300 мс стабілізації, паузи по 100 мс між етапами, RGB вимкнено до запуску USB і плавно відновлюється за 600 мс. Калібрування, HID, налаштування та AIR незмінні. Фізичне усунення нестабільного запуску поки не підтверджено.",
+    "en": "Staged startup: 300 ms settling, 100 ms gaps between stages, RGB dark until USB initialization and a 600 ms brightness ramp. Calibration, HID, settings and AIR unchanged. Physical startup reliability not yet verified."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
