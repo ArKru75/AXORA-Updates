@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.0.1",
-  "size": 1029552,
-  "sha256": "b5015f01aff1bfa1a1cbf48b9719ad62c58a372788b71301ca8c8efd831baf1f",
+  "version": "4.0.5",
+  "size": 1029824,
+  "sha256": "ee16da73eb0f92ea1e7a15cc06bb659126079a8f968078a5f27d052d2e5606cf",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "567e473ebfa375ec8aca37f43c51452336247e7e"
+    "commit": "28d97ed50435070f65d9f5293d30bab7c617b81c"
   },
   "notes": {
-    "uk": "Wi-Fi перевіряє фактичний старт точки доступу, повторює невдалі спроби на альтернативних каналах, обмежує час сканування і зберігає діагностику USB/Air та помилок драйвера.",
-    "en": "Wi-Fi now verifies actual AP startup, retries failed starts on alternate channels, bounds the optional scan, and records USB/AIR detection and driver error diagnostics."
+    "uk": "Знижено потужність Wi-Fi: 10 дБм від початку роботи радіо та 8,5 дБм під час роботи точки доступу. Ширина каналу 20 МГц. Без попереднього сканування; контроль запуску і повторні спроби на каналах 6, 1, 11. База 3.9.9; діагностичні інтерфейси не включено.",
+    "en": "Reduced Wi-Fi transmit power: 10 dBm from PHY startup and 8.5 dBm during AP operation; 20 MHz bandwidth; no pre-scan; AP confirmation and retry on channels 6, 1, 11. Based on 3.9.9; diagnostic interfaces excluded."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
