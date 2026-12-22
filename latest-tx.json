@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.0.7",
-  "size": 1026928,
-  "sha256": "7ce48fc464a498489e9d2b25701e5f03fa4245f6bc57dd28a3f717430072643f",
+  "version": "4.0.8",
+  "size": 1031040,
+  "sha256": "d19632f8b53f2dc53ee18c251e2d93923c53f242958554e65de1025756e07cdb",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.5",
+  "recommendedAirVersion": "3.0.6",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "8965861fc438ba136b13816ac6dd10ccb7243de0"
+    "commit": "e8bb3f62154c2b1886a3f944203e6ebc35084a93"
   },
   "notes": {
-    "uk": "AXORA Pro: автоматичне визначення єдиної адреси PCF8575 0x20–0x27; повторний пошук після втрати зв’язку. Піни, призначення кнопок і калібрування без змін.",
-    "en": "AXORA Pro automatically detects the single responding PCF8575 address 0x20–0x27 and rescans after communication loss. GPIOs, button assignments and calibration are unchanged."
+    "uk": "CAD: короткі шумові імпульси до 3 одиниць більше не перезапускають таймер енергозбереження. Справжні рухи та кнопки враховуються; точність, чутливість, калібрування й HID-звіти не змінено.",
+    "en": "CAD inactivity ignores isolated noise up to three HID counts; sustained weak and stronger movements and buttons remain activity. Motion reports, sensitivity and calibration are unchanged."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",

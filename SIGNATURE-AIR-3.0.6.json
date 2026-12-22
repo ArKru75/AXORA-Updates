@@ -1,0 +1,17 @@
+{
+  "version": "3.0.6",
+  "role": "rx",
+  "sourceCommit": "e8bb3f62154c2b1886a3f944203e6ebc35084a93",
+  "signatureVerified": true,
+  "unsignedAppSha256": "ccee8b1941c8697638d9c1f8c85fb9c1afbfd136e386e1ce43931ea0e5073b98",
+  "appName": "axora-esp32-wireless-rx-3.0.6.bin",
+  "appSha256": "db707f65b47ea8c7652d74a5476cae0c55ee3dc1ec6cc5bcf183ad9ef735805b",
+  "appBytes": 642352,
+  "factoryName": "axora-esp32-wireless-rx-3.0.6-factory.bin",
+  "factorySha256": "b1829a33f7c33823f8ea85de67c4c3e513b59e7607258a2178e86ec4d7bcbe83",
+  "factoryBytes": 707888,
+  "partitionTableSha256": "5534824ec37c47594bd05710029df9db87d092c13a3c9c35967773cbd3930533",
+  "publicKeySha256": "5c348fd981d3b1f43cd8181af4f6593d8080712f46575a58365213d8360f6872",
+  "capacity": 1310720,
+  "free": 668368
+}

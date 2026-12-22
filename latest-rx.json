@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.5",
-  "size": 644336,
-  "sha256": "cf8e01e52ec4b66f0dacdcc8eca5a8bfefa561870b772cbd1cf3feb1ed64e7f6",
+  "version": "3.0.6",
+  "size": 642352,
+  "sha256": "db707f65b47ea8c7652d74a5476cae0c55ee3dc1ec6cc5bcf183ad9ef735805b",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "6e60982a6779774dadd580a586dce77488b7b61d"
+    "commit": "e8bb3f62154c2b1886a3f944203e6ebc35084a93"
   },
   "notes": {
-    "uk": "Після втрати зв’язку AIR чекає відпускання кнопок. Уточнено стан зв’язку, доступність калібратора та видалення пари через USB. Оновлення перевіряє перезапуск і повідомляє про відкат.",
-    "en": "AIR waits for button release after a lost connection. Clearer link, calibrator and USB unpairing status. Updates verify reboot and report rollback."
+    "uk": "CAD: короткі шумові імпульси до 3 одиниць більше не перезапускають таймер енергозбереження. Справжні рухи та кнопки враховуються; точність, чутливість, калібрування й HID-звіти не змінено.",
+    "en": "CAD inactivity ignores isolated noise up to three HID counts; sustained weak and stronger movements and buttons remain activity. Motion reports, sensitivity and calibration are unchanged."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "4.0.7",
+  "recommendedAxoraVersion": "4.0.8",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
