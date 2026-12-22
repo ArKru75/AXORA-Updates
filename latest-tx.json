@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.0.0",
-  "size": 1031584,
-  "sha256": "9d9df640507eb0a1933022ac7aaadd36a1933a20c16965e42b0f4b8cc383ccfe",
+  "version": "4.0.1",
+  "size": 1029552,
+  "sha256": "b5015f01aff1bfa1a1cbf48b9719ad62c58a372788b71301ca8c8efd831baf1f",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "c343e45cd554f3b8cd5884a705035a3160c03b71"
+    "commit": "567e473ebfa375ec8aca37f43c51452336247e7e"
   },
   "notes": {
-    "uk": "Перед увімкненням точки доступу AXORA оцінює сусідні мережі й автоматично обирає найменш завантажений за їхніми сигналами канал 1, 6 або 11. Під час активного підключення канал не змінюється; при помилці сканування використовується канал 6.",
-    "en": "AXORA automatically selects a Wi-Fi channel (1, 6 or 11) based on nearby networks and their signal levels before enabling its phone access point. The active connection is not interrupted; if scanning fails, channel 6 is used."
+    "uk": "Wi-Fi перевіряє фактичний старт точки доступу, повторює невдалі спроби на альтернативних каналах, обмежує час сканування і зберігає діагностику USB/Air та помилок драйвера.",
+    "en": "Wi-Fi now verifies actual AP startup, retries failed starts on alternate channels, bounds the optional scan, and records USB/AIR detection and driver error diagnostics."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
