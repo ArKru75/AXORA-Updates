@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.6",
-  "size": 642352,
-  "sha256": "db707f65b47ea8c7652d74a5476cae0c55ee3dc1ec6cc5bcf183ad9ef735805b",
+  "version": "3.0.7",
+  "size": 642432,
+  "sha256": "111671053b3120de792d6f71825e4319a31e6961ddac216fab6abbf2363f123c",
   "transport": "ble",
   "experimental": false,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "e8bb3f62154c2b1886a3f944203e6ebc35084a93"
+    "commit": "bb1ee66444423c889897f87873d3d9207d4d4a68"
   },
   "notes": {
-    "uk": "CAD: короткі шумові імпульси до 3 одиниць більше не перезапускають таймер енергозбереження. Справжні рухи та кнопки враховуються; точність, чутливість, калібрування й HID-звіти не змінено.",
-    "en": "CAD inactivity ignores isolated noise up to three HID counts; sustained weak and stronger movements and buttons remain activity. Motion reports, sensitivity and calibration are unchanged."
+    "uk": "У режимі енергозбереження без зв’язку червоний індикатор: короткий тьмяний спалах 250 мс раз на 4 секунди. Звичайна індикація, оновлення, радіозв’язок та HID незмінні.",
+    "en": "Disconnected power saving uses a dim 250 ms red pulse every four seconds. Normal indication, updates, radio and HID are unchanged."
   },
   "compatibleAxoraVersion": "2.5.0",
   "recommendedAxoraVersion": "4.0.8",

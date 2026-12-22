@@ -8,7 +8,7 @@
   "channel": "rgb13",
   "experimental": true,
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.6",
+  "recommendedAirVersion": "3.0.7",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",

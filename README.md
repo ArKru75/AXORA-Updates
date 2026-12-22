@@ -1,4 +1,6 @@
-# AXORA / AXORA Pro 4.0.8 та AXORA AIR 3.0.6 — канал RGB13
+# AXORA / AXORA Pro 4.0.8 та AXORA AIR 3.0.7 — канал RGB13
+
+- [AIR 3.0.7](AXORA-AIR-3.0.7.md) | [OTA BIN](axora-esp32-wireless-rx-3.0.7.bin) | [Rollback 3.0.6](axora-esp32-wireless-rx-3.0.6.bin)
 
 - [AXORA 4.0.8](AXORA-4.0.8.md) | [OTA BIN](axora-max-tx-4.0.8.bin) | [Rollback 4.0.7](axora-max-tx-4.0.7.bin)
 - [AIR 3.0.6](AXORA-AIR-3.0.6.md) | [OTA BIN](axora-esp32-wireless-rx-3.0.6.bin) | [Rollback 3.0.5](axora-esp32-wireless-rx-3.0.5.bin)
