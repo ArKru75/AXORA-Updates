@@ -1,3 +1,17 @@
+# AXORA Connect 0.7.1 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.7.1 (ZIP)](AXORA-Connect-0.7.1-Windows.zip)
+- [Previous 0.7.0 build](AXORA-Connect-0.7.0-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+OrcaSlicer: same TY/TZ/RX/RY sign corrections and 4.5x X/Z pan compensation (HID revision 0204) as Bambu Studio; centered fixed views and independent 90-degree side-view cycle. Orca's ISO/Fit uses its native default plate perspective Ctrl+0. No firmware or other CAD changes. 33 Python tests, packaged HID/map self-test, Orca/Bambu/Prusa/Fusion and updater UI regressions PASS. Live Orca 0.7.1 and actual in-place update from 0.7.0 NOT_RUN. Save documents and close CAD apps before updating. Installer remains unsigned.
+
+ZIP SHA-256: 1bd275bc18ee3eb360f440e7ca30096fb627c951684cefda2978a9a979d667c2
+Installer SHA-256: cad2f13927ad03387abdf1a6d82ff94339665264beba68ac24803b395d95d184
+
+## Previous release notes
+
 # AXORA Connect 0.7.0 - Windows
 **Experimental internal testing; not for sale.**
 
