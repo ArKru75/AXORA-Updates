@@ -1,27 +1,17 @@
-# AXORA Connect — Windows
+# AXORA Connect 0.6.3 – Windows
+**Experimental internal testing; not for sale.**
 
-**Experimental internal testing / Експериментальна версія для тестування.**
-
-- [AXORA Connect 0.5.9 for Windows (ZIP)](AXORA-Connect-0.5.9-Windows.zip)
-- [Previous 0.5.1 test build](AXORA-Connect-0.5.1-Windows.zip)
+- [Download AXORA Connect 0.6.3 (ZIP)](AXORA-Connect-0.6.3-Windows.zip)
+- [Previous 0.5.9 test build](AXORA-Connect-0.5.9-Windows.zip)
 - [ZIP SHA-256](SHA256SUMS.txt)
 
-# AXORA Connect 0.5.9 — Windows (working test build)
+## Українська
+Збережіть документи, закрийте AXORA Connect і CAD-програми. Розпакуйте ZIP, перевірте SHA-256 і запустіть AXORA Connect Setup.exe. Для нового двоканального HID рекомендовано AXORA 4.1.3 / AIR 3.1.2. У Axora Local виберіть AXORA Connect. Bambu Studio працює без патчів та автоматично отримує компенсацію панорамування 4,5×; його штатний Translate має залишатися 1,0. Чутливість, інверсії і кнопки налаштовуються в Connect. Для нового користувача ручне налаштування Bambu не потрібне. Fusion і Blender перезапустіть, щоб оновити адаптери.
 
-## Українською
-
-1. Збережіть документи та закрийте AXORA Connect і CAD-програми.
-2. Розпакуйте ZIP і перевірте SHA-256 інсталятора за SHA256SUMS.txt.
-3. Запустіть AXORA Connect Setup.exe. У AXORA Local оберіть CAD-драйвер AXORA Connect (експериментальна прошивка AXORA 4.1.1 / AIR 3.0.9 або сумісна).
-4. Якщо SOLIDWORKS встановлений, інсталятор запропонує реєстрацію вбудованої нативної надбудови з підтвердженням Windows UAC. Якщо SOLIDWORKS інсталюється пізніше, AXORA Connect запропонує підключити надбудову при першому виявленні програми. Після реєстрації вона завантажується під час старту SOLIDWORKS. Якщо відмовитися, залишається зовнішній адаптер.
-5. Драйвер працює в системному треї, а налаштування кнопок зберігаються для кожної програми.
-
-SOLIDWORKS 2025 на NazarPC: нативну навігацію підтверджено в 0.5.7; у 0.5.8 адаптер інвертує лише вертикальну вісь TZ відповідно до вимоги власника. 0.5.9 додає вбудований інсталятор надбудови. 33 модульні тести та самоперевірка EXE пройшли. Дрібні графічні ривки можливі. Сценарії чистої установки 0.5.9, пізнішої установки SOLIDWORKS і AutoCAD 2025/2026 на реальних машинах ще потребують перевірки. Fusion, Blender і КОМПАС-3D раніше перевірені на обладнанні.
-
-EXE не підписано Authenticode; це тестова збірка, не комерційний реліз.
+Підтверджено користувачем: AIR у Bambu Studio, комфортна швидкість, шість напрямків, MENU на попередній версії двоканального HID; також рухи КОМПАС. 33 автоматичні тести і self-test PASS. Прямий USB TX, Inventor, SketchUp, FreeCAD, OrcaSlicer, PrusaSlicer та інші нові інтеграції потребують живої перевірки. SOLIDWORKS, Fusion, Blender та КОМПАС раніше перевірені в попередніх версіях. PID ще не призначено. EXE не має підпису Authenticode.
 
 ## English
+Save documents and exit AXORA Connect and CAD apps, extract ZIP, verify SHA-256, run AXORA Connect Setup.exe. Select AXORA Connect in AXORA Local. Experimental TX 4.1.3 / AIR 3.1.2 recommended. Bambu Studio needs no patch; leave its native Translate at default 1.0. Connect applies its own pan compensation, axis directions and per-app settings. Restart Fusion/Blender to load updated add-ins. User confirmed AIR Bambu movement, speed and all six axes, and MENU/KOMPAS on the dual-HID baseline. 33 unit tests and packaged self-test passed. Direct USB TX, Inventor, SketchUp, FreeCAD, OrcaSlicer and PrusaSlicer live validation pending. Not Authenticode-signed; temporary PID, experimental test only.
 
-Extract the ZIP, save documents and exit AXORA Connect and CAD applications. Verify the installer SHA-256, run AXORA Connect Setup.exe, and select the AXORA Connect CAD driver in AXORA Local (compatible experimental AXORA 4.1.1 / AIR 3.0.9 firmware or compatible). SOLIDWORKS native navigation is embedded in the installer; registration requests explicit Windows UAC approval if SOLIDWORKS is present or later detected. Declining keeps the external adapter. The app operates in the system tray with per-application button settings.
-
-Native SOLIDWORKS 2025 navigation was live-tested on NazarPC in 0.5.7; 0.5.8 changes only physical vertical translation (TZ). 0.5.9 bundles the native component and conditional registration. All 33 unit tests and EXE self-test passed. Minor renderer stutters may remain. A clean 0.5.9 installation, late SOLIDWORKS installation, and AutoCAD 2025/2026 on installed applications still require live verification. Fusion, Blender and KOMPAS-3D were hardware-tested in earlier versions. The installer is not Authenticode-signed; experimental test build, not a commercial release.
+ZIP SHA-256: 3b023ae69456ec9887c3b0ee145934c00898fc36b4786cbc3ba03ba20a8d13fe
+Installer SHA-256: 1642647d8e6a31362655c01cc45193b2624e9209ce9dd8f3de29d3f3d7f2e979

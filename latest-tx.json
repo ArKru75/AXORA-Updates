@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.1.1",
-  "size": 1029552,
-  "sha256": "5faa238282fc9dde58b493c429ac9a2d5c19b2b2189e0a008de58198f30ffb3b",
+  "version": "4.1.3",
+  "size": 1030496,
+  "sha256": "d1786f70a25a35b9612c0b1edee9e11088c8c826c42bdeae5f856d18a42f6d3d",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.9",
+  "recommendedAirVersion": "3.1.2",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "6510658ab50bf2fec7234a8995c2975d82b7b34f"
+    "commit": "a612604073798201fd934e9308a90a7221a439e1"
   },
   "notes": {
-    "uk": "Тестова версія до отримання постійних USB PID. Air автоматично успадковує режим CAD-драйвера підключеної AXORA й перепідключає USB. Окремий селектор Air прибрано. Для власного режиму потрібен AXORA Connect 0.4.6. Стенд не проводився; не для продажу.",
-    "en": "Internal test build pending USB PID allocation. AIR automatically follows the paired AXORA driver mode and reconnects USB. Standalone AIR selector removed. Native mode requires AXORA Connect 0.4.6. Physical bench not run; not for sale."
+    "uk": "Експериментальна версія до отримання власних USB PID. Подвійний HID та автоматичний вибір каналу через AXORA Connect 0.6.3, Bambu Studio без патчів; компенсація 4,5×. AIR перевірено у Bambu, усі шість напрямків підтверджено. Прямий USB TX, OrcaSlicer та PrusaSlicer наживо не перевірені. Не для продажу.",
+    "en": "Experimental internal test pending permanent USB PID allocation. Dual HID and automatic routing with AXORA Connect 0.6.3; stock Bambu Studio, 4.5x pan compensation. AIR/Bambu live motion and all six directions confirmed. Direct USB TX, OrcaSlicer and PrusaSlicer live tests pending. Not for sale."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",

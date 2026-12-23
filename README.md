@@ -1,11 +1,15 @@
-# AXORA / AXORA Pro 4.1.1 та AXORA AIR 3.0.9 — канал RGB13
+# AXORA / AXORA Pro 4.1.3 та AXORA AIR 3.1.2 – гілка RGB13
 
 ## AXORA Connect for Windows
 
-- [Download AXORA Connect 0.5.9 (ZIP)](connect/AXORA-Connect-0.5.9-Windows.zip) | [Installation and verification notes](connect/README.md)
-- [Previous AXORA Connect 0.5.1 test build](connect/AXORA-Connect-0.5.1-Windows.zip)
-- Experimental internal testing; SOLIDWORKS and AutoCAD live checks pending.
+- [Download AXORA Connect 0.6.3 (ZIP)](connect/AXORA-Connect-0.6.3-Windows.zip) | [Installation and verification notes](connect/README.md)
+- [Previous AXORA Connect 0.5.9 test build](connect/AXORA-Connect-0.5.9-Windows.zip)
+- Experimental internal testing; not for sale. Stock Bambu Studio verified over AIR.
 
+**Experimental internal test versions; not for sale.**
+
+- [AXORA 4.1.3](AXORA-4.1.3.md) | [OTA BIN](axora-max-tx-4.1.3.bin) | [Rollback 4.1.1](axora-max-tx-4.1.1.bin)
+- [AIR 3.1.2](AXORA-AIR-3.1.2.md) | [OTA BIN](axora-esp32-wireless-rx-3.1.2.bin) | [Rollback 3.0.9](axora-esp32-wireless-rx-3.0.9.bin)
 
 **Experimental internal test versions; not for sale.**
 
