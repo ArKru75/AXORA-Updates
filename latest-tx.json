@@ -1,22 +1,22 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.1.0",
-  "size": 1029152,
-  "sha256": "74331248caa885545c0dda87e0aa913bc40a5793287c76604750139b5c6951c6",
+  "version": "4.1.1",
+  "size": 1029552,
+  "sha256": "5faa238282fc9dde58b493c429ac9a2d5c19b2b2189e0a008de58198f30ffb3b",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
   "compatibleAirVersion": "2.5.0",
-  "recommendedAirVersion": "3.0.8",
+  "recommendedAirVersion": "3.0.9",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "6a0391d1ec3dec462d7e5f7b6c28d7a1e868e599"
+    "commit": "6510658ab50bf2fec7234a8995c2975d82b7b34f"
   },
   "notes": {
-    "uk": "Тестова версія для внутрішньої перевірки до призначення USB PID. У CAD доступний вибір AXORA Connect або 3DxWare, після зміни перепідключіть USB. Для власного режиму потрібен AXORA Connect 0.4.6. Стенд не проводився; не для продажу.",
-    "en": "Internal test build pending USB PID allocation. Select AXORA Connect or 3DxWare in CAD and reconnect USB. Native mode requires AXORA Connect 0.4.6. Physical bench not run; not for sale."
+    "uk": "Тестова версія до отримання постійних USB PID. Air автоматично успадковує режим CAD-драйвера підключеної AXORA й перепідключає USB. Окремий селектор Air прибрано. Для власного режиму потрібен AXORA Connect 0.4.6. Стенд не проводився; не для продажу.",
+    "en": "Internal test build pending USB PID allocation. AIR automatically follows the paired AXORA driver mode and reconnects USB. Standalone AIR selector removed. Native mode requires AXORA Connect 0.4.6. Physical bench not run; not for sale."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",

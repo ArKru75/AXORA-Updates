@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "size": 640416,
-  "sha256": "3431f9515e23ec31bae1e6ad54d2b5808fe10090a091f7638e6b6d0e1e481bb4",
+  "sha256": "551ec21bbaddfb3fff9877b230b4db8e7d90ae4c85e0771a81c6a957f4980cfb",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "6a0391d1ec3dec462d7e5f7b6c28d7a1e868e599"
+    "commit": "6510658ab50bf2fec7234a8995c2975d82b7b34f"
   },
   "notes": {
-    "uk": "Тестова версія для внутрішньої перевірки до призначення USB PID. У CAD доступний вибір AXORA Connect або 3DxWare, після зміни перепідключіть USB. Для власного режиму потрібен AXORA Connect 0.4.6. Стенд не проводився; не для продажу.",
-    "en": "Internal test build pending USB PID allocation. Select AXORA Connect or 3DxWare in CAD and reconnect USB. Native mode requires AXORA Connect 0.4.6. Physical bench not run; not for sale."
+    "uk": "Тестова версія до отримання постійних USB PID. Air автоматично успадковує режим CAD-драйвера підключеної AXORA й перепідключає USB. Окремий селектор Air прибрано. Для власного режиму потрібен AXORA Connect 0.4.6. Стенд не проводився; не для продажу.",
+    "en": "Internal test build pending USB PID allocation. AIR automatically follows the paired AXORA driver mode and reconnects USB. Standalone AIR selector removed. Native mode requires AXORA Connect 0.4.6. Physical bench not run; not for sale."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "4.1.0",
+  "recommendedAxoraVersion": "4.1.1",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
