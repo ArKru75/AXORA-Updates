@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.0.7",
-  "size": 642432,
-  "sha256": "111671053b3120de792d6f71825e4319a31e6961ddac216fab6abbf2363f123c",
+  "version": "3.0.8",
+  "size": 640416,
+  "sha256": "3431f9515e23ec31bae1e6ad54d2b5808fe10090a091f7638e6b6d0e1e481bb4",
   "transport": "ble",
-  "experimental": false,
+  "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "bb1ee66444423c889897f87873d3d9207d4d4a68"
+    "commit": "6a0391d1ec3dec462d7e5f7b6c28d7a1e868e599"
   },
   "notes": {
-    "uk": "У режимі енергозбереження без зв’язку червоний індикатор: короткий тьмяний спалах 250 мс раз на 4 секунди. Звичайна індикація, оновлення, радіозв’язок та HID незмінні.",
-    "en": "Disconnected power saving uses a dim 250 ms red pulse every four seconds. Normal indication, updates, radio and HID are unchanged."
+    "uk": "Тестова версія для внутрішньої перевірки до призначення USB PID. У CAD доступний вибір AXORA Connect або 3DxWare, після зміни перепідключіть USB. Для власного режиму потрібен AXORA Connect 0.4.6. Стенд не проводився; не для продажу.",
+    "en": "Internal test build pending USB PID allocation. Select AXORA Connect or 3DxWare in CAD and reconnect USB. Native mode requires AXORA Connect 0.4.6. Physical bench not run; not for sale."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "4.0.9",
+  "recommendedAxoraVersion": "4.1.0",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
