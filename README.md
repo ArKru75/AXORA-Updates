@@ -2,7 +2,8 @@
 
 ## AXORA Connect for Windows
 
-- [Download AXORA Connect 0.5.1 (ZIP)](connect/AXORA-Connect-0.5.1-Windows.zip) | [Installation and verification notes](connect/README.md)
+- [Download AXORA Connect 0.5.9 (ZIP)](connect/AXORA-Connect-0.5.9-Windows.zip) | [Installation and verification notes](connect/README.md)
+- [Previous AXORA Connect 0.5.1 test build](connect/AXORA-Connect-0.5.1-Windows.zip)
 - Experimental internal testing; SOLIDWORKS and AutoCAD live checks pending.
 
 
