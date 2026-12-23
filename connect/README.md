@@ -1,3 +1,17 @@
+# AXORA Connect 0.6.6 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.6.6 (ZIP)](AXORA-Connect-0.6.6-Windows.zip)
+- [Previous 0.6.5 build](AXORA-Connect-0.6.5-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+Fixes update staging: .NET Framework rejected the NTFS alternate stream path for the download security marker. Win32 writes and verifies the marker and the staged executable. Windows security warnings remain enabled. Versions 0.6.4/0.6.5 need a one-time manual update. Contains the 77 Bambu Studio commands from 0.6.5. No firmware or CAD-motion changes. 33 unit tests, packaged self-test, real public ZIP staging with ZoneId=3 and browser regressions PASS. Host installed and settings unchanged on ArKruBook; actual future in-place update via new UI NOT_RUN. Installer is not Authenticode-signed.
+
+ZIP SHA-256: 2497c4fbeb772bf167b50f0b8f154288f8aad32f223d1edf82f98aa5d1114f58
+Installer SHA-256: bbcd31f7f2275e5c4ddae640197136b64dda1944dd824da7fcd9c3ee05c5a368
+
+## Previous release notes
+
 # AXORA Connect 0.6.5 - Windows
 **Experimental internal testing; not for sale.**
 
