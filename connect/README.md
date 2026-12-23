@@ -1,3 +1,17 @@
+# AXORA Connect 0.6.5 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.6.5 (ZIP)](AXORA-Connect-0.6.5-Windows.zip)
+- [Previous 0.6.4 build](AXORA-Connect-0.6.4-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+Bambu Studio: 77 categorized, searchable assignable actions (previously 9), checked against the native Windows shortcuts and source of v02.09.02.62. Corrected Fit to Z; Ctrl+0 fits the plate. Source-only commands without reliable keyboard access are not presented as executable. 33 unit tests, EXE self-test, catalog mapping, Bambu UI assignment and update UI regression PASS. FreeCAD live integration confirmed by owner on 0.6.4; live execution of new Bambu commands NOT_RUN. No firmware or motion changes. Update via the 0.6.4 Update section after closing CAD apps, then confirm installation. Installer remains unsigned with temporary PID.
+
+ZIP SHA-256: b14064f6c53584c02d55aa56ca26fd5f5417104ac0c705bf917656fa3e43863e
+Installer SHA-256: e961a90c50e3d84fec92ee609cde02d7e2e617c91f735a7c9c897248e0e1e126
+
+## Previous release notes
+
 # AXORA Connect 0.6.4 - Windows
 **Experimental internal testing; not for sale.**
 
