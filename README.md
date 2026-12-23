@@ -1,5 +1,11 @@
 # AXORA / AXORA Pro 4.1.1 та AXORA AIR 3.0.9 — канал RGB13
 
+## AXORA Connect for Windows
+
+- [Download AXORA Connect 0.5.1 (ZIP)](connect/AXORA-Connect-0.5.1-Windows.zip) | [Installation and verification notes](connect/README.md)
+- Experimental internal testing; SOLIDWORKS and AutoCAD live checks pending.
+
+
 **Experimental internal test versions; not for sale.**
 
 - [AXORA 4.1.1](AXORA-4.1.1.md) | [OTA BIN](axora-max-tx-4.1.1.bin) | [Rollback 4.1.0](axora-max-tx-4.1.0.bin)
