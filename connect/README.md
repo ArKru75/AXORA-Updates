@@ -1,3 +1,17 @@
+# AXORA Connect 0.6.4 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.6.4 (ZIP)](AXORA-Connect-0.6.4-Windows.zip)
+- [Previous 0.6.3 test build](AXORA-Connect-0.6.3-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+New in 0.6.4: Update section (Ukrainian/English). Check the public release index, download the newer ZIP from this repository, verify both SHA-256 checksums, then explicitly launch the normal installer. Save documents and exit CAD apps before starting the installer. Settings are retained. No firmware or CAD adapter changes. HTTPS and checksums protect integrity; the installer is not Authenticode-signed. 33 unit tests, packaged self-test, new update UI and existing browser regression PASS. Installed host replacement verified on ArKruBook; real future in-place update through the new UI remains untested.
+
+ZIP SHA-256: 1bab5a756442444d771af3ab47690630b5405415996597efc9f6109b7a98b14d
+Installer SHA-256: f2438d22e58981fda2b5e504878934b4dcb2bf88ec1341a8d6b87644b97ce6f7
+
+## Previous release notes
+
 # AXORA Connect 0.6.3 – Windows
 **Experimental internal testing; not for sale.**
 

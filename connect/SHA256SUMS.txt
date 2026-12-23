@@ -1,3 +1,4 @@
 4935205227b19c2ee19a329eecfde3ff6c2f10c6b81e061f867b18f7ba3ec36b  AXORA-Connect-0.5.1-Windows.zip
 2628897215fe650907d4da20f9d283dbdb6a20fc878c08b85f0ed6efdb4cc91b  AXORA-Connect-0.5.9-Windows.zip
 3b023ae69456ec9887c3b0ee145934c00898fc36b4786cbc3ba03ba20a8d13fe  AXORA-Connect-0.6.3-Windows.zip
+1bab5a756442444d771af3ab47690630b5405415996597efc9f6109b7a98b14d  AXORA-Connect-0.6.4-Windows.zip
