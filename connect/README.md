@@ -1,3 +1,17 @@
+# AXORA Connect 0.7.2 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.7.2 (ZIP)](AXORA-Connect-0.7.2-Windows.zip)
+- [Previous 0.7.1 build](AXORA-Connect-0.7.1-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+Bambu Studio 2.9.2: 80 distinct assignable shortcuts (+3 verified from source). OrcaSlicer 2.3.2: 79 distinct shortcuts plus an advanced legacy alias; correct app-specific bindings, context hints, view controls and Preview commands. No firmware or other CAD motion changes. 33 Python tests, packaged catalog/mapping tests, independent search and assignment UI, camera cycle and updater UI PASS. Real 0.7.0 to 0.7.1 update confirmed, live execution of new catalog entries pending. Save documents and close CAD applications before updating. Installer remains unsigned.
+
+ZIP SHA-256: 38f15a8967155ea6a78c6437c94e19c2d9c1b893161383620ba3c4cdab133cbb
+Installer SHA-256: 56543f89fbb3418d78c8d5ef675b1a8f6f0b477e90a463b99bfede8c54962e3e
+
+## Previous release notes
+
 # AXORA Connect 0.7.1 - Windows
 **Experimental internal testing; not for sale.**
 
