@@ -1,3 +1,17 @@
+# AXORA Connect 0.7.0 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.7.0 (ZIP)](AXORA-Connect-0.7.0-Windows.zip)
+- [Previous 0.6.9 build](AXORA-Connect-0.6.9-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+Updater: Windows shell launch on a dedicated STA worker, 15-second waiting indication, retry after confirmed failure, open verified installer folder, duplicate installer guard and closure of Connect only after successful start. Re-verifies staged file and preserves Mark-of-the-Web/Windows security checks. 33 Python tests, packaged state self-test and isolated updater/Bambu UI regressions PASS. Local host replacement verified with settings unchanged; real in-place update from 0.7.0 to future release NOT_RUN. Older 0.6.8 may require a one-time manual upgrade if Windows launch hangs. No firmware or CAD adapter changes. Installer remains unsigned.
+
+ZIP SHA-256: 55b77b5b712d4aae71c6a9b28c6f8cc02d14eb349cc00dcab7d710331e9e1ff6
+Installer SHA-256: 7d2ddd5e5450bd4d3af3d7314b984c9bbf678aa00f9cd8456e160442dfddeb61
+
+## Previous release notes
+
 # AXORA Connect 0.6.9 - Windows
 **Experimental internal testing; not for sale.**
 
