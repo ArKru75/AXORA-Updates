@@ -1,3 +1,17 @@
+# AXORA Connect 0.7.3 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.7.3 (ZIP)](AXORA-Connect-0.7.3-Windows.zip)
+- [Previous 0.7.2 build](AXORA-Connect-0.7.2-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+PrusaSlicer 2.9.8: same TY/TZ/RX/RY sign corrections as Bambu/Orca, unchanged native pan speed. Fixed views center the active bed with B then 0..6 and independent 90-degree side-view cycle. 88 named keyboard actions (81 common, seven advanced tree-context extruder assignments). Installer confirmation and completion text simplified; protections retained. 33 Python tests, packaged self-test, catalog/centered-view and updater UI regressions PASS; live Prusa verification pending. No firmware changes. Save documents and close CAD applications before updating. Installer remains unsigned.
+
+ZIP SHA-256: b09a008aea8db442e581a2111012aa99f7644d459ec76b9abaa45923ff6ab6c6
+Installer SHA-256: 74e737f01d06869d9933f08777686d95d1082a67307054ba1eca196d987dcb20
+
+## Previous release notes
+
 # AXORA Connect 0.7.2 - Windows
 **Experimental internal testing; not for sale.**
 
