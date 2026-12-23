@@ -1,3 +1,17 @@
+# AXORA Connect 0.6.9 - Windows
+**Experimental internal testing; not for sale.**
+
+- [Download AXORA Connect 0.6.9 (ZIP)](AXORA-Connect-0.6.9-Windows.zip)
+- [Previous 0.6.6 build](AXORA-Connect-0.6.6-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+Bambu Studio: every fixed camera view and the 90-degree lateral view cycle center the currently selected build plate first (Ctrl+0, then requested view). Embedded icons for all 11 integrated applications work without installed CAD software; distribution rights confirmed by AXORA owner. 33 unit tests, packaged self-test, Bambu cycle and embedded-icon UI regressions PASS. 0.6.8 cycle and manual centering sequence confirmed by owner; live 0.6.9 and actual in-app update NOT_RUN. No firmware or other CAD motion changes. Save your documents and close CAD applications before confirming installation. Installer remains unsigned.
+
+ZIP SHA-256: 30ab5d07d32e7e113ae2075db882412143be2d2334848b7e81baccd05774d699
+Installer SHA-256: d719fd5303b7412d494eaf8857a7bc14626417f5b787e827b8152bd127381cca
+
+## Previous release notes
+
 # AXORA Connect 0.6.6 - Windows
 **Experimental internal testing; not for sale.**
 
