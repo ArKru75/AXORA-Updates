@@ -1,3 +1,16 @@
+# AXORA Connect 0.7.6 - Windows
+**Experimental internal testing.**
+
+- [Download AXORA Connect 0.7.6 (ZIP)](AXORA-Connect-0.7.6-Windows.zip)
+- [Previous 0.7.5 build](AXORA-Connect-0.7.5-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+SketchUp navigation confirmed by owner on 0.7.4; all 11 applications have owner-confirmed motion tests. SketchUp catalog expanded from 19 to 87 unique assignable actions (61 documented named actions, 26 guarded native Ruby actions), grouped with descriptions and search. Existing action IDs and navigation preserved. 35 automated tests, packaged self-test, and 5 browser UI suites passed; individual newly added commands not yet verified live. No firmware changes. Windows installer remains unsigned. Owner approved experimental publication; no manual installation. Save documents and close CAD before updating.
+
+ZIP SHA-256: a9f1b94d4b33ec7b965ad83f26c8dddc863c1467005b4d5a1bf305fbbf297caf
+Installer SHA-256: f9c50511f4ae6a718eecfdeecdae4bf5534cd11f06ea7d965a322c90428cfb08
+Source commit: 7cdc0a3247d3840958302322105a103c2dd01f9d
+
 # AXORA Connect 0.7.5 - Windows
 **Experimental internal testing.**
 
