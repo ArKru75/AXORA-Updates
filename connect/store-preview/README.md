@@ -1,3 +1,13 @@
+# AXORA Connect - MSIX preview 0.7.6.8
+**Unsigned, not certified by Microsoft Store. Testing only.**
+- [Download MSIX preview ZIP](AXORA-Connect-0.7.6.8-MSIX-Preview-Windows.zip)
+- [SHA-256](SHA256SUMS.txt)
+- [Fallback EXE 0.7.6](../AXORA-Connect-0.7.6-Windows.zip)
+
+Precise inline percentage edits, CAD motion-only autosave, turquoise detected-model badge, connection diagnostics in Help, links to Axora Local and store. Fixed 900 x 500 window. Compilation, self-test, 32 UI interaction checks, bilingual geometry and Defender scans passed. No new physical CAD tests; browser link handoff is not yet live-tested. Existing EXE and firmware unchanged.
+ZIP SHA-256: 876a71fddea313004a699470a5c380c41cacf1444a956137aa80b4b2556b6e46
+MSIX SHA-256: 47eaa7797075077fa2dfb12b4f9a3b46636d4a9c287c72e76276ed8d1dd72f57
+
 # AXORA Connect - MSIX preview 0.7.6.7
 **Unsigned, not certified by Microsoft Store. Testing only.**
 - [Download MSIX preview ZIP](AXORA-Connect-0.7.6.7-MSIX-Preview-Windows.zip)
