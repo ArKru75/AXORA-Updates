@@ -1,3 +1,13 @@
+# AXORA Connect - MSIX preview 0.7.6.9
+**Unsigned, not certified by Microsoft Store. Testing only.**
+- [Download MSIX preview ZIP](AXORA-Connect-0.7.6.9-MSIX-Preview-Windows.zip)
+- [SHA-256](SHA256SUMS.txt)
+- [Fallback EXE 0.7.6](../AXORA-Connect-0.7.6-Windows.zip)
+
+Native dark Windows title bar matching AXORA header. DWM API succeeded, packaged window visually verified, 32 interaction checks, bilingual geometry and Defender scans passed. No new physical CAD tests. Existing EXE and firmware unchanged.
+ZIP SHA-256: edffff2ea07251834c86b1d61a177d4025d0081701efa81fd1f757a8b6227ed5
+MSIX SHA-256: 86e141423af8fece4ef9188bd43452463602cbbe4b5deabe3db2eedc6875d209
+
 # AXORA Connect - MSIX preview 0.7.6.8
 **Unsigned, not certified by Microsoft Store. Testing only.**
 - [Download MSIX preview ZIP](AXORA-Connect-0.7.6.8-MSIX-Preview-Windows.zip)
