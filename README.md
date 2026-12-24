@@ -1,4 +1,7 @@
-# AXORA / AXORA Pro 4.1.3 та AXORA AIR 3.1.2 – гілка RGB13
+# AXORA / AXORA Pro 4.1.4 та AXORA AIR 3.1.3 – гілка RGB13
+
+- [AXORA 4.1.4](AXORA-4.1.4.md) | [OTA BIN](axora-max-tx-4.1.4.bin) | [Rollback 4.1.3](axora-max-tx-4.1.3.bin)
+- [AIR 3.1.3](AXORA-AIR-3.1.3.md) | [OTA BIN](axora-esp32-wireless-rx-3.1.3.bin) | [Rollback 3.1.2](axora-esp32-wireless-rx-3.1.2.bin)
 
 ## AXORA Connect for Windows
 

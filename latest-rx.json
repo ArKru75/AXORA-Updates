@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "target": "axora-esp32-wireless-rx",
-  "version": "3.1.2",
+  "version": "3.1.3",
   "size": 641344,
-  "sha256": "43fada7173f03645469f14d49a8c7b62f7623fccc1211db06345067da4b0e3ae",
+  "sha256": "c6f6505f897c62f3c39b4cb14ce15ded5489ce68fc49e6460f1db4476803c9c9",
   "transport": "ble",
   "experimental": true,
   "channel": "rgb13",
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "a612604073798201fd934e9308a90a7221a439e1"
+    "commit": "3b9d47b2d7f4aff7da449b434998c3168b312f8e"
   },
   "notes": {
-    "uk": "Експериментальна версія до отримання власних USB PID. Подвійний HID та автоматичний вибір каналу через AXORA Connect 0.6.3, Bambu Studio без патчів; компенсація 4,5×. AIR перевірено у Bambu, усі шість напрямків підтверджено. Прямий USB TX, OrcaSlicer та PrusaSlicer наживо не перевірені. Не для продажу.",
-    "en": "Experimental internal test pending permanent USB PID allocation. Dual HID and automatic routing with AXORA Connect 0.6.3; stock Bambu Studio, 4.5x pan compensation. AIR/Bambu live motion and all six directions confirmed. Direct USB TX, OrcaSlicer and PrusaSlicer live tests pending. Not for sale."
+    "uk": "Офіційні USB PID Espressif: AXORA 303A:8468, Pro 303A:8469, AIR 303A:846A. Спочатку оновіть AXORA Connect до 0.7.4. Збережені налаштування та HID незмінні. Фізична перевірка нових USB ID не виконана за рішенням власника.",
+    "en": "Official Espressif USB PIDs: AXORA 303A:8468, Pro 303A:8469, AIR 303A:846A. Update AXORA Connect to 0.7.4 first. Saved settings and HID layout unchanged. Physical USB ID verification not run by owner approval; experimental."
   },
   "compatibleAxoraVersion": "2.5.0",
-  "recommendedAxoraVersion": "4.1.3",
+  "recommendedAxoraVersion": "4.1.4",
   "signature": {
     "format": "axora-signed-v1",
     "algorithm": "ECDSA-P256-SHA256",
