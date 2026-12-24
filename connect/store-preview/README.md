@@ -1,3 +1,13 @@
+# AXORA Connect - MSIX preview 0.7.7.0
+**Unsigned, not certified by Microsoft Store. Testing only.**
+- [Download MSIX preview ZIP](AXORA-Connect-0.7.7.0-MSIX-Preview-Windows.zip)
+- [SHA-256](SHA256SUMS.txt)
+- [Fallback EXE 0.7.6](../AXORA-Connect-0.7.6-Windows.zip)
+
+Configuration export/restore for all 11 apps; dominant axis mode for CAD, slicers require TX 4.1.5/AIR 3.1.4. Update Connect first. Restart Fusion and Blender. Automated roundtrip/rollback, direction and UI tests and Defender PASS; actual physical CAD tests not run.
+ZIP SHA-256: 178f32c4cea0bf205c1ff098201963a90afa5036cca5917def0879f3bf44950c
+MSIX SHA-256: dfab9ba51cc4bd9741aed593a512ecc657155ee0d3bc758f45b44a2710b3b387
+
 # AXORA Connect - MSIX preview 0.7.6.9
 **Unsigned, not certified by Microsoft Store. Testing only.**
 - [Download MSIX preview ZIP](AXORA-Connect-0.7.6.9-MSIX-Preview-Windows.zip)

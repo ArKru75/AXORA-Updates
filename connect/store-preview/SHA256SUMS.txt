@@ -2,3 +2,4 @@
 291626ef7aa2b06c8752536fa90cc317c2f8f91824d3ade4405092fc76e23835  AXORA-Connect-0.7.6.7-MSIX-Preview-Windows.zip
 876a71fddea313004a699470a5c380c41cacf1444a956137aa80b4b2556b6e46  AXORA-Connect-0.7.6.8-MSIX-Preview-Windows.zip
 edffff2ea07251834c86b1d61a177d4025d0081701efa81fd1f757a8b6227ed5  AXORA-Connect-0.7.6.9-MSIX-Preview-Windows.zip
+178f32c4cea0bf205c1ff098201963a90afa5036cca5917def0879f3bf44950c  AXORA-Connect-0.7.7.0-MSIX-Preview-Windows.zip

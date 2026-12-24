@@ -1,4 +1,4 @@
-# Separate MSIX preview (0.7.6.9)
+# Separate MSIX preview (0.7.7.0)
 
 [Experimental MSIX download and details](store-preview/README.md). Unsigned and not Microsoft Store-certified. The normal EXE below remains the fallback and its update channel is unchanged.
 
