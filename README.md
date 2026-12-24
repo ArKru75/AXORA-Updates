@@ -2,7 +2,7 @@
 
 ## AXORA Connect for Windows
 
-- [Download AXORA Connect 0.6.3 (ZIP)](connect/AXORA-Connect-0.6.3-Windows.zip) | [Installation and verification notes](connect/README.md)
+- [Download AXORA Connect 0.7.4 (ZIP)](connect/AXORA-Connect-0.7.4-Windows.zip) | [Installation and verification notes](connect/README.md)
 - [Previous AXORA Connect 0.5.9 test build](connect/AXORA-Connect-0.5.9-Windows.zip)
 - Experimental internal testing; not for sale. Stock Bambu Studio verified over AIR.
 

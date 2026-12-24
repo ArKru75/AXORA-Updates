@@ -1,3 +1,16 @@
+# AXORA Connect 0.7.4 - Windows
+**Experimental; physical USB ID enumeration not yet tested.**
+
+- [Download AXORA Connect 0.7.4 (ZIP)](AXORA-Connect-0.7.4-Windows.zip)
+- [Previous 0.7.3 build](AXORA-Connect-0.7.3-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+Official Espressif USB PID allocation: AXORA 303A:8468, Pro 303A:8469, Air 303A:846A. Earlier 303A:4008 test firmware still supported with exact manufacturer and product identity. Install Connect before updating firmware. 34 unit tests, packaged self-test and three UI regression suites PASS; PrusaSlicer 0.7.3 confirmed by owner. Save documents and close CAD before updating. Windows installer remains unsigned.
+
+ZIP SHA-256: 52e469542428ac67d742183f431eaa6df76a7f7a1e78e4d649e9951436cc4d1e
+Installer SHA-256: af0a6d0d4a67241b48d55aff3a69291156cae2691df9af45f4c3b0cd0c9ba932
+Source commit: de563324344df9ba7e070f415340b028c2f55211
+
 # AXORA Connect 0.7.3 - Windows
 **Experimental internal testing; not for sale.**
 
