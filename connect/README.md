@@ -1,3 +1,16 @@
+# AXORA Connect 0.7.5 - Windows
+**Experimental internal testing.**
+
+- [Download AXORA Connect 0.7.5 (ZIP)](AXORA-Connect-0.7.5-Windows.zip)
+- [Previous 0.7.4 build](AXORA-Connect-0.7.4-Windows.zip)
+- [ZIP SHA-256](SHA256SUMS.txt)
+
+AutoCAD 2025/2026/2027 DLLs and native SOLIDWORKS DLL, all other adapters included. AutoCAD 2027 navigation confirmed by owner; 726 documented assignable commands, grouped with descriptions and guarded by version. 34 Python tests, packaged self-test, four browser regression suites and embedded payload checks PASS. Individual commands and SketchUp live test pending. No firmware changes. Save documents and close CAD applications before updating. Windows installer remains unsigned.
+
+ZIP SHA-256: f2aa4ae6fdf529c56e74dd7f9c76b14f57b2e3920ae1d4b981b8aa1ab8ef0b58
+Installer SHA-256: 2dc68803914eb37fde2b22d425d66320b0edb6601d68c0a78302f7177e173a76
+Source commit: 4f1c3f7fe338903a9d9873e6ab6b7a621554ed57
+
 # AXORA Connect 0.7.4 - Windows
 **Experimental; physical USB ID enumeration not yet tested.**
 
