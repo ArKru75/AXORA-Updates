@@ -1,3 +1,9 @@
+# AXORA / AXORA Pro 4.1.5 — AXORA AIR 3.1.4 (RGB13)
+
+- [AXORA 4.1.5](AXORA-4.1.5.md) | [OTA BIN](axora-max-tx-4.1.5.bin) | [Rollback 4.1.4](axora-max-tx-4.1.4.bin)
+- [AIR 3.1.4](AXORA-AIR-3.1.4.md) | [OTA BIN](axora-esp32-wireless-rx-3.1.4.bin) | [Rollback 3.1.3](axora-esp32-wireless-rx-3.1.3.bin)
+- **Update Connect before firmware:** [MSIX 0.7.7.0](connect/store-preview/AXORA-Connect-0.7.7.0-MSIX-Preview-Windows.zip). Restart Fusion and Blender. Experimental; physical test pending.
+
 # AXORA / AXORA Pro 4.1.4 та AXORA AIR 3.1.3 – гілка RGB13
 
 - [AXORA 4.1.4](AXORA-4.1.4.md) | [OTA BIN](axora-max-tx-4.1.4.bin) | [Rollback 4.1.3](axora-max-tx-4.1.3.bin)
