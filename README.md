@@ -1,3 +1,8 @@
+# AXORA / AXORA Pro 4.1.6 — AXORA AIR 3.1.4 (RGB13)
+
+- [AXORA 4.1.6](AXORA-4.1.6.md) | [OTA BIN](axora-max-tx-4.1.6.bin) | [Rollback 4.1.5](axora-max-tx-4.1.5.bin)
+- AIR 3.1.4 unchanged. Experimental; physical test pending.
+
 # AXORA / AXORA Pro 4.1.5 — AXORA AIR 3.1.4 (RGB13)
 
 - [AXORA 4.1.5](AXORA-4.1.5.md) | [OTA BIN](axora-max-tx-4.1.5.bin) | [Rollback 4.1.4](axora-max-tx-4.1.4.bin)

@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "target": "axora-max-tx",
-  "version": "4.1.5",
-  "size": 1026928,
-  "sha256": "2a44c4a93be7265619972e33ba3ad736dade7a6df0db84c10c508d67d215dcb6",
+  "version": "4.1.6",
+  "size": 1031056,
+  "sha256": "862bc71c7e51b719c58822e9ed659592e100f9d18e8a52befd0ea939513c3594",
   "transport": "ble",
   "channel": "rgb13",
   "experimental": true,
@@ -12,11 +12,11 @@
   "source": {
     "repository": "ArKru75/AXORA",
     "branch": "codex/axora-pro-gpio10-int-gpio13-rgb",
-    "commit": "bf307e0c7a66065149872100df1d3f99674cfb76"
+    "commit": "82154a48fc25dd34c670f974ec61dc1ea5b1bfc4"
   },
   "notes": {
-    "uk": "Режим «Один напрямок» у слайсерах за командою AXORA Connect 0.7.7.0. Оновіть Connect перед прошивкою. Шапка вебкалібратора CALIBRATOR, назва моделі та посилання на магазин. Збережені налаштування, USB PID і дескриптори незмінні. Експериментально, фізичний тест очікується.",
-    "en": "One direction in slicers, controlled by AXORA Connect 0.7.7.0. Update Connect before firmware. CALIBRATOR branded header, model badge and store link. Stored settings, USB PID and report descriptors unchanged. Experimental; physical test pending."
+    "uk": "У вебкалібраторі прапорець «Один напрямок» доступний лише в експертному інтерфейсі. Звичайне збереження профілю не змінює експертний параметр. AXORA Connect і AXORA AIR 3.1.4 без змін. Експериментальна версія: фізичний стенд не проводився.",
+    "en": "The One direction checkbox in Axora Local is now Expert-only. Normal profile saves preserve the expert setting. AXORA Connect and AXORA AIR 3.1.4 are unchanged. Experimental release; physical bench not run."
   },
   "hardware": {
     "maxButtons": "pcf8575-p07-v1",
